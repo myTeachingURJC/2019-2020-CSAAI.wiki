@@ -14,21 +14,21 @@
 
 ### Bloque I: Introducción
 
-* **Tema 1**. [Introducción a las tecnologías web](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web)
-* **Tema 2**. [Protocolos: HTTP](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S7:-Protocolo-HTTP)
+* **Tema 1**. Introducción a las tecnologías web
+* **Tema 2**. Protocolos: HTTP
 
 ### Bloque II: Web cliente
 
-* **Tema 3**. [HTML5](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML)
-* **Tema 4**. [CSS](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS)
-* **Tema 5**. [Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-4:-Introducci%C3%B3n-a-Javascript) ([Parte 2](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-5:-Javascript-II))
-* **Tema 6**. [Elementos de audio y vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo)
+* **Tema 3**. HTML5
+* **Tema 4**. CSS
+* **Tema 5**. (Javascript)(Parte 2)
+* **Tema 6**. Elementos de audio y vídeo
 
 ### Bloque III: Multimedia
 
-* **Tema 7**. [Codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia) ([Parte II](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S9:-Codificaci%C3%B3n-multimedia-(II)))
-* **Tema 8**. [Comunicación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I)) ([Parte II](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S11:-Comunicaci%C3%B3n-multimedia-(II)))
-* **Tema 9**. [Arquitecturas de red para Multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S12:-Arquitecturas-de-red-para-Multimedia)
+* **Tema 7**. Codificación multimedia (Parte II)
+* **Tema 8**. Comunicación multimedia (Parte II)
+* **Tema 9**. Arquitecturas de red para Multimedia
 
 
 # Profesores
