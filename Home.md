@@ -8,7 +8,7 @@
 * **Teoría**: Martes, de 9 a 11h (Aula L2S6 Laboratorios II)
 * **Laboratorio**: Jueves, de 9 a 11h (L3.208 Laboratorios III)
 * **Créditos**: 6
-* **Descripción**: Estudiar el campo de los servicios multipledia a través de Internet, centrándonos en las **tecnologías de Cliente**: Javascript, HTML y CSS
+* **Descripción**: Estudiar el campo de los servicios multimedia a través de Internet, centrándonos en las **tecnologías de Cliente**: Javascript, HTML y CSS
 
 # Contenidos
 
