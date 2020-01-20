@@ -1,5 +1,6 @@
 # Sesión 0: Presentación
 
+* **Fecha**: 21 de Enero de 2020
 * **Profesor**: Juan González-Gómez (Obijuan). Despacho D013, Departamental III. Campus de Fuenlabrada. URJC
 
 Clase de **presentación** de la asignatura. Tiempo estimado: 20 minutos
