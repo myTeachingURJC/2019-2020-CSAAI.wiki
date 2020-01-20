@@ -26,24 +26,24 @@
 [L2: Práctica 1-3]  
 
 ## Práctica 2: 
-[L3: Práctica 2-1]
-[L4: Práctica 2-2]
-[L5: Práctica 2-3]
+[L3: Práctica 2-1]  
+[L4: Práctica 2-2]  
+[L5: Práctica 2-3]  
 
 ## Práctica 3: Videojuego retro: 
-[L6: Práctica 3-1]
-[L7: Práctica 3-2]
-[L8: Práctica 3-3]
+[L6: Práctica 3-1]  
+[L7: Práctica 3-2]  
+[L8: Práctica 3-3]  
 
 ## Práctica 4: Vídeo
 
-[L9: Práctica 4-1]
-[L10: Práctica 4-2]
+[L9: Práctica 4-1]  
+[L10: Práctica 4-2]  
 
 ## Práctica 5: Procesado de imagen
 
-[L11: Práctica 5-1]
-[L12: Práctica 5-2]
+[L11: Práctica 5-1]  
+[L12: Práctica 5-2]  
 
 ## Examenes
 * **Ordinario**: 18-Mayo-2019. Hora: 9h-13h
