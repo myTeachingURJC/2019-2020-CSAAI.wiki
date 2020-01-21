@@ -10,13 +10,21 @@
   * Tener el "hola mundo" accesible como página web de github
   * Aprender un poco de html haciendo los primeros tutoriales del w3school
 
+## Contenido
+
+TODO
+
 ## Enunciado Práctica 1
 
 Crea tu currículum en una **página web estática**, utilizando **HTML5**. Deberás darle estilo usando una **hoja de estilo** (CSS3). La página deberá estar accesible desde los servidores de github (github pages)
 
+Para hacer esta práctica necesitamos aprender **HTML**, **CSS** y saber manejar las herramientas necesarias. Es lo que haremos en las próximas tres semanas
+
 ## Herramientas
 
 Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/) y [Github](https://github.com)
+
+
 
 ## Actividades Guiadas
 
