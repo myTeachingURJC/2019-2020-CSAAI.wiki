@@ -9,9 +9,7 @@
 
 ## Enunciado Práctica 1
 
-Crea tu currículum en una **página web estática**, utilizando **HTML**. Deberás darle estilo usando una **hoja de estilo** (CSS), e intenta aplicar alguno de los **efectos** definidos en CSS3
-
-Adicionalmente, **cuelga** la página en los **servidores de github** para que esté accesible
+Crea tu currículum en una **página web estática**, utilizando **HTML5**. Deberás darle estilo usando una **hoja de estilo** (CSS3). La página deberá estar accesible desde los servidores de github (github pages)
 
 ## Herramientas
 
@@ -19,9 +17,9 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 ## Actividades
 
-* **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Tu cuenta de github"
+* **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Usuario de Github y nombre real"
 
-* **Haz un fork** del repositorio [2018-19-CSAAI-practicas](https://github.com/myTeachingURJC/2018-19-CSAAI-practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí
+* **Haz un fork** del repositorio [2019-20-CSAAI-practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí
  
 * **Haz un fork** del repositorio [2018-19-CSAAI-mi-CV](https://github.com/myTeachingURJC/2018-19-CSAAI-mi-CV). Tu CV lo colocaremos en otro repositorio diferente para configurarlo como una página web de github. Este repositorio plantilla contiene una página web "Hola mundo", ya configurada. [Pinchando en este enlace la podrás ver](https://myteachingurjc.github.io/2018-19-CSAAI-mi-CV/)
 
