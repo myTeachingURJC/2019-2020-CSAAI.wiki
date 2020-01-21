@@ -38,6 +38,8 @@ Para hacer esta práctica necesitamos aprender **HTML**, **CSS** y saber manejar
 
 Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/) y [Github](https://github.com)
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/image-02.png)
+
 ## Actividades guiadas
 
 Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
