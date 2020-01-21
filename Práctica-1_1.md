@@ -19,6 +19,7 @@
 * [Actividades guiadas](#actividades-guiadas)  
   * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
   * [Introducción a Github](#introducci%C3%B3n-a-github)  
+    * [Viendo un proyecto: FreeCAD](#viendo-un-proyecto-freecad)  
 
 TODO
 
