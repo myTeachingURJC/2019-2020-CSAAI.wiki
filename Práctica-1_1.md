@@ -33,6 +33,49 @@ Para hacer esta práctica necesitamos aprender **HTML**, **CSS** y saber manejar
 
 Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/) y [Github](https://github.com)
 
+## Actividades guiadas
+
+Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
+
+### Previo: Ver la ventana del profesor
+
+* Todo lo que realiza el profesor lo puedes ver en el **proyector** en cualquier momento
+* Sin embargo es más cómodo **verlo** directamente en **tu monitor**
+* **Profesor**: Ejecuta el siguiente comando en el terminal:
+
+```
+share-screen
+```
+Para visualizar el **escritorio del profesor** ejecutar la aplicación **visor de escritorio**
+* Pincha en el menu superior: **Actividades**
+* En la **caja de búsqueda** escribe "Visor": En la izquierda verás el icono: Pínchalo
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
+
+* Aparece el **visor de escritorio** en blanco:
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-02.png)
+
+Para conectarte haz lo siguiente:
+* Pincha en **Conectar** (en la parte superior)
+* Selecciona el **protocolo VNC** (si no lo estaba ya)
+* Pincha en **Buscar**: Aparecerán todos los equipos a los que te podrás conectar. Busca uno en el que ponga **Escritorio remoto de Obijuan**
+* Pincha en **Aceptar**
+* y por último en **Conectar**,en la parte inferior derecha
+
+En este GIF animado se resume todo el proceso
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
+
+**¡Ya ves la pantalla del profesor en tu escritorio!** Mi recomendación es que dejes la ventana del profesor a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio del profesor es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada :-)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
+
+El tener la ventana de profesor en tu escritorio también te permite **tomar pantallazos** en cualquier momento (tecla fn + Impr-Pant), o incluso **grabar vídeos**. ¡Tú decides! :-)
+
+¡Listos para empezar nuestro viaje!
+
+### El simulador RARS
 
 
 ## Actividades Guiadas
