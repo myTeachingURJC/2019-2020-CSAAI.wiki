@@ -91,6 +91,10 @@ Dos de los **sistemas** de control de versiones **más utilizados** son [Github]
 
 En esta asignatura nos centramos en el uso de **Github**
 
+#### Viendo un proyecto: FreeCAD
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/imagen-03.png)
+
 TODO
 
 
