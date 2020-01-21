@@ -38,9 +38,9 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor**. Muchas de las cosas que se mostrarán en vivo también están documentadas aquí, para que las puedas repasar posteriormente o realizar por tu cuenta
 
-### Previo: Ver la ventana del profesor
-
 (**NOTA PARA EL PROFESOR**: Para compartir el escritorio hay que ejecutar *share-screen*)
+
+### Previo: Ver la ventana del profesor
 
 * Todo lo que realiza el profesor lo puedes ver en el **proyector** en cualquier momento
 * Sin embargo es más cómodo **verlo** directamente en **tu monitor**
