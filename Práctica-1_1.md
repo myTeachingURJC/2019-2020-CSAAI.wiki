@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Portada/Portada.png)
+
 # Sesión Laboratorio 1: Práctica 1-1
 
 * **Tiempo**: 2h
