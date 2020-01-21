@@ -14,7 +14,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-* [Enunciado de la Práctica 1](#enunciado-pr%C3%A1ctica-1)
+* [Enunciado de la Práctica 1](#enunciado-de-la-pr%C3%A1ctica-1)  
 
 TODO
 
