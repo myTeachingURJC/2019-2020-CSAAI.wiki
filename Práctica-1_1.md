@@ -15,6 +15,10 @@
 
 TODO
 
+## Introducción
+
+En el Laboratorio de la asignatura **Construcción de Servicios y Aplicaciones Audiovisuales en Internet** aprenderemos a usar las **tecnologías web** del lado del **cliente**: HTML, CSS y Javascript 
+
 ## Enunciado Práctica 1
 
 Crea tu currículum en una **página web estática**, utilizando **HTML5**. Deberás darle estilo usando una **hoja de estilo** (CSS3). La página deberá estar accesible desde los servidores de github (github pages)
