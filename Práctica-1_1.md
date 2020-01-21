@@ -3,6 +3,7 @@
 # Sesión Laboratorio 1: Práctica 1-1
 
 * **Tiempo**: 2h
+* **Fecha**: Jueves, 23 de Enero de 2020
 * **Objetivos de la sesión**:
   * Tener cuenta en github y los repositorios con las plantillas bajados, listos para usarse
   * Aprender las herramientas básicas
