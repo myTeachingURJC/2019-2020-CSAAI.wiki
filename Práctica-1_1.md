@@ -18,7 +18,6 @@
 * [Herramientas](#herramientas)  
 * [Actividades guiadas](#actividades-guiadas)  
   * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
-  * [Usando repositorios: Github](#usando-repositorios-github)  
 
 TODO
 
@@ -76,7 +75,7 @@ El tener la ventana de profesor en tu escritorio también te permite **tomar pan
 
 ¡Listos para empezar nuestro viaje!
 
-### Usando repositorios: Github 
+### Introducción a Github
 
 TODO
 
