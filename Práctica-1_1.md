@@ -74,7 +74,9 @@ El tener la ventana de profesor en tu escritorio también te permite **tomar pan
 
 ¡Listos para empezar nuestro viaje!
 
-### El simulador RARS
+### Usando repositorios: Github 
+
+TODO
 
 
 ## Actividades Guiadas
