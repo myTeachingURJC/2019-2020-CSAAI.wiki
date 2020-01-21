@@ -19,11 +19,9 @@ Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el 
 
 * **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Usuario de Github y nombre real"
 
-* **Haz un fork** del repositorio [2019-20-CSAAI-practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí
- 
-* **Haz un fork** del repositorio [2018-19-CSAAI-mi-CV](https://github.com/myTeachingURJC/2018-19-CSAAI-mi-CV). Tu CV lo colocaremos en otro repositorio diferente para configurarlo como una página web de github. Este repositorio plantilla contiene una página web "Hola mundo", ya configurada. [Pinchando en este enlace la podrás ver](https://myteachingurjc.github.io/2018-19-CSAAI-mi-CV/)
+* **Usa este repositorio plantilla**: [2019-20-CSAAI-Practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí. Pincha en "Use this template"
 
-* **Configura tu repositorio 2018-19-CSAAI-mi-CV** como una **página web**: Vete a la pestaña **Settings** y busca la zona donde pone **Github Pages**. Hay un botón debajo de **Sources**, que por defecto está a **None**:
+* **Configura tu repositorio 2018-19-CSAAI-Practicas** como una **página web**: Vete a la pestaña **Settings** y busca la zona donde pone **Github Pages**. Hay un botón debajo de **Sources**, que por defecto está a **None**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-02.png)
 
