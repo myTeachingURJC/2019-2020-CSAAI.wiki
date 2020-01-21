@@ -18,6 +18,7 @@
 * [Herramientas](#herramientas)  
 * [Actividades guiadas](#actividades-guiadas)  
   * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
+  * [Usando repositorios: Github](#usando-repositorios-github)  
 
 TODO
 
