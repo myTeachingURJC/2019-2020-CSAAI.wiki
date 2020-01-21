@@ -5,8 +5,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 23 de Enero de 2020
 * **Objetivos de la sesión**:
+  * Enunciado de la práctica 1
   * Tener cuenta en github y los repositorios con las plantillas bajados, listos para usarse
-  * Aprender las herramientas básicas
+  * Aprender las herramientas básicas: Atom y Firefox
   * Tener el "hola mundo" accesible como página web de github
   * Aprender un poco de html haciendo los primeros tutoriales del w3school
 
