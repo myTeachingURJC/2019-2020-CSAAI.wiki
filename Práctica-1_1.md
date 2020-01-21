@@ -15,7 +15,9 @@ Crea tu currículum en una **página web estática**, utilizando **HTML5**. Debe
 
 Las **herramientas** que usaremos serán el [editor Atom](https://atom.io/), el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/) y [Github](https://github.com)
 
-## Actividades
+## Actividades Guiadas
+
+Estas actividades las haremos en directo en el laboratorio
 
 * **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Usuario de Github y nombre real"
 
