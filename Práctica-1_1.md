@@ -40,7 +40,7 @@ Estas **actividades** se realizan en vivo. Sigue las **indicaciones del profesor
 
 ### Previo: Ver la ventana del profesor
 
-* **NOTA PARA EL PROFESOR**: Para compartir el escritorio hay que ejecutar *share-screen*
+(**NOTA PARA EL PROFESOR**: Para compartir el escritorio hay que ejecutar *share-screen*)
 
 * Todo lo que realiza el profesor lo puedes ver en el **proyector** en cualquier momento
 * Sin embargo es más cómodo **verlo** directamente en **tu monitor**
