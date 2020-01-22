@@ -145,6 +145,12 @@ Junto a cada **repositorio**, de manera **opcional**, se puede crear una wiki pa
 
 Para acceder a la wiki hay que pinchar sobre la **pestaña wiki**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-08.png)
+
+Tiene un aspecto como el siguiente:
+
+
+
 (Mostrar la wiki de github)
 
 TODO
