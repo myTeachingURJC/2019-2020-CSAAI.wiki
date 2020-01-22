@@ -7,9 +7,8 @@
 * **Objetivos de la sesión**:
   * Enunciado de la práctica 1
   * Tener cuenta en github y los repositorios con las plantillas bajados, listos para usarse
-  * Aprender las herramientas básicas: Atom y Firefox
+  * Aprender a manejar el repositorio desde el Atom
   * Tener el "hola mundo" accesible como página web de github
-  * Aprender un poco de html haciendo los primeros tutoriales del w3school
 
 ## Contenido
 
@@ -221,14 +220,47 @@ Para escribir HTML, CSS y Javascript nos vale **cualquier editor de textos**. En
 
 #### Clonando el repositorio de trabajo
 
-TODO
+* TODO: Pendiente de documentar. En clase lo haremos en directo
+* Lanzar Atom
+* Asegurarse que no hay ningún proyecto abierto (File new windows)
+* Clonar: Es una acción poco frecuente, no está en el menú
+* Dos formas de abrir el menú de clonar:  Alt+G =
+* Forma larga: View/Toggle command palette,  "clone" --> Github:Clone 
+* Ir a la página del repo a clona. Pinchar en Clone y copiar
+* Volver al Atom y pegar
+* Se clona el repositorio
+* En el Atom nos aparece el proyecto completo
 
+#### Actualizando el README
 
-## Actividades Guiadas
+* Introducir una cadena en el readme de la P1, para probar
+* Grabar
+* Sale naranja! --> Significa que está cambiado con respecto a la version anterior
+* Descartar cambios....
+* Volver a modificar algo
+* Marcar para subir
+* Meter en repo local: commit
+* Subir al repo de github: push!
+* NOTA: Si git no configurado, saldrá error: 
+```
+git config user.email "obijuan.cube@gmail.com"
+git config user.name "obijuan-test"
+```
+* Ejemplo: Añadiendo un fichero
+* Ejemplo: Añadiendo un directorio
+* Ejemplo: Eliminando un fichero
+* Probando el pull: MOdificar el readme desde github
+* Hacer pull desde atom
 
+#### Visualizando el HTML
 
+* Abrir index.html
+* Comprobar si resaltado de sintaxis y previsualizacion
+* comprobar extensiones/instalar:  edit/preferencies/Packages
+* Visualizar la página desde atom
+* Previsualizar la página desde el navegador: doble click desde nautilus
 
-TODO
+### Configurar repo como visualización de páginas web
 
 Estas actividades las haremos en directo en el laboratorio
 
@@ -240,11 +272,8 @@ Cámbialo a **Máster branch** y aprieta el botón SAVE. Al cabo de un tiempo te
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-01.png)
 
-* **Puesta en marcha** del "hola mundo" en HTML. Aprenderemos a manejar las herramientas para hacer nuestro hola mundo en local. Lo veremos en directo en el laboratorio, pero puedes encontrar un [mini-tutorial en este enlace](https://github.com/Obijuan/URJC-Gsyc-2018-CSAAI-App-audiovisuales-internet/wiki/HTML5:-Estructurando-la-informaci%C3%B3n)
+### Subir mi primera web
 
-* **Manejo básico de github** desde Atom.  Github se puede utilizar desde la línea de comandos. Sin embargo, el editor Atom permite gestionarlo desde su Interfaz gráfica. Lo aprenderemos. Como ejemplo modificaremos el "Hola mundo" cambiando su contenido y subiéndolo a github
-
-* **Aprender HTML**. Lo primero es familiarizarse con el lenguaje HTML, y aprender las cosas básicas. La mejor manera es practicando. Se recomienda usar estos [Tutoriales del w3school](https://www.w3schools.com/html/default.asp), que son muy simples y fáciles de hacer. **¡Manos a la obra!** 
 
 # Autor
 
