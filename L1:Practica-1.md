@@ -187,7 +187,7 @@ En la **carpeta de descargas** tendremos el fichero **RISC-V-FPGA.zip** con todo
 
 Este fichero lo **descomprimimos** normalmente y ya tenemos acceso a todos los ficheros y carpetas
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-19.gif)
 
 ### Creando el repositorio de trabajo
 
@@ -209,18 +209,16 @@ Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuest
 
 ¡Ya tenemos nuestro repo listo para trabajar!
 
-(ANimación)
+En esta **animnación** se resume el proceso:
 
-TODO
-
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
 
 ## Actividades Guiadas
 
+
+TODO
+
 Estas actividades las haremos en directo en el laboratorio
-
-* **Créate una cuenta de Github** (si es que no la tienes ya). Envía tu **nombre real** y tu **usuario de github** en la respuesta al post del Foro en Aula Virtual titulado: "Usuario de Github y nombre real"
-
-* **Usa este repositorio plantilla**: [2019-20-CSAAI-Practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas). Contiene la estructura (plantilla) para que hagas tus prácticas ahí. Pincha en "Use this template"
 
 * **Configura tu repositorio 2018-19-CSAAI-Practicas** como una **página web**: Vete a la pestaña **Settings** y busca la zona donde pone **Github Pages**. Hay un botón debajo de **Sources**, que por defecto está a **None**:
 
