@@ -161,6 +161,14 @@ En esta **animación** damos un **paseo** por la wiki
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
 
+### Creando el repositorio de trabajo
+
+En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
+
+El repositorio es este: [2019-2020-CSAAI-Practicas](https://github.com/myTeachingURJC/2019-2020-CSAAI-Practicas)
+
+(Imagen)
+
 TODO
 
 
