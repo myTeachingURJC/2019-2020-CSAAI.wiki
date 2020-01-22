@@ -213,7 +213,17 @@ En esta **animnación** se resume el proceso:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
 
+### Editor Atom
+
+TODO
+
+#### Clonando el repositorio de trabajo
+
+TODO
+
+
 ## Actividades Guiadas
+
 
 
 TODO
