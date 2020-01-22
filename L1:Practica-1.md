@@ -147,13 +147,20 @@ Para acceder a la wiki hay que pinchar sobre la **pestaña wiki**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-08.png)
 
-Tiene un aspecto como el siguiente:
+También disponemos de su enlace ([https://github.com/Obijuan/3D-parts/wiki](https://github.com/Obijuan/3D-parts/wiki)) para acceder como si fuese una página web cualquier. Tiene un **aspecto** como el siguiente
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-09.png)
 
+Ahora podemos navegar normalmente. Esta documentación que están leyendo, del Laboratorio de Construcción de Servicios y Aplicaciones Audiovisuales está alojada en una **wiki de Github** :-)
 
-(Mostrar la wiki de github)
+Desde la [wiki de los objetos 3D](https://github.com/Obijuan/3D-parts/wiki), accedemos al [llavero/moneda URJC](https://github.com/Obijuan/3D-parts/wiki/Llavero-moneda-URJC). Es la misma carpeta a la que hemos accedido antes, pero ahora está en una forma más sencilla para su uso
 
-TODO
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-10.png)
+
+En esta **animación** damos un **paseo** por la wiki
+
+(Animación)
+
 
 #### Viendo un proyecto: FreeCAD
 
