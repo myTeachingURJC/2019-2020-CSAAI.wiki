@@ -22,9 +22,6 @@
     * [Nuestra cuenta en Github](#nuestra-cuenta-en-github)  
     * [Viendo repositorios](#viendo-repositorios)  
     * [Wikis](#wikis)
-    * [Viendo un proyecto: FreeCAD](#viendo-un-proyecto-freecad)  
-
-
 TODO
 
 ## Introducción
@@ -143,6 +140,10 @@ En esta **animación** vemos un **resumen** de este paseo por el repositorio
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-07.gif)
 
 #### Wikis
+
+Junto a cada **repositorio**, de manera **opcional**, se puede crear una wiki para añadir documentación, y hacer que la información sea más fácil de mostrar a los usuarios. Así, en el repositorio 3D-parts que vimos estamos viendo, tengo puesto un pequeño **índice** con algunas de las **piezas 3D**
+
+Para acceder a la wiki hay que pinchar sobre la **pestaña wiki**
 
 (Mostrar la wiki de github)
 
