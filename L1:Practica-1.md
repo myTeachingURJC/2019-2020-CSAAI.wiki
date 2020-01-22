@@ -117,8 +117,11 @@ Los diseños están metidos cada uno en su **carpeta**. Los repositorios los pod
 
 Seguimos cotilleando. Vamos a meternos por ejemplo en la carpeta [2017-10-09-urjc-logo](https://github.com/Obijuan/3D-parts/tree/master/2017-10-09-urjc-logo)
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-03.png)
 
+Vemos que hay **3 ficheros** y **3 carpetas**. Muchos de los ficheros son visibles pinchando directamente en ellos. Por ejemplo, vamos a ver el fichero [Logo_URJC.png](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/Logo_URJC.png)
+
+(Imagen)
 
 #### Viendo un proyecto: FreeCAD
 
