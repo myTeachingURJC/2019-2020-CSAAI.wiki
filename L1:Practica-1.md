@@ -164,6 +164,20 @@ En esta **animación** damos un **paseo** por la wiki
 
 ### Descargando un repo completo
 
+Además de bajarte ficheros individuales, puedes **descargarlos todos de golpe**. Vamos a hacer una prueba con este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (No usamos el de 3D-parts porque es muy grande y nos llevaría más tiempo)
+
+Desde la **página principal del repositorio** pinchamos en el botón verde que pone **Clone or Donwload""
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-15.png)
+
+En la ventana que se despliga, pinchamos en la parte inferior donde pone **DONWLOAD ZIP**
+
+(imagen)
+
+
+
+. El navegador nos mostrará la ventana con el fichero a descargar y
+
 TODO
 
 ### Creando el repositorio de trabajo
@@ -185,6 +199,8 @@ Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuest
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-14.png)
 
 ¡Ya tenemos nuestro repo listo para trabajar!
+
+(ANimación)
 
 TODO
 
