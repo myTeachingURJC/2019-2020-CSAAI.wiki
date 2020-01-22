@@ -95,7 +95,7 @@ En esta asignatura nos centramos en el uso de **Github**
 
 #### Nuestra cuenta en github
 
-* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario y nombre respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
+* **ACCIÓN**: ¡Créate una cuenta en [Github](https://github.com/)! Y no olvides enviarme tu nombre de usuario respondiendo al post que he puesto en Aula Virtual (Esto sólo para estudiantes de la URJC)
 
 Una vez que te tienes la **cuenta creada**, Github te habilita un **enlace** donde está recopilada toda tu información. Entre ella puedes ver un resumen de la acrtividad. Esta es la mía (que se corresponde al usuairo obijuan):
 
