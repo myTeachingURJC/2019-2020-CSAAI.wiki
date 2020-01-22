@@ -159,12 +159,7 @@ Desde la [wiki de los objetos 3D](https://github.com/Obijuan/3D-parts/wiki), acc
 
 En esta **animación** damos un **paseo** por la wiki
 
-(Animación)
-
-
-#### Viendo un proyecto: FreeCAD
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/imagen-03.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
 
 TODO
 
