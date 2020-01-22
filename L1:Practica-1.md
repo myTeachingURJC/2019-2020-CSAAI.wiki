@@ -22,6 +22,7 @@
     * [Nuestra cuenta en Github](#nuestra-cuenta-en-github)  
     * [Viendo repositorios](#viendo-repositorios)  
     * [Wikis](#wikis)  
+    * [Descargando un repo completo](#descargando-un-repo-completo)
   * [Creando el repositorio de trabajo](#creando-el-repositorio-de-trabajo)  
 TODO
 
