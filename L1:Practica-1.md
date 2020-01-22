@@ -214,7 +214,7 @@ En esta **animnación** se resume el proceso:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-20.gif)
 
-### Editor Atom
+### Atom y Github
 
 Para escribir HTML, CSS y Javascript nos vale **cualquier editor de textos**. En el laboratorio vamos a utilizar [Atom](https://atom.io/), que nos permite manejar Github muy cómodamente, de una forma gráfica, sin tener que usar la línea de comandos. Las sincronizaciones y las subidas al repo se hace de forma muy ágil
 
