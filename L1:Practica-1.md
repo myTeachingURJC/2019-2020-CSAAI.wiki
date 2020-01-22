@@ -139,7 +139,7 @@ Si entramos en el directorio **stl** y vemos el fichero [urjc-coin.stl](https://
 
 En esta **animación** vemos un **resumen** de este paseo por el repositorio
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-07.gif)
 
 #### Wikis
 
