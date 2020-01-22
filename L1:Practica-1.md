@@ -175,7 +175,11 @@ En la ventana que se despliga, pinchamos en la parte inferior donde pone **DONWL
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-16.png)
 
-El navegador nos mostrará la ventana con el fichero a descargar y
+El navegador nos mostrará la ventana con el **fichero a descargar**. Pinchamos en OK
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-17.png)
+
+El proceso lo vemos en esta **animación**: 
 
 (Imagen)
 
