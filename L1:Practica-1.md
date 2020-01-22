@@ -172,6 +172,14 @@ El repositorio es este: [2019-2020-CSAAI-Practicas](https://github.com/myTeachin
 
 Están las **carpeta**s correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
 
+Nos aparece una pantalla nueva para introducir el nombre del repositorio. Usaremos el mismo nombre: 2019-2020-CSAAI-Practicas y pinchamos en "Create repository from Template"
+
+(Imagen)
+
+Al cabo de unos segundos ya tendremos el repo creado. Lo veremos desde nuestra página principal de github
+
+
+
 (Imagen)
 
 TODO
