@@ -181,9 +181,13 @@ El navegador nos mostrará la ventana con el **fichero a descargar**. Pinchamos 
 
 El proceso lo vemos en esta **animación**: 
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-18.gif)
 
-TODO
+En la **carpeta de descargas** tendremos el fichero **RISC-V-FPGA.zip** con todos los ficheros y directorios de ese repositorio. Pero **¡OJO!**. ¡Sólo están los ficheros! Lo que nos hemos bajado **NO es el repositorio**, sino su contenido. Toda la información sobre las versiones y cambios no la tenemos
+
+Este fichero lo **descomprimimos** normalmente y ya tenemos acceso a todos los ficheros y carpetas
+
+(Animación)
 
 ### Creando el repositorio de trabajo
 
