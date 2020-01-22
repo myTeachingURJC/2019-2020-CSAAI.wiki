@@ -20,7 +20,9 @@
   * [Previo: Ver la ventana del profesor](#previo-ver-la-ventana-del-profesor)
   * [Introducción a Github](#introducci%C3%B3n-a-github)  
     * [Nuestra cuenta en Github](#nuestra-cuenta-en-github)  
+    * [Viendo repositorios](#viendo-repositorios)  
     * [Viendo un proyecto: FreeCAD](#viendo-un-proyecto-freecad)  
+
 
 TODO
 
