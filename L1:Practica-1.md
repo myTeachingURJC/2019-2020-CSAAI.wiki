@@ -121,7 +121,11 @@ Seguimos cotilleando. Vamos a meternos por ejemplo en la carpeta [2017-10-09-urj
 
 Vemos que hay **3 ficheros** y **3 carpetas**. Muchos de los ficheros son visibles pinchando directamente en ellos. Por ejemplo, vamos a ver el fichero [Logo_URJC.png](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/Logo_URJC.png)
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-04.png)
+
+Como es un **fichero png** (imagen), Github nos lo muestra como imagen. Si queremos **bajarlo**, no hay más que pinchar en el botón superior derecho que dice **DOWNLOADS**
+
+TODO
 
 #### Viendo un proyecto: FreeCAD
 
