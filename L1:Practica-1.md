@@ -25,6 +25,7 @@
     * [Descargando un repo completo](#descargando-un-repo-completo)
   * [Creando el repositorio de trabajo](#creando-el-repositorio-de-trabajo)  
   * [Editor Atom](#editor-atom)  
+    * [Clonando el repositorio de trabajo](#clonando-el-repositorio-de-trabajo)  
 TODO
 
 ## Introducción
