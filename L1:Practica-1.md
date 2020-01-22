@@ -170,6 +170,8 @@ El repositorio es este: [2019-2020-CSAAI-Practicas](https://github.com/myTeachin
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)
 
+Están las **carpeta**s correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
+
 (Imagen)
 
 TODO
