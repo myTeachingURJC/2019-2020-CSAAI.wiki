@@ -21,6 +21,7 @@
   * [Introducción a Github](#introducci%C3%B3n-a-github)  
     * [Nuestra cuenta en Github](#nuestra-cuenta-en-github)  
     * [Viendo repositorios](#viendo-repositorios)  
+    * [Wikis](#wikis)
     * [Viendo un proyecto: FreeCAD](#viendo-un-proyecto-freecad)  
 
 
