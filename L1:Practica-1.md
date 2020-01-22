@@ -133,6 +133,11 @@ Vamos a **visualizar** este otro fichero [logo-urjc.svg](https://github.com/Obij
 
 Como se trata de un **fichero de texto** (el formato .svg es un texto plano), en vez del botón de Download nos pararece **RAW**. Para **descargarlo** no hay más que apretar con el **botón derecho** y seleccionar la opción de "Guardar enlace como" (Save link as)
 
+(Ejemplo de fichero STL)  
+(Ejemplo de animación)
+
+(Mostrar la wiki de github)
+
 TODO
 
 #### Viendo un proyecto: FreeCAD
