@@ -129,7 +129,9 @@ Cualquier fichero lo podemos **bajar** del repositorio, y **NO HACE FALTA ESTAR*
 
 Vamos a **visualizar** este otro fichero [logo-urjc.svg](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/logo-urjc.svg). Es un dibujo, en formato en formato vectorial [SVG](https://es.wikipedia.org/wiki/Gr%C3%A1ficos_vectoriales_escalables)
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-05.png)
+
+Como se trata de un **fichero de texto** (el formato .svg es un texto plano), en vez del botón de Download nos pararece **RAW**. Para **descargarlo** no hay más que apretar con el **botón derecho** y seleccionar la opción de "Guardar enlace como" (Save link as)
 
 TODO
 
