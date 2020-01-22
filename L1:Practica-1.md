@@ -172,11 +172,11 @@ Desde la **página principal del repositorio** pinchamos en el botón verde que 
 
 En la ventana que se despliga, pinchamos en la parte inferior donde pone **DONWLOAD ZIP**
 
-(imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-16.png)
 
+El navegador nos mostrará la ventana con el fichero a descargar y
 
-
-. El navegador nos mostrará la ventana con el fichero a descargar y
+(Imagen)
 
 TODO
 
@@ -188,7 +188,7 @@ El repositorio es este: [2019-2020-CSAAI-Practicas](https://github.com/myTeachin
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-12.png)
 
-Están las **carpeta**s correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
+Están las **carpetas** correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
 
 Nos aparece una pantalla nueva para **introducir el nombre del repositorio**. Usaremos el mismo nombre: **2019-2020-CSAAI-Practicas** y pinchamos en **Create repository from Template**
 
