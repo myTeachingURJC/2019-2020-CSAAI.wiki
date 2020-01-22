@@ -162,6 +162,10 @@ En esta **animación** damos un **paseo** por la wiki
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-11.gif)
 
+### Descargando un repo completo
+
+TODO
+
 ### Creando el repositorio de trabajo
 
 En esta asignatura, las prácticas las guardaréis en un **repositorio de Github**. Lo vamos a crear a partir de un **repositorio plantilla** que ya he configurado yo para vosotros
@@ -172,15 +176,15 @@ El repositorio es este: [2019-2020-CSAAI-Practicas](https://github.com/myTeachin
 
 Están las **carpeta**s correspondienes a las **5 prácticas** a realizar, así como el fichero **README.md**. Para crearos vuestro repositorio de trabajo a partir de este, pinchar en el botón que pone **Use this template**, en verde
 
-Nos aparece una pantalla nueva para introducir el nombre del repositorio. Usaremos el mismo nombre: 2019-2020-CSAAI-Practicas y pinchamos en "Create repository from Template"
+Nos aparece una pantalla nueva para **introducir el nombre del repositorio**. Usaremos el mismo nombre: **2019-2020-CSAAI-Practicas** y pinchamos en **Create repository from Template**
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-13.png)
 
-Al cabo de unos segundos ya tendremos el repo creado. Lo veremos desde nuestra página principal de github
+Al cabo de unos segundos ya tendremos el **repo creado**. Lo veremos desde nuestra **página principal de github**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-14.png)
 
-
-(Imagen)
+¡Ya tenemos nuestro repo listo para trabajar!
 
 TODO
 
