@@ -133,8 +133,15 @@ Vamos a **visualizar** este otro fichero [logo-urjc.svg](https://github.com/Obij
 
 Como se trata de un **fichero de texto** (el formato .svg es un texto plano), en vez del botón de Download nos pararece **RAW**. Para **descargarlo** no hay más que apretar con el **botón derecho** y seleccionar la opción de "Guardar enlace como" (Save link as)
 
-(Ejemplo de fichero STL)  
-(Ejemplo de animación)
+Si entramos en el directorio **stl** y vemos el fichero [urjc-coin.stl](https://github.com/Obijuan/3D-parts/blob/master/2017-10-09-urjc-logo/stl/urjc-coin.stl), como se trata de un diseño 3D, Github nos lo renderiza y nos permite **rotarlo** y verlo desde **diferentes ángulos**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/github-06.png)
+
+En esta **animación** vemos un **resumen** de este paseo por el repositorio
+
+(Animación)
+
+#### Wikis
 
 (Mostrar la wiki de github)
 
