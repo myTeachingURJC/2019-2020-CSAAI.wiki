@@ -23,7 +23,7 @@
     * [Wikis](#wikis)  
     * [Descargando un repo completo](#descargando-un-repo-completo)
   * [Creando el repositorio de trabajo](#creando-el-repositorio-de-trabajo)  
-  * [Editor Atom](#editor-atom)  
+  * [Atom y Github](#atom-y-github)  
     * [Clonando el repositorio de trabajo](#clonando-el-repositorio-de-trabajo)  
 TODO
 
