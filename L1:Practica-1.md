@@ -21,7 +21,8 @@
   * [Introducción a Github](#introducci%C3%B3n-a-github)  
     * [Nuestra cuenta en Github](#nuestra-cuenta-en-github)  
     * [Viendo repositorios](#viendo-repositorios)  
-    * [Wikis](#wikis)
+    * [Wikis](#wikis)  
+  * [Creando el repositorio de trabajo](#creando-el-repositorio-de-trabajo)  
 TODO
 
 ## Introducción
