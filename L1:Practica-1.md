@@ -259,6 +259,8 @@ El contenido del repositorio en github se **copia** a tu **ordenador local** y s
 
 #### Modificando un fichero
 
+Vamos a aprender a modificar un fichero y subir las modificaciones al repositorio de github. Seleccioamos...
+
 * Introducir una cadena en el readme de la P1, para probar
 * Grabar
 * Sale naranja! --> Significa que está cambiado con respecto a la version anterior
