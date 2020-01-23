@@ -236,6 +236,12 @@ Se nos habre una **ventana nueva** y escribirmos **clone**. Nos aparece en la pa
 
 **Pinchamos** sobre esa opción, y nos aparece una nueva ventana
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-04.png)
+
+Tenemos que introducir en la línea superior el **identificador del repositorio** que queremos clonar. Para obtenerlos nos vamos a nuestra página de github y entramos en nuestro repositorio de trabajo, que hemos creado en el apartado anterior. Pinchamos en el botón **Clone or Download** y luego en el botón de la derecha para **copiar** el identificador
+
+(imagen)
+
 (Ventana)
 
 * Clonar: Es una acción poco frecuente, no está en el menú
