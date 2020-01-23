@@ -21,9 +21,9 @@
 
 ## Práctica 1: CV
 
-[L0: Práctica 1-1]  
-[L1: Práctica 1-2]  
-[L2: Práctica 1-3]  
+[L1: Prác 1-1. Github](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L1:Practica-1)  
+[L2: Práctica 1-2]  
+[L3: Práctica 1-3]  
 
 ## Práctica 2: 
 [L3: Práctica 2-1]  
