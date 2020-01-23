@@ -255,6 +255,10 @@ Ahora volvemos al **ATOM** y pegamos el identificador en la casilla **Clone**:
 
 El contenido del repositorio en github se **copia** a tu **ordenador local** y se abre el proyecto en Atom. En la parte de la izquierda podrás ver todos los ficheros del repositorio. Pero ahora están en tu ordenador
 
+El proceso se resume en esta **animación**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-08.gif)
+
 ¡Enhorabuena! ¡Has clonado tu primer proyecto desde Atom! 🙂
 
 #### Modificando un fichero
