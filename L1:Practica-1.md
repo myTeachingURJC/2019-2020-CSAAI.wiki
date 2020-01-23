@@ -31,9 +31,9 @@
   * [Visualizando un fichero HTML](#visualizando-un-fichero-html)  
   * [Configurar el respositorio como página web](#configurar-el-repositorio-como-p%C3%A1gina-web)  
 * [Ejercicios](#ejercicios)
-
-
-TODO
+* [Autores](#autores)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
 
 ## Introducción
 
