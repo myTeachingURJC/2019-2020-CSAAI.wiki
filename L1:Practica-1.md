@@ -263,7 +263,11 @@ El proceso se resume en esta **animación**:
 
 #### Modificando un fichero
 
-Vamos a aprender a modificar un fichero y subir las modificaciones al repositorio de github. Seleccioamos...
+Vamos a aprender a **modificar un fichero** y **subir** las modificaciones al repositorio de github. Desde el Atom pinchamos en el fichero **README.md** para abrirlo
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-09.png)
+
+**Añadimos** un texto, por ejemplo "*Esto es una frase añadida al fichero Readme.md*", y **guardamos** el fichero (File/Save o dándole a Ctrl-S)
 
 * Introducir una cadena en el readme de la P1, para probar
 * Grabar
