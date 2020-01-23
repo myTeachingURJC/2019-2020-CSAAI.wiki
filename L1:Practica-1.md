@@ -309,9 +309,9 @@ Nos vamos a la **web de github** a comprobar si el cambio que hemos hecho está 
 
 En esta **animación** se muestra el proceso completo, subiendo **otra modificación**:
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-18.gif)
 
-
-
+#### Descartando cambios
 
 * Descartar cambios....
 * Volver a modificar algo
