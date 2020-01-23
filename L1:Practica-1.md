@@ -250,15 +250,11 @@ Ahora volvemos al **ATOM** y pegamos el identificador en la casilla **Clone**:
 
 **Asegúrate** otra vez que es el **repo de trabajo correcto**. En vez de Obijuan debe estar **tu usuario de github**. en la parte inferior debe poner el lugar donde quieres que se te clone el repositorio. Por defecto te lo guarda en el **directorio github** en tu carpeta de usuario. Yo lo voy a dejar así, pero pon ahí el directorio que quieras. Luego pincha en **clone**
 
-(Ventana)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-07.png)
 
-* Clonar: Es una acción poco frecuente, no está en el menú
-* Dos formas de abrir el menú de clonar:  Alt+G =
-* Forma larga: View/Toggle command palette,  "clone" --> Github:Clone 
-* Ir a la página del repo a clona. Pinchar en Clone y copiar
-* Volver al Atom y pegar
-* Se clona el repositorio
-* En el Atom nos aparece el proyecto completo
+El contenido del repositorio en github se **copia** a tu **ordenador local** y se abre el proyecto en Atom. En la parte de la izquierda podrás ver todos los ficheros del repositorio. Pero ahora están en tu ordenador
+
+¡Enhorabuena! ¡Has clonado tu primer proyecto desde Atom! 😀
 
 #### Actualizando el README
 
