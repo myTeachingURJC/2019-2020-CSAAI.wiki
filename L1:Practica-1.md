@@ -26,6 +26,7 @@
   * [Atom y Github](#atom-y-github)  
     * [Clonando el repositorio de trabajo](#clonando-el-repositorio-de-trabajo)  
     * [Modificando un fichero](#modificando-un-fichero)  
+    * [Descartando cambios](#descartando-cambios)  
 TODO
 
 ## Introducción
