@@ -324,8 +324,7 @@ Imagínate que has hecho **cambios** en un fichero, por ejemplo en el Readme.md,
 
 Se **recuperará** el fichero tal cual estaba en su **última versión**, antes de la modificación. En esta animación se muestra en funcionamiento
 
-
-* Descartar cambios....
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-21.gif)
 
 #### Añadiendo un fichero
 
