@@ -378,7 +378,7 @@ Otra forma de visualizar las páginas web es desde el **gestor de archivos**. No
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-32.gif)
 
-### Configurar repo como página web
+### Configurar el repositorio como página web
 
 
 
