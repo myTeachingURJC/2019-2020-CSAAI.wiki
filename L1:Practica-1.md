@@ -339,9 +339,13 @@ El fichero nuevo nos aparece en **color Verde**. Esto es para indicar que se tra
 
 Ahora añadimos un **comentario** y pinchamos en **commit to master** 
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-24.png)
 
+Ahora el fichero **test2.txt** aparece con el **mismo color** que el resto de ficheros del repositorio. Por último, pinchamos en **Push** para subirlo a Github. Nos conectamos a la web para comprobarlo:
 
- y luego en Push. Exactamente igual que cuando subimos otro cambio cualquier. 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-25.png)
+
+¡Hemos añadido nuestro primer fichero! 🙂
 
 #### Visualizando el HTML
 
