@@ -363,6 +363,10 @@ Pinchamos en la parte inferior donde pone **install** y en la caja de búsqueda 
 
 Buscamos la extensión llamada **atom-html-preview** y pinchamos en **Install**. Al cabo de unos segundos la tendremos instalada 
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-29.png)
+
+**Cerramos** la pestaña de **Settings** y le damos a la opción **Packages/Preview HTML/Enbable Preview**
+
 * comprobar extensiones/instalar:  edit/preferencies/Packages
 * Visualizar la página desde atom
 * Previsualizar la página desde el navegador: doble click desde nautilus
