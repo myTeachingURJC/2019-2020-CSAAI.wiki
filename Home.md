@@ -50,7 +50,7 @@
 * [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)
 * [Alicia Gordo Azabal](https://github.com/aliciagaz)
 * [María de la Osa Martínez](https://github.com/mdelaosa)
-* [](https://github.com/)
+* [Lorena Lago Jaime](https://github.com/llago2017)
 * [](https://github.com/)
 
 # Cursos anteriores
