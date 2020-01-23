@@ -287,7 +287,11 @@ Ahora escribimos un comentario en la caja que pone **Commit message**. Este come
 
 Y pulsamos el botón **Commit to master**. Esto hará que nuestra modificación **entre en el repositorio.** Pero... **¡Ojo!** Sólo en el **repositorio local**. Todavía **NO** está subido a github
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-14.png)
 
+En la parte inferior derecha, veremos el comentario que hemos introducido. Ahora el fichero Readme.md es la última versión, y por tanto ya **NO aparece en Naranja**. ¡Los cambios están en el repositorio!
+
+El último paso es subirlo a Github. Para ello pinchamos en **botón inferior** que pone **Push**
 
 
 * Descartar cambios....
