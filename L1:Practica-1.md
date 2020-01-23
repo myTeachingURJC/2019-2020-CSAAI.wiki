@@ -291,7 +291,26 @@ Y pulsamos el botón **Commit to master**. Esto hará que nuestra modificación 
 
 En la parte inferior derecha, veremos el comentario que hemos introducido. Ahora el fichero Readme.md es la última versión, y por tanto ya **NO aparece en Naranja**. ¡Los cambios están en el repositorio!
 
-El último paso es subirlo a Github. Para ello pinchamos en **botón inferior** que pone **Push**
+El último paso es subirlo a Github. Para ello pinchamos en **botón inferior** que pone **Push(1)**. Este 1 entre paréntesis nos indica que tenemos 1 cambio pendiente de subir al repositorio
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-15.png)
+
+Si es la primera vez que accedemos, nos pedirá el **login** y **password** de Github. El resto de veces ya lo recordará y no tendremos que introducirlo de nuevo
+
+Cuando ha terminado, veremos que el botón inferior ha cambiado el nombre a **Fetch** (Si pone Push es que no ha sido capaz de subirlo)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-16.png)
+
+Nos vamos a la **web de github** a comprobar si el cambio que hemos hecho está subido
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-17.png)
+
+¡Ya hemos subido a github nuestra primera contribución! 🙂
+
+En esta **animación** se muestra el proceso completo, subiendo **otra modificación**:
+
+
+
 
 
 * Descartar cambios....
