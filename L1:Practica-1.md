@@ -29,6 +29,7 @@
     * [Descartando cambios](#descartando-cambios)  
     * [Añadiendo un fichero](#a%C3%B1adiendo-un-fichero)  
   * [Visualizando un fichero HTML](#visualizando-un-fichero-html)  
+  * [Configurar el respositorio como página web](#configurar-el-repositorio-como-p%C3%A1gina-web)  
 TODO
 
 ## Introducción
