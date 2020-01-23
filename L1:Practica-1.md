@@ -333,7 +333,15 @@ Para meter un **fichero nuevo** en el repositorio, primero lo creamos en **local
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-22.png)
 
-* Ejemplo: Añadiendo un fichero
+El fichero nuevo nos aparece en **color Verde**. Esto es para indicar que se trata de un fichero que **NO ESTÁ en el repositorio**. Para subirlo hacemos lo mismo: Hacemos **doble click** en su nombre (en el panel de la derecha) y nos pasa a la zona inferior
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-23.png)
+
+Ahora añadimos un **comentario** y pinchamos en **commit to master** 
+
+
+
+ y luego en Push. Exactamente igual que cuando subimos otro cambio cualquier. 
 
 #### Visualizando el HTML
 
