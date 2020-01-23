@@ -240,7 +240,15 @@ Se nos habre una **ventana nueva** y escribirmos **clone**. Nos aparece en la pa
 
 Tenemos que introducir en la línea superior el **identificador del repositorio** que queremos clonar. Para obtenerlos nos vamos a nuestra página de github y entramos en nuestro repositorio de trabajo, que hemos creado en el apartado anterior. Pinchamos en el botón **Clone or Download** y luego en el botón de la derecha para **copiar** el identificador
 
-(imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-05.png)
+
+**¡¡Asegúrate que es TU REPOSITORIO!!** (y NO el mío!!!!). Para ilustrar este ejemplo estoy usando el repositorio que he creado en mi cuenta, pero debes usar el tuyo. Lo reconocerás porque comenzará con tu nombre del usuario en github (en vez de Obijuan)
+
+Ahora volvemos al **ATOM** y pegamos el identificador en la casilla **Clone**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-06.png)
+
+**Asegúrate** otra vez que es el **repo de trabajo correcto**. En vez de Obijuan debe estar **tu usuario de github**. en la parte inferior debe poner el lugar donde quieres que se te clone el repositorio. Por defecto te lo guarda en el **directorio github** en tu carpeta de usuario. Yo lo voy a dejar así, pero pon ahí el directorio que quieras. Luego pincha en **clone**
 
 (Ventana)
 
