@@ -232,6 +232,11 @@ Como la acción de clonar no se hace con mucha frecuencia (sólo una vez cada ve
 
 Se nos habre una **ventana nueva** y escribirmos **clone**. Nos aparece en la parte inferior la opción **Github:Clone**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-03.png)
+
+**Pinchamos** sobre esa opción, y nos aparece una nueva ventana
+
+(Ventana)
 
 * Clonar: Es una acción poco frecuente, no está en el menú
 * Dos formas de abrir el menú de clonar:  Alt+G =
