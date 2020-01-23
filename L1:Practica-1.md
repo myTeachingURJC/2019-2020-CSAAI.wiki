@@ -381,15 +381,21 @@ Otra forma de visualizar las páginas web es desde el **gestor de archivos**. No
 
 ### Configurar el repositorio como página web
 
+Las **páginas web** que hagamos queremos que sean públicas, y accesibles desde cualquier parte, como cualquier otra web. Para eso tenemos que meterlas en un **servidor web**. Github permite **configurar los repositorios** para se sean páginas webs, y que estén accesible
 
+Para hacerlo vete a tu **repositorio de trabajo** en github y pincha en la opción de Settings que se encuentra en la derecha:
 
-* **Configura tu repositorio 2018-19-CSAAI-Practicas** como una **página web**: Vete a la pestaña **Settings** y busca la zona donde pone **Github Pages**. Hay un botón debajo de **Sources**, que por defecto está a **None**:
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-33.png)
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-02.png)
+Cambia la opción debajo de Source. Inicialmente está a **None**.  Selecciona **Master branch** y Pulsa **SAVE**
 
-Cámbialo a **Máster branch** y aprieta el botón SAVE. Al cabo de un tiempo te aparece un mensaje con fondo verde indicándola la **URL** desde al cual podrás ver tu **página html**
+Aparecerá el enlace de la página asociada a tu repositorio:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L01-Practica-1/web-01.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-34.png)
+
+El enlace de este ejemplo es: https://obijuan.github.io/2019-2020-CSAAI-Practicas/
+
+Para visualizar la página web añade al final P1/index.html. Obndrás una dirección como esta, pero con tu nombre de usuario en vez de obijuan:  [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html)
 
 ### Subir mi primera web
 
