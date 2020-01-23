@@ -27,6 +27,7 @@
     * [Clonando el repositorio de trabajo](#clonando-el-repositorio-de-trabajo)  
     * [Modificando un fichero](#modificando-un-fichero)  
     * [Descartando cambios](#descartando-cambios)  
+    * [Añadiendo un fichero](#a%C3%B1adiendo-un-fichero)  
 TODO
 
 ## Introducción
