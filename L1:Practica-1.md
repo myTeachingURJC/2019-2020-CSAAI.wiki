@@ -226,6 +226,12 @@ Vamos a aprender a **clonar repositorio**s desde el **Atom**. Lo **abrimos** y n
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-01.png)
 
+Como la acción de clonar no se hace con mucha frecuencia (sólo una vez cada vez que trabajamos en un nuevo proyecto), no está disponible de forma directa en la interfaz de Atom. Para acceder a ella hay que hacerlo a través del panel de comandos. Para ello nos vamos a la opción **View/Toggle command Palette** (Ctrl-shit-P)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-02.png)
+
+Se nos habre una **ventana nueva** y escribirmos **clone**. Nos aparece en la parte inferior la opción **Github:Clone**
+
 
 * Clonar: Es una acción poco frecuente, no está en el menú
 * Dos formas de abrir el menú de clonar:  Alt+G =
