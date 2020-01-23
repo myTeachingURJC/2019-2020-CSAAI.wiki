@@ -275,12 +275,8 @@ Vemos que el nombre del fichero **Readme.md** ha **cambiado de color**. Ahora es
 
 Para **subir** estos cambios al repositorio, pinchamos en el botón **Git** que se encuentra en la parte inferior derecha del Atom. Esto nos abre un **nuevo panel** que se sitúa en la parte de la derecha
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-11.png)
 
-
-* Introducir una cadena en el readme de la P1, para probar
-* Grabar
-* Sale naranja! --> Significa que está cambiado con respecto a la version anterior
 * Descartar cambios....
 * Volver a modificar algo
 * Marcar para subir
