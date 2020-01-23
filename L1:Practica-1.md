@@ -220,9 +220,12 @@ Para escribir HTML, CSS y Javascript nos vale **cualquier editor de textos**. En
 
 #### Clonando el repositorio de trabajo
 
-* TODO: Pendiente de documentar. En clase lo haremos en directo
-* Lanzar Atom
-* Asegurarse que no hay ningún proyecto abierto (File new windows)
+Para trabajar con nuestro repositorio necesitamos tener una copia local en nuestro ordenador. Esta operación se denomina **clonar el repositorio**, y se realiza **sólo una vez** por cada máquina en la que vamos a trabajar
+
+Vamos a aprender a **clonar repositorio**s desde el **Atom**. Lo **abrimos** y nos aseguramos que no hay ningún proyecto anterior abierto. Si hubiese algún proyecto que se haya abierto por defecto, pinchamos en **File/New Windows** para que nos aparezca una nueva **ventana limpia**
+
+(Dibujo)
+
 * Clonar: Es una acción poco frecuente, no está en el menú
 * Dos formas de abrir el menú de clonar:  Alt+G =
 * Forma larga: View/Toggle command palette,  "clone" --> Github:Clone 
