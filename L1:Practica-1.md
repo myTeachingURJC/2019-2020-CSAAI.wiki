@@ -25,6 +25,7 @@
   * [Creando el repositorio de trabajo](#creando-el-repositorio-de-trabajo)  
   * [Atom y Github](#atom-y-github)  
     * [Clonando el repositorio de trabajo](#clonando-el-repositorio-de-trabajo)  
+    * [Modificando un fichero](#modificando-un-fichero)  
 TODO
 
 ## Introducción
