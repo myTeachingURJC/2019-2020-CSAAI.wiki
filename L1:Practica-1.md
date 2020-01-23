@@ -330,10 +330,6 @@ Se **recuperará** el fichero tal cual estaba en su **última versión**, antes 
 #### Añadiendo un fichero
 
 * Ejemplo: Añadiendo un fichero
-* Ejemplo: Añadiendo un directorio
-* Ejemplo: Eliminando un fichero
-* Probando el pull: MOdificar el readme desde github
-* Hacer pull desde atom
 
 #### Visualizando el HTML
 
