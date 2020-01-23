@@ -347,10 +347,22 @@ Ahora el fichero **test2.txt** aparece con el **mismo color** que el resto de fi
 
 ¡Hemos añadido nuestro primer fichero! 🙂
 
-#### Visualizando el HTML
+### Visualizando un fichero HTML
 
-* Abrir index.html
-* Comprobar si resaltado de sintaxis y previsualizacion
+Las **páginas web** están en **ficheros HTML**. Todavía no sabemos crearlos, pero en el directorio P1 hay uno de ejemplo, muy simple: index.html. Si desde el Atom pinchamos en este fichero, se nos abrirá. Los **elementos HTML** aparecerán **resaltados**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-26.png)
+
+Los ficheros HTML los podemos visualizar directamente desde el Atom. Para ello es necesario instalar la extensión **Atom-html-previw**. Para ello pichamos en **Edit/Preferences**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-27.png)
+
+Pinchamos en la parte inferior donde pone **install** y en la caja de búsqueda escribimos "atom-html"
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-28.png)
+
+Buscamos la extensión llamada **atom-html-preview** y pinchamos en **Install**. Al cabo de unos segundos la tendremos instalada 
+
 * comprobar extensiones/instalar:  edit/preferencies/Packages
 * Visualizar la página desde atom
 * Previsualizar la página desde el navegador: doble click desde nautilus
