@@ -256,7 +256,7 @@ El contenido del repositorio en github se **copia** a tu **ordenador local** y s
 
 ¡Enhorabuena! ¡Has clonado tu primer proyecto desde Atom! 🙂
 
-#### Actualizando el README
+#### Modificando un fichero
 
 * Introducir una cadena en el readme de la P1, para probar
 * Grabar
