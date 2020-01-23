@@ -395,7 +395,11 @@ Aparecerá el enlace de la página asociada a tu repositorio:
 
 El enlace de este ejemplo es: https://obijuan.github.io/2019-2020-CSAAI-Practicas/
 
-Para visualizar la página web añade al final P1/index.html. Obndrás una dirección como esta, pero con tu nombre de usuario en vez de obijuan:  [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html)
+Para **visualizar la página web** añade al final **P1/index.htm**l. Obtendrás una dirección como esta, pero con tu nombre de usuario en vez de obijuan:  [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html)
+
+Si pones ese enlace en el navegador, verás la página web:
+
+
 
 ### Subir mi primera web
 
