@@ -315,15 +315,9 @@ En esta **animación** se muestra el proceso completo, subiendo **otra modificac
 #### Descartando cambios
 
 * Descartar cambios....
-* Volver a modificar algo
-* Marcar para subir
-* Meter en repo local: commit
-* Subir al repo de github: push!
-* NOTA: Si git no configurado, saldrá error: 
-```
-git config user.email "obijuan.cube@gmail.com"
-git config user.name "obijuan-test"
-```
+
+#### Añadiendo un fichero
+
 * Ejemplo: Añadiendo un fichero
 * Ejemplo: Añadiendo un directorio
 * Ejemplo: Eliminando un fichero
