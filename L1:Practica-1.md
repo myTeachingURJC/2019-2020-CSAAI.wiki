@@ -277,6 +277,10 @@ Para **subir** estos cambios al repositorio, pinchamos en el botón **Git** que 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-11.png)
 
+En este panel nos saldrán todos los ficheros que ha sufrido alguna **modificación**. Nosotros sólo tenemos uno. El siguiente paso es hacer **doble-click** en los **ficheros modificados** que **queremos subir** al repositorio. Al hacerlo, el fichero pasará a la parte inferior del panel
+
+(Imagen)
+
 * Descartar cambios....
 * Volver a modificar algo
 * Marcar para subir
