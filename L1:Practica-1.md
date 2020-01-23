@@ -216,7 +216,7 @@ En esta **animnación** se resume el proceso:
 
 ### Atom y Github
 
-Para escribir HTML, CSS y Javascript nos vale **cualquier editor de textos**. En el laboratorio vamos a utilizar [Atom](https://atom.io/), que nos permite manejar Github muy cómodamente, de una forma gráfica, sin tener que usar la línea de comandos. Las sincronizaciones y las subidas al repo se hace de forma muy ágil
+Para escribir HTML, CSS y Javascript nos vale **cualquier editor de textos**. En el laboratorio vamos a utilizar [Atom](https://atom.io/), que nos permite manejar Github muy cómodamente, de una forma gráfica, sin tener que usar la línea de comandos. Las sincronizaciones y las subidas al repo se hacen de forma muy ágil
 
 #### Clonando el repositorio de trabajo
 
@@ -224,7 +224,8 @@ Para trabajar con nuestro repositorio necesitamos tener una copia local en nuest
 
 Vamos a aprender a **clonar repositorio**s desde el **Atom**. Lo **abrimos** y nos aseguramos que no hay ningún proyecto anterior abierto. Si hubiese algún proyecto que se haya abierto por defecto, pinchamos en **File/New Windows** para que nos aparezca una nueva **ventana limpia**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-01.png)
+
 
 * Clonar: Es una acción poco frecuente, no está en el menú
 * Dos formas de abrir el menú de clonar:  Alt+G =
