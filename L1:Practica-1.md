@@ -28,6 +28,7 @@
     * [Modificando un fichero](#modificando-un-fichero)  
     * [Descartando cambios](#descartando-cambios)  
     * [Añadiendo un fichero](#a%C3%B1adiendo-un-fichero)  
+  * [Visualizando un fichero HTML](#visualizando-un-fichero-html)  
 TODO
 
 ## Introducción
