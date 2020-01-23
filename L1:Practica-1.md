@@ -375,14 +375,11 @@ Nos aparecerá un **panel nuevo** en la derecha con la **página web** renderiza
 
 Otra forma de visualizar las páginas web es desde el **gestor de archivos**. Nos vamos a la carpeta P1 y hacemos doble click en el fichero **index.html**. Se nos abrirá directamente en el navegador
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-32.gif)
 
-* comprobar extensiones/instalar:  edit/preferencies/Packages
-* Visualizar la página desde atom
-* Previsualizar la página desde el navegador: doble click desde nautilus
+### Configurar repo como página web
 
-### Configurar repo como visualización de páginas web
 
-Estas actividades las haremos en directo en el laboratorio
 
 * **Configura tu repositorio 2018-19-CSAAI-Practicas** como una **página web**: Vete a la pestaña **Settings** y busca la zona donde pone **Github Pages**. Hay un botón debajo de **Sources**, que por defecto está a **None**:
 
