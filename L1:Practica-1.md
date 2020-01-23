@@ -269,6 +269,15 @@ Vamos a aprender a **modificar un fichero** y **subir** las modificaciones al re
 
 **Añadimos** un texto, por ejemplo "*Esto es una frase añadida al fichero Readme.md*", y **guardamos** el fichero (File/Save o dándole a Ctrl-S)
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-10.png)
+
+Vemos que el nombre del fichero **Readme.md** ha **cambiado de color**. Ahora es **naranja**. Esto nos está indicando que ese fichero se ha **modificado** con respecto a la última versión que tenemos en el repositorio
+
+Para **subir** estos cambios al repositorio, pinchamos en el botón **Git** que se encuentra en la parte inferior derecha del Atom. Esto nos abre un **nuevo panel** que se sitúa en la parte de la derecha
+
+(Imagen)
+
+
 * Introducir una cadena en el readme de la P1, para probar
 * Grabar
 * Sale naranja! --> Significa que está cambiado con respecto a la version anterior
