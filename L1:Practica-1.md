@@ -367,6 +367,15 @@ Buscamos la extensión llamada **atom-html-preview** y pinchamos en **Install**.
 
 **Cerramos** la pestaña de **Settings** y le damos a la opción **Packages/Preview HTML/Enbable Preview**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-30.png)
+
+Nos aparecerá un **panel nuevo** en la derecha con la **página web** renderizada
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-31.png)
+
+Otra forma de visualizar las páginas web es desde el **gestor de archivos**. Nos vamos a la carpeta P1 y hacemos doble click en el fichero **index.html**. Se nos abrirá directamente en el navegador
+
+
 * comprobar extensiones/instalar:  edit/preferencies/Packages
 * Visualizar la página desde atom
 * Previsualizar la página desde el navegador: doble click desde nautilus
