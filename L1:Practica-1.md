@@ -279,7 +279,16 @@ Para **subir** estos cambios al repositorio, pinchamos en el botón **Git** que 
 
 En este panel nos saldrán todos los ficheros que ha sufrido alguna **modificación**. Nosotros sólo tenemos uno. El siguiente paso es hacer **doble-click** en los **ficheros modificados** que **queremos subir** al repositorio. Al hacerlo, el fichero pasará a la parte inferior del panel
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-12.png)
+
+Ahora escribimos un comentario en la caja que pone **Commit message**. Este comentario es **obligatorio**, o de lo contrario no podremos meter el cambio en el repositorio. Ponemos "Mi primera modificación"
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-13.png)
+
+Y pulsamos el botón **Commit to master**. Esto hará que nuestra modificación **entre en el repositorio.** Pero... **¡Ojo!** Sólo en el **repositorio local**. Todavía **NO** está subido a github
+
+
+
 
 * Descartar cambios....
 * Volver a modificar algo
