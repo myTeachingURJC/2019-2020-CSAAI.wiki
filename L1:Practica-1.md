@@ -314,6 +314,17 @@ En esta **animación** se muestra el proceso completo, subiendo **otra modificac
 
 #### Descartando cambios
 
+Imagínate que has hecho **cambios** en un fichero, por ejemplo en el Readme.md, y los has grabado.
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-19.png)
+
+ Pero resulta que te **arrepientes**, y quieres volver a la versión que tenías sin esos cambios. Sólo tienes ir al panel de la derecha, pinchar con el **botón derecho**, y seleccionar **Discard Changes**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-20.png)
+
+Se **recuperará** el fichero tal cual estaba en su **última versión**, antes de la modificación. En esta animación se muestra en funcionamiento
+
+
 * Descartar cambios....
 
 #### Añadiendo un fichero
