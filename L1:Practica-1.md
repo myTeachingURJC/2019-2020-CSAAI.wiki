@@ -329,6 +329,10 @@ Se **recuperará** el fichero tal cual estaba en su **última versión**, antes 
 
 #### Añadiendo un fichero
 
+Para meter un **fichero nuevo** en el repositorio, primero lo creamos en **local**. Desde el Atom nos vamos a la opción **File/New File**. Metemos cualquier texto, para probar. Por ejemplo: "Este es un fichero nuevo...." y lo guardamos dentro de la **carpeta P1** como **test2.txt**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-22.png)
+
 * Ejemplo: Añadiendo un fichero
 
 #### Visualizando el HTML
