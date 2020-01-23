@@ -397,11 +397,18 @@ El enlace de este ejemplo es: https://obijuan.github.io/2019-2020-CSAAI-Practica
 
 Para **visualizar la página web** añade al final **P1/index.htm**l. Obtendrás una dirección como esta, pero con tu nombre de usuario en vez de obijuan:  [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P1/index.html)
 
-Si pones ese enlace en el navegador, verás la página web:
+Si pones ese **enlace en el navegador**, verás la **página web**:
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L01/Atom-35.png)
 
+¡La página web está en el aire! ¡Cualquier puede acceder a ella! 🙂
 
-### Subir mi primera web
+## Ejercicios
+
+Como **ejercicios** para practicar haz lo siguiente:
+
+1. **Modifica** el texto de la mini-página web por otro. **Visualiza** la página en local para comprobar que ha cambiado
+2. **Súbe el nuevo fichero index.html** al repositorio. **Comprueba** que la Web se ha modificado (A veces github tarda unos minutos en actualizar la web)
 
 
 # Autor
