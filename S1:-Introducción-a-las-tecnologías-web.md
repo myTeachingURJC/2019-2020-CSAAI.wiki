@@ -1,3 +1,5 @@
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S01/Portada/Portada.png)
+
 # Sesión 1: Introducción a las tecnologías web
 
 * **Tiempo**: 2h (50 + 50min)
