@@ -87,7 +87,7 @@ Se trata de un *snippet* para crear los **encabezados H1**. Pulsamos en **TAB**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-11.png)
 
-Nos aparecen las marchas \<h1> y \</h1/> y el cursor en el interior. Escribimos *Encabezado h1*. Vemos que al volver a escribir h1 aparece el mensaje del *snippet*. Simplemente lo ignoramos y seguimos escribiendo o bien le damos a la tecla ESC para que desaparezca
+Nos aparecen las marcas **\<h1>** y **\</h1/>** y el cursor en el interior. Escribimos *Encabezado h1*. Vemos que al volver a escribir h1 aparece el mensaje del *snippet*. Simplemente lo ignoramos y **seguimos escribiendo** o bien le damos a la tecla ESC para que desaparezca
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-12.png)
 
