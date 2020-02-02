@@ -21,6 +21,10 @@
 
 ## Introducción
 
+Para escribir los ficheros HTML utilizaremos el **editor ATOM**. No hace falta que nos sepamos prácticamente nada de memoria, ya que dispone de autocompletado y de *snippets*, que hacen que la **escritura de HTML** sea **muy sencilla**. También podremos **visualizar** las páginas desde el propio **Atom**
+
+
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
