@@ -388,8 +388,9 @@ Como en cualquier lenguaje de programación, se pueden colocar comentarios (¡y 
 
 # El rincón Friki
 
-# Descargas
+* Cómo hacer un anillo básico usando sketches. FreeCAD 0.18
 
+# Descargas
 
 # Autor
 
