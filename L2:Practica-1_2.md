@@ -81,9 +81,11 @@ Vamos a hacer pruebas con los **encabezados**. Colocaremos diferentes encabezado
   </body>
 ```
 
-**NO hagas copy & paste**. Lo vamos a escribir directamente en el Atom para seguir practicando. Escribimos **h1**, y nos vuelve aparecer un mensaje en la parte inferior
+**NO hagas copy y paste**. Lo vamos a escribir directamente en el Atom para seguir practicando. Escribimos **h1**, y nos vuelve aparecer un mensaje en la parte inferior
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-10.png)
+
+Se trata de un *snippet* para crear los encabezados H1. Pulsamos en **TAB**
 
 
 
