@@ -386,6 +386,7 @@ Como en cualquier lenguaje de programación, se pueden colocar comentarios (¡y 
 * Appcache
 * Interfaz Drag and Drop
 
+# El rincón Friki
 
 # Descargas
 
