@@ -39,8 +39,11 @@ Empezamos a escribir código HTML. La **marca** que indica el comiento de códig
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-03.png)
 
-Esto es lo que se denomina un snippets (fragmento). Ha detectado que tal vez quieres utilizar un fragmento de código para comenzar una página html. Si pulsas en la tecla de **tabulación** (TAB) aparecera la **plantilla HTML**, compuesta por el inicio, cabeza y cuerpo
+Esto es lo que se denomina un snippets (fragmento). Ha detectado que tal vez quieres utilizar un fragmento de código para comenzar una página html. Si pulsas en la tecla de **tabulación** (TAB) aparecera la **plantilla HTML**, compuesta por el **inicio**, **cabeza** y **cuerpo**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-04.png)
+
+Además el curso se sitúa en el primer atributo de la marca \<html\>, donde se especifica el **idioma**. Por defecto está puesto el inglés (en). Lo cambiamos a *es* y volvemos a **pulsar TAB**
 
 
 
