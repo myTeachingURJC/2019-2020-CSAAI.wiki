@@ -5,7 +5,10 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 6 de Febrero de 2020
 * **Objetivos de la sesión**:
-  
+  * Practicar con el manejo de encabezados (h1,h2...), párrafos (p), enlaces (a), Imágenes (img), listas (ol,ul,li) y secciones genéricas (div, span)
+  * Seguir aprendiendo html con los [tutoriales del w3school](https://www.w3schools.com/html/). 
+  * Aplicar lo aprendido para la construcción de la estructura de tu cv
+  * Practicar con github  
 
 ## Contenido
 
