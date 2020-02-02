@@ -62,25 +62,20 @@ Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., 
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Listas</title>
+    <title>Encabezado</title>
   </head>
   <body>
-    <h2>Lista ordenada. Pasos:</h2>
-    <ol>
-      <li>Conectarse al servidor</li>
-      <li>Solicitar documento</li>
-      <li>Esperar respuesta</li>
-    </ol>
-    <h2>Lista no ordenada. Comprar:</h2>
-    <ul>
-      <li>Leche</li>
-      <li>Café</li>
-      <li>Pan</li>
-    </ul>
+    <h1>Encabezado H1</h1>
+    <h2>Encabezado H2</h2>
+    <h3>Encabezado h3</h3>
+    <h4>Encabezado h4</h4>
+    <h5>Encabezado h5</h5>
+    <h6>Encabezado h6</h6>
+    <p>Párrafo...</p>
   </body>
 </html>
-
 ```
+
 Al **visualizarlo** en un navegador, obtenemos lo siguiente:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/html-01.png)
