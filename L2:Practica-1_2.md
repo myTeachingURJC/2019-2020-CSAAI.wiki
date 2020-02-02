@@ -60,6 +60,8 @@ Y **pulsamos TAB** una última vez. El cursor se sitúa entre las marcas que del
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-08.png)
 
+En esta **animación** se muestra el proceso completo
+
 TODO
 
 # Autor
