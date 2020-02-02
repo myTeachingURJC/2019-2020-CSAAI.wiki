@@ -64,6 +64,29 @@ En esta **animación** se muestra el proceso completo
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-09.gif)
 
+Desde la opción 
+
+## Probando los encabezados
+
+Vamos a hacer pruebas con los **encabezados**. Colocaremos diferentes encabezados dentro del cuerpo. Este es un ejemplo: 
+
+```html
+<body>
+    <h1>Encabezado h1</h1>
+    <h2>Encabezado h2</h2>
+    <h3>Encabezado h3</h3>
+    <h4>Encabezado h4</h4>
+    <h5>Encabezado h5</h5>
+    <h6>Encabezado h6</h6>
+  </body>
+```
+
+**NO hagas copy & paste**. Lo vamos a escribir directamente en el Atom para seguir practicando. Escribimos **h1**, y nos vuelve aparecer un mensaje en la parte inferior
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-10.png)
+
+
+
 TODO
 
 # Autor
