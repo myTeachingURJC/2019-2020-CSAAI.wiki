@@ -12,6 +12,7 @@
 ## Contenido
 
 * [Descargas](#descargas)
+* [Autor](#autor)
 
 
 # Descargas
