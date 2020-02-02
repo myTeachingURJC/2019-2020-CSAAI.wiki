@@ -23,7 +23,13 @@
 
 Para escribir los ficheros HTML utilizaremos el **editor ATOM**. No hace falta que nos sepamos prácticamente nada de memoria, ya que dispone de autocompletado y de *snippets*, que hacen que la **escritura de HTML** sea **muy sencilla**. También podremos **visualizar** las páginas desde el propio **Atom**
 
+## Fichero HTML "hola mundo" desde Atom
 
+Arrancamos el Atom. Abrimos el proyecto que teníamos creado de la sesión 1 del laboratorio (L1). Para ello nos vamos a una ventana nueva de atom (File/New Window) y le damos a la opción **File/Add proyecto folder**. Selecionamos la carpeta donde habíamos clonado nuestro repositorio de trabajo: **2019-2020-CSAAI-Practicas**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-01.png)
+
+TODO
 
 # Autor
 
