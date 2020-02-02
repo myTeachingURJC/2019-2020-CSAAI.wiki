@@ -49,7 +49,7 @@ Además el curso se sitúa en el primer atributo de la marca \<html\>, donde se 
 
 Volvemos a **pulsar TAB**, y nos pasa al siguiente atributo: *dir*. Se usa para indicar la dirección de escritura del texto. En occidente usamos de **izquierda a derecha** (left-to-right: *ltr**)
 
-
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-06.png)
 
 
 TODO
