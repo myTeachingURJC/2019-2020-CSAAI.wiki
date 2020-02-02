@@ -27,13 +27,13 @@ Para escribir los ficheros HTML utilizaremos el **editor ATOM**. No hace falta q
 
 Arrancamos el Atom. Abrimos el proyecto que teníamos creado de la sesión 1 del laboratorio (L1). Para ello nos vamos a una ventana nueva de atom (File/New Window) y le damos a la opción **File/Add proyecto folder**. Selecionamos la carpeta donde habíamos clonado nuestro repositorio de trabajo: **2019-2020-CSAAI-Practicas**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-01.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-01.png)
 
 En el fichero **index.htm**l tenemos las pruebas que hicimos anteriormente. Creamos un **archivo nuevo desde cero** (File/New File), para hacer pruebas. Lo llamamos **L2-test-01.html**. Para guardar el nombre lo grabamos desde **File/Save As...**
 
 Como estamos trabajando en el **repositorio de github**, el nombre del nuevo fichero nos **aparecerá en verde**, indicando que es un archivo nuevo que **NO** se encuentra en el repositorio
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-02.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-02.png)
 
 Empezamos a escribir código HTML. La **marca** que indica el comiento de código html es **\<html\>**, por ello escribimos directamente html en el editor. Cuando vamos por las dos primeras letras "ht" veremos que nos aparece un **mensaje**
 
@@ -50,6 +50,10 @@ Además el curso se sitúa en el primer atributo de la marca \<html\>, donde se 
 Volvemos a **pulsar TAB**, y nos pasa al siguiente atributo: *dir*. Se usa para indicar la dirección de escritura del texto. En occidente usamos de **izquierda a derecha** (left-to-right: *ltr*)
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-06.png)
+
+**Pulsamos TAB** de nuevo y el cursor se nos sitúa automáticamente dentro de la **marca tittle**, en la cabeza, para **escribir el título**. Lo llamamos por ejemplo prueba-1
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-07.png)
 
 
 TODO
