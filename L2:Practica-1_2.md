@@ -37,23 +37,23 @@ Como estamos trabajando en el **repositorio de github**, el nombre del nuevo fic
 
 Empezamos a escribir código HTML. La **marca** que indica el comiento de código html es **\<html\>**, por ello escribimos directamente html en el editor. Cuando vamos por las dos primeras letras "ht" veremos que nos aparece un **mensaje**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-03.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-03.png)
 
 Esto es lo que se denomina un snippets (fragmento). Ha detectado que tal vez quieres utilizar un fragmento de código para comenzar una página html. Si pulsas en la tecla de **tabulación** (TAB) aparecera la **plantilla HTML**, compuesta por el **inicio**, **cabeza** y **cuerpo**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-04.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-04.png)
 
 Además el curso se sitúa en el primer atributo de la marca \<html\>, donde se especifica el **idioma**. Por defecto está puesto el inglés (en). Lo cambiamos a *es*
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-05.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-05.png)
 
 Volvemos a **pulsar TAB**, y nos pasa al siguiente atributo: *dir*. Se usa para indicar la dirección de escritura del texto. En occidente usamos de **izquierda a derecha** (left-to-right: *ltr*)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-06.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-06.png)
 
 **Pulsamos TAB** de nuevo y el cursor se nos sitúa automáticamente dentro de la **marca tittle**, en la cabeza, para **escribir el título**. Lo llamamos por ejemplo prueba-1
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-07.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-07.png)
 
 
 TODO
