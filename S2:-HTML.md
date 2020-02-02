@@ -55,7 +55,7 @@ Veremos algunas de las **etiquetas** más importantes de HTML
 
 Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., **h6**. Hay por tanto 6 niveles de encabezamiento. La **etiqueta h1** representa un **encabezado más general**: Capítulo, Tema... Mientras que **h6** es el encabezado **más profundo**
 
-* **Ejemplo 2**: [02-basic-headings.html](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S02-HTML/examples/02-basic-headings.html)
+* **Ejemplo 2**
 
 ```html
 <!DOCTYPE html>
