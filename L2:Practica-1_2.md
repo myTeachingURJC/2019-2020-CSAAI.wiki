@@ -55,6 +55,9 @@ Volvemos a **pulsar TAB**, y nos pasa al siguiente atributo: *dir*. Se usa para 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-07.png)
 
+Y **pulsamos TAB** una última vez. El cursor se sitúa entre las marcas que delimitan el cuerpo. El *snippet** termina aquí. Ahora ya podemos escribir normalmente
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-08.png)
 
 TODO
 
