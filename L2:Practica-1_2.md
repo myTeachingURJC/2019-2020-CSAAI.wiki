@@ -98,7 +98,15 @@ En esta **animación** se muestra la colocación de la **etiqueta h1**:
 
 Repetimos con el resto de **encabezados**: h2, h3, h4, h5 y h6. Así ha quedado el documento el ejemplo:
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-14.png)
 
+Ahora pinchamos en la opción **Packages/Preview HTML** para que se abra la ventana de **previsualizar del HTML**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-15.png)
+
+Los encabezados se muestran con el **estilo por defecto** del navegador, por lo que según aumenta el número de encabezado, el tamaño disminuye. Pero se puede establecer un estilo diferente: tamaños y colores diferentes según el tipo de encabezado. Lo veremos en las siguientes sesiones
+
+## Párrafos
 
 TODO
 
