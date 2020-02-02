@@ -31,6 +31,9 @@ Arrancamos el Atom. Abrimos el proyecto que teníamos creado de la sesión 1 del
 
 En el fichero **index.htm**l tenemos las pruebas que hicimos anteriormente. Creamos un **archivo nuevo desde cero** (File/New File), para hacer pruebas. Lo llamamos **L2-test-01.html**. Para guardar el nombre lo grabamos desde **File/Save As...**
 
+Como estamos trabajando en el **repositorio de github**, el nombre del nuevo fichero nos **aparecerá en verde**, indicando que es un archivo nuevo que **NO** se encuentra en el repositorio
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-02.png)
 
 
 
