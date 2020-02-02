@@ -35,6 +35,12 @@ Como estamos trabajando en el **repositorio de github**, el nombre del nuevo fic
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-02.png)
 
+Empezamos a escribir código HTML. La **marca** que indica el comiento de código html es **\<html\>**, por ello escribimos directamente html en el editor. Cuando vamos por las dos primeras letras "ht" veremos que nos aparece un **mensaje**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/html-03.png)
+
+Esto es lo que se denomina un snippets (fragmento). Ha detectado que tal vez quieres utilizar un fragmento de código para comenzar una página html. Si pulsas en la tecla de **tabulación** (TAB) aparecera la **plantilla HTML**, compuesta por el inicio, cabeza y cuerpo
+
 
 
 
