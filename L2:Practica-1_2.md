@@ -64,8 +64,6 @@ En esta **animación** se muestra el proceso completo
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-09.gif)
 
-Desde la opción 
-
 ## Probando los encabezados
 
 Vamos a hacer pruebas con los **encabezados**. Colocaremos diferentes encabezados dentro del cuerpo. Este es un ejemplo: 
