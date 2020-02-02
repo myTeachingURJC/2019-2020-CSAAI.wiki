@@ -111,6 +111,22 @@ Los encabezados se muestran con el **estilo por defecto** del navegador, por lo 
 
 TODO
 
+## Listas
+
+TODO
+
+## Botones
+
+TODO
+
+## Enlaces
+
+TODO
+
+## Imágenes
+
+TODO
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
