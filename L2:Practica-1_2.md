@@ -92,6 +92,10 @@ Nos aparecen las marcas **\<h1>** y **\</h1/>** y el cursor en el interior. Escr
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-12.png)
 
+En esta **animación** se muestra la colocación de la **etiqueta h1**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/html-13.gif)
+
 Repetimos con el resto de **encabezados**: h2, h3, h4, h5 y h6. Así ha quedado el documento el ejemplo:
 
 
