@@ -13,7 +13,8 @@
 
 * [Descargas](#descargas)
 * [Autor](#autor)
-* [Créditos](#creditos)
+* [Créditos](#creditos)  
+* [Licencia](#licencia)
 
 
 # Descargas
