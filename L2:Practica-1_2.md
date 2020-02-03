@@ -130,10 +130,11 @@ Primero creamos un documento nuevo: **L2-test-02.html** desde cero (usando el **
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/parrafo-01.png)
 
-**Apretamos TAB**. El cursor se nos sitúa entre las dos marcas \<p\> y \</p\n>. Escribimos el **primer párrafo**
+**Apretamos TAB**. El cursor se nos sitúa entre las dos **marcas** **\<p\>** y **\</p\n>**. Escribimos el **primer párrafo** y lo visualizamos
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/parrafo-02.png)
 
-
+Lo primero que vemos es que aunque tengamos **varias líneas** en el código HTML del párrafo, el navegador **lo visualiza todo junto**. NO lo separa en líneas. Si la información queremos que esté en una línea nueva, entonces hay que crear un **párrafo nuevo**
 
 TODO
 
