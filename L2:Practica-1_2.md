@@ -181,6 +181,16 @@ Para colocar los diferentes **items** de la lista, usamos las marchas **\<li\>**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-03.png)
 
+Pulsamos **TAB** y escribimos el item
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-04.png)
+
+(Animacion)
+
+Hacemos lo  mismo para el resto de items. Colocamos 3, por ejemplo
+
+(screenshot)
+
 ## Botones
 
 TODO
