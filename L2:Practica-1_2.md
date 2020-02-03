@@ -199,7 +199,13 @@ Creamos ahora una **lista no ordenada** de 3 items también. El proceso es exact
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-07.png)
 
-y apretamos **TAB**. 
+y apretamos **TAB**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-08.png)
+
+Ahora **introducimos los items** igual que antes, usando el **snipet li**, y previsualizamos
+
+(screenshot)
 
 ## Botones
 
