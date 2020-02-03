@@ -24,7 +24,7 @@
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
-* [Enlaces](#enlaces)
+* [Enlaces](#enlaces-1)
 
 ## Introducción
 
