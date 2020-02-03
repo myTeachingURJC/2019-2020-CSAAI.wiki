@@ -207,7 +207,7 @@ Ahora **introducimos los items** igual que antes, usando el **snipet li**, y pre
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-09.png)
 
-Como es una **lista no ordeanda**, delante de cada item aparece un círculo (en el estilo estánd del navegador)
+Como es una **lista no ordeanda**, delante de cada item aparece un círculo (en el estilo estándar del navegador)
 
 ## Botones
 
