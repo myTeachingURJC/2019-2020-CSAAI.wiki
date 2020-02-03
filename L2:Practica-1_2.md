@@ -185,7 +185,9 @@ Pulsamos **TAB** y escribimos el item
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-04.png)
 
-(Animacion)
+En esta **animación** se muestra el proceso
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-05.gif)
 
 Hacemos lo  mismo para el resto de items. Colocamos 3, por ejemplo
 
