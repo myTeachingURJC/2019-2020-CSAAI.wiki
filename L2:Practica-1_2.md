@@ -109,9 +109,9 @@ Los encabezados se muestran con el **estilo por defecto** del navegador, por lo 
 
 ## Párrafos
 
-Practicamos ahora colocando párrafos. Estos son los tres párrafos de ejemplo que situamos en el cuerpo de del ejemplo
+Practicamos ahora colocando **párrafos**. Estos son los tres párrafos de ejemplo que situamos en el cuerpo de del ejemplo
 
-```
+```html
 <p>Es es un párrafo. Puede ser todo lo extenso que se quiera
     Aunque en el HTML lo coloquemos en varias
     líneas, en el renderizado se coloca según el tamaño
@@ -130,7 +130,9 @@ Primero creamos un documento nuevo: **L2-test-02.html** desde cero (usando el **
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/parrafo-01.png)
 
-**Apretamos TAB** y escribimos el **primer párrafo**
+**Apretamos TAB**. El cursor se nos sitúa entre las dos marcas \<p\> y \</p\n>. Escribimos el **primer párrafo**
+
+
 
 
 TODO
