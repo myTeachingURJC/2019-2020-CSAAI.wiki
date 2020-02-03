@@ -130,7 +130,7 @@ Primero creamos un documento nuevo: **L2-test-02.html** desde cero (usando el **
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/parrafo-01.png)
 
-**Apretamos TAB**. El cursor se nos sitúa entre las dos **marcas** **\<p\>** y **\<p/\>**.
+**Apretamos TAB**. El cursor se nos sitúa entre las dos **marcas** **\<p\>** y **\</p\>**.
 
 En esta **animación** vemos su funcionamento
 
