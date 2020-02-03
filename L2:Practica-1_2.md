@@ -173,7 +173,7 @@ Para colocar una lista ordenada (*ordered list* en inglés) escribimos las letra
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-01.png)
 
-y pulsamos **TAB**. Nos aparecen las etiquetas \<ol\> y \</ol\> en líneas separadas, y el cursor en el centro
+y pulsamos **TAB**. Nos aparecen las etiquetas **\<ol\>** y **\</ol\>** en líneas separadas, y el cursor en el centro
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-02.png)
 
