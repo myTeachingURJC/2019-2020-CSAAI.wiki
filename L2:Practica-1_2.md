@@ -17,6 +17,7 @@
 * [Etiquetas básicas](#etiquetas-b%C3%A1sicas)
   * [Encabezados](#encabezados)  
   * [Párrafos](#p%C3%A1rrafos)  
+  * [Listas](#listas)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
