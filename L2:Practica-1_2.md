@@ -212,6 +212,18 @@ Como es una **lista no ordeanda**, delante de cada item aparece un círculo (en 
 
 ## Botones
 
+Los **botones** se colocan con las marcas **\<button\>** y **\</button\>**. Escribimos **but** para que aparezca el **snippet**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/button-01.png)
+
+y pulsamos **TAB**. Nos aparecen las marcas, pero ahora el curso no se sitúa entre ellas, sino que se posiciona en el primer campo de la marca de apertura. Es el **atributo type** que indica el **tipo de botón**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/button-02.png)
+
+
+
+
+
 TODO
 
 ## Enlaces
