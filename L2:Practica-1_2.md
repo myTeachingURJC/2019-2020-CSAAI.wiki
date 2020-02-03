@@ -177,6 +177,10 @@ y pulsamos **TAB**. Nos aparecen las etiquetas **\<ol\>** y **\</ol\>** en líne
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-02.png)
 
+Para colocar los diferentes **items** de la lista, usamos las marchas **\<li\>** y **\</li\>**. Escribimos **li** para activar el **snippet** correspondiente
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-03.png)
+
 ## Botones
 
 TODO
