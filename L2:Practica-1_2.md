@@ -18,6 +18,7 @@
   * [Encabezados](#encabezados)  
   * [Párrafos](#p%C3%A1rrafos)  
   * [Listas](#listas)  
+  * [Botones](#botones)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
