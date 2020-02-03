@@ -226,9 +226,9 @@ Al **pulsar TAB** se pasa al atributo siguiente: **name**, que sirva para identi
 
 Añadimos un **segundo botón** de la misma forma. Las marcas *button* se pueden colocar en líneas separadas
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/button-04.png)
 
-
-TODO
+Observa que a diferencia de los encabezados, párrafos y listas, **los botones se sitúan uno al lado del otro**.  (si hay espacio). Es porque son **elementos de línea** (no bloques)
 
 ## Enlaces
 
