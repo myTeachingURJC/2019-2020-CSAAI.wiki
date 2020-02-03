@@ -16,7 +16,7 @@
 * [Fichero HTML "hola mundo" desde Atom](#fichero-html-hola-mundo-desde-atom)  
 * [Etiquetas básicas](#etiquetas-b%C3%A1sicas)
   * [Encabezados](#encabezados)  
-* [Párrafos](#p%C3%A1rrafos)  
+  * [Párrafos](#p%C3%A1rrafos)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
