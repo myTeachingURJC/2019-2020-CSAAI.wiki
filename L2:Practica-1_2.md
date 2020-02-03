@@ -15,7 +15,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Fichero HTML "hola mundo" desde Atom](#fichero-html-hola-mundo-desde-atom)  
 * [Etiquetas básicas](#etiquetas-b%C3%A1sicas)
-  * [Probando los encabezados](#probando-los-encabezados)  
+  * [Encabezados](#encabezados)  
 * [Párrafos](#p%C3%A1rrafos)  
 * TODO
 * [Ejercicios](#ejercicios)
