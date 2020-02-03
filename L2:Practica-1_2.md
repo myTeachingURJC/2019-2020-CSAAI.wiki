@@ -142,8 +142,9 @@ Escribimos el **primer párrafo** y lo visualizamos
 
 Lo primero que vemos es que aunque tengamos **varias líneas** en el código HTML del párrafo, el navegador **lo visualiza todo junto**. NO lo separa en líneas. Si la información queremos que esté en una línea nueva, entonces hay que crear un **párrafo nuevo**
 
-Ahora añadimos dos párrafos nuevos. Los creamos usando el **snippet p**
+Ahora añadimos dos párrafos nuevos. Los creamos usando el **snippet p** y los previsualizamos
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/parrafo-04.png)
 
 
 TODO
