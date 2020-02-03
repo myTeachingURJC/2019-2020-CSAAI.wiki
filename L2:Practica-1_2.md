@@ -189,9 +189,17 @@ En esta **animación** se muestra el proceso
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-05.gif)
 
-Hacemos lo  mismo para el resto de items. Colocamos 3, por ejemplo
+Hacemos lo  mismo para el resto de items. Colocamos 3, por ejemplo. Los previsualizamos
 
-(screenshot)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-06.png)
+
+Cada uno de los items colocados, tiene un número delante, comenzando por el 1
+
+Creamos ahora una **lista no ordenada** de 3 items también. El proceso es exactamente igual, ahora hay que usar las marcas **\<ul\>** y **\</ul\>** (ul = unordered list. Lista no ordenada). Tecleamos **ul** para activar su **snippet**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-07.png)
+
+y apretamos **TAB**. 
 
 ## Botones
 
