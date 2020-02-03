@@ -151,12 +151,28 @@ Ahora añadimos **dos párrafos nuevos**. Los creamos usando el **snippet p** y 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/parrafo-04.png)
 
-
-TODO
-
 ## Listas
 
-TODO
+En un archivo nuevo **L2-test-03.html** vamos a crear **dos listas**, una ordenada y otra sin ordenación. Para diferenciarlas usamos dos **elementos h2**. Este es el código que se sitúa en el cuerpo:
+
+```html
+<h2>Lista ordenada. Pasos:</h2>
+    <ol>
+      <li>Conectarse al servidor</li>
+      <li>Solicitar documento</li>
+      <li>Esperar respuesta</li>
+    </ol>
+    <h2>Lista no ordenada. Comprar:</h2>
+    <li>Leche</li>
+    <li>Café</li>
+    <li>Pan</li>
+```
+
+Para colocar una lista ordenada (*ordered list* en inglés) escribimos las letras **ol** para que apareza el **snippet** correspondiente 
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/lista-01.png)
+
+y pulsamos **TAB**
 
 ## Botones
 
