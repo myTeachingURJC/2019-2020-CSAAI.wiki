@@ -220,6 +220,7 @@ y pulsamos **TAB**. Nos aparecen las marcas, pero ahora el curso no se sitúa en
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/button-02.png)
 
+Al **pulsar TAB** se pasa al atributo siguiente: **name**, que sirva para identificar el botón, pero que no cambia nada en su renderizado. Lo dejamos como están. Volvemos a **apretar TAB** y escribimos el **texto** que queremos que aparezca **dentro del botón**
 
 
 
