@@ -230,8 +230,13 @@ Añadimos un **segundo botón** de la misma forma. Las marcas *button* se pueden
 
 Observa que a diferencia de los encabezados, párrafos y listas, **los botones se sitúan uno al lado del otro**.  (si hay espacio). Es porque son **elementos de línea** (no bloques)
 
-
 ## Enlaces
+
+Para poner enlaces se usan las etiquetas **\<a\>** y **\</a\>**, y hay que utilizar el **atributo href** para colocar la URL del enlace
+
+En el editor escribir a y nos aparece la sugerencia del **snipet**:
+
+
 
 TODO
 
