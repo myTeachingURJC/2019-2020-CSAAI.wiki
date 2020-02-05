@@ -293,6 +293,18 @@ Las **imágenes** son **elementos de línea** (inline)  por lo que si colocamos 
 
 ## Secciones genéricas
 
+Hay dos tipos de **secciones genéricas**: **div**, de tipo bloque y **span**, de tipo línea. Usamos las marcas \<div\>\</div\> y \<span\>\</span\> respectivamente
+
+Al escribir **di** nos aparece el **snippet** correspondiente
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/div-01.png)
+
+Pulsamos en **TAB**, como siempre, para que se despliegue la **plantilla**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/div-02.png)
+
+(imagen)
+
 TODO
 
 # Autor
