@@ -22,6 +22,7 @@
 * [Enlaces](#enlaces)  
 * [Imágenes](#im%C3%A1genes)
 * [Secciones genérias](#secciones-gen%C3%A9ricas)
+* [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces-1)
