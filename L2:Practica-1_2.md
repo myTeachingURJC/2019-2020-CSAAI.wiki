@@ -18,9 +18,9 @@
   * [Encabezados](#encabezados)  
   * [Párrafos](#p%C3%A1rrafos)  
   * [Listas](#listas)  
-  * [Botones](#botones)  
-  * [Enlaces](#enlaces)  
-* [Secciones]()
+* [Botones](#botones)  
+* [Enlaces](#enlaces)  
+* [Secciones genérias]()
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
