@@ -303,9 +303,25 @@ Pulsamos en **TAB**, como siempre, para que se despliegue la **plantilla**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/div-02.png)
 
-(imagen)
+Por defecto aparece el atributo class. Es el que nos permite agrupar secciones genéricas. En este ejemplo No lo vamos a usar. Creamos otro Bloque div en su interior, y otro fuera. Añadimos el texto de ejemplo mostrado en la figura:
 
-TODO
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/div-03.png)
+
+Como **div** es te de **tipo bloque**, los textos se muestran uno debajo del otro, y todos con el mismo estilo
+
+Ahora dentro del **bloque 2** vamos a meter dos **secciones span**. Tecleamos **sp** y nos aparece la sugerencia de **snippet**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/div-04.png)
+
+Pulsamos en **TAB** para desplegarlo y añadimos texto:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/div-05.png)
+
+Añadimos otra sección **span** debajo y visualizamos
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/div-06.png)
+
+Los dos textos dentro de span nos salen a la **derecha del Bloque 2**, porque son elementos de línea
 
 # Autor
 
