@@ -256,6 +256,14 @@ En esta **animación** se muestra el proceso
 
 ## Imágenes
 
+Para mostrar imágenes se usa una marca especial, que sólo es de inicio:  **\<img /\>**. Al teclease img nos aparece la sugerencia de **snippet**:
+
+(image)
+
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/download/URJC-logo.jpg)
+([Descarga imagen](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/download/URJC-logo.jpg))
+
 ## Secciones genéricas
 
 TODO
