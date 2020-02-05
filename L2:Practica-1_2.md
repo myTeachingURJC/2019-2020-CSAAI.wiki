@@ -20,6 +20,7 @@
   * [Listas](#listas)  
   * [Botones](#botones)  
   * [Enlaces](#enlaces)  
+* [Secciones]()
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
@@ -115,7 +116,7 @@ Ahora pinchamos en la opción **Packages/Preview HTML** para que se abra la vent
 
 Los encabezados se muestran con el **estilo por defecto** del navegador, por lo que según aumenta el número de encabezado, el tamaño disminuye. Pero se puede establecer un estilo diferente: tamaños y colores diferentes según el tipo de encabezado. Lo veremos en las siguientes sesiones
 
-## Párrafos
+### Párrafos
 
 Practicamos ahora colocando **párrafos**. Estos son tres párrafos de ejemplo que situamos en el ejemplo que vimos en la teroría
 
@@ -154,7 +155,7 @@ Ahora añadimos **dos párrafos nuevos**. Los creamos usando el **snippet p** y 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/parrafo-04.png)
 
-## Listas
+### Listas
 
 En un archivo nuevo **L2-test-03.html** vamos a crear **dos listas**, una ordenada y otra sin ordenación. Para diferenciarlas usamos dos **elementos h2**. Este es el código que se sitúa en el cuerpo:
 
@@ -211,7 +212,7 @@ Ahora **introducimos los items** igual que antes, usando el **snipet li**, y pre
 
 Como es una **lista no ordeanda**, delante de cada item aparece un círculo (en el estilo estándar del navegador)
 
-## Botones
+### Botones
 
 Los **botones** se colocan con las marcas **\<button\>** y **\</button\>**. Escribimos **but** para que aparezca el **snippet**
 
@@ -231,11 +232,14 @@ Añadimos un **segundo botón** de la misma forma. Las marcas *button* se pueden
 
 Observa que a diferencia de los encabezados, párrafos y listas, **los botones se sitúan uno al lado del otro**.  (si hay espacio). Es porque son **elementos de línea** (no bloques)
 
+
 ## Enlaces
 
 TODO
 
 ## Imágenes
+
+## Secciones genéricas
 
 TODO
 
