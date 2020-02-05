@@ -328,7 +328,7 @@ Los dos textos dentro de span nos salen a la **derecha del Bloque 2**, porque so
 
 Continúa con la **elaboración de tu CV**. No olvides ir subiendo los cambios al repositorio, y comprobar que puedes acceder a la página web que estás creando
 
-**NOTA**: Y recuerda que el CV NO debe contener datos personales, ya que es público
+**NOTA**: Y recuerda que el CV **NO** debe contener **datos personales**, ya que es público
 
 # Autor
 
