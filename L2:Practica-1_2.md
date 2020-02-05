@@ -265,9 +265,11 @@ Pulsamos la tecla **TAB** y se nos aparece la **plantilla**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/img-02.png)
 
-En el **atributo src** ponemos el **nombre** o la **URL del fichero**. Si sólo ponemos el nombre accederá a la imagen que se encuentra en el mismo directorio donde se encuentra la página índice (index.html). También podemos poner, opcionalmente, el texto que queremos que aparezca si la imagen no se puede cargar, en el **atributo alt**. Previsualizamos:
+En el **atributo src** ponemos el **nombre** o la **URL del fichero**. Si sólo ponemos el nombre accederá a la imagen que se encuentra en el mismo directorio donde se encuentra la página índice (index.html). También podemos poner, opcionalmente, el texto que queremos que aparezca si la imagen no se puede cargar, en el **atributo alt**. **Previsualizamos**:
 
-![]()
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/img-03.png)
+
+Como estamos trabajando en local y **NO** tenemos la imagen guardada, aparece el mensaje indicado en el atributo alt. Nos **bajamos la imagen** y la guardamos en la **carpeta P1**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/download/URJC-logo.jpg)
 ([Descarga imagen](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/download/URJC-logo.jpg))
