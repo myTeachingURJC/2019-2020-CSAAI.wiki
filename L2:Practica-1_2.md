@@ -246,6 +246,11 @@ Borramos el valor que viene por defecto en href (#) y ponemos un **enlace** haci
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/enlaces-02.png)
 
+En la previsualización podemos **pinchar en el enlace**, y veremos cómo se nos carga la página enlazada
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/enlaces-04.png)
+
+En esta **animación** se muestra el proceso
 
 TODO
 
