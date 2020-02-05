@@ -282,6 +282,10 @@ Con los **atributos width** y **height** podemos cambiar el **tamaño de la imá
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/img-05.png)
 
+Las **imágenes** son **elementos de línea** (inline)  por lo que si colocamos otra imagen (por ejemplo la misma), se muestra a la **derecha** de la anterior (si hay hueco)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/img-06.png)
+
 ## Secciones genéricas
 
 TODO
