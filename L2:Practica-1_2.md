@@ -274,6 +274,14 @@ Como estamos trabajando en local y **NO** tenemos la imagen guardada, aparece el
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/download/URJC-logo.jpg)
 ([Descarga imagen](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/download/URJC-logo.jpg))
 
+Cerramos la ventana de previsualización y abrimos una nueva, para que se **recargue** la página. Ahora sí **vemos la imagen**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/img-04.png)
+
+Con los **atributos width** y **height** podemos cambiar el **tamaño de la imágenes**. Por ejemplo vamos a dejarla en **200 píxeles** de anchura
+
+*TODO*
+
 ## Secciones genéricas
 
 TODO
