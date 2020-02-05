@@ -323,6 +323,12 @@ Añadimos otra sección **span** debajo y visualizamos
 
 Los dos textos dentro de span nos salen a la **derecha del Bloque 2**, porque son elementos de línea
 
+## Actividades NO guiadas
+
+Continúa con la **elaboración de tu CV**. No olvides ir subiendo los cambios al repositorio, y comprobar que puedes acceder a la página web que estás creando
+
+**NOTA**: Y recuerda que el CV NO debe contener datos personales, ya que es público
+
 # Autor
 
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
