@@ -21,7 +21,6 @@
 * [Botones](#botones)  
 * [Enlaces](#enlaces)  
 * [Secciones genérias](#secciones-gen%C3%A9ricas)
-* [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces-1)
