@@ -20,6 +20,7 @@
   * [Listas](#listas)  
 * [Botones](#botones)  
 * [Enlaces](#enlaces)  
+* [Imágenes](#im%C3%A1genes)
 * [Secciones genérias](#secciones-gen%C3%A9ricas)
 * [Autores](#autores)
 * [Licencia](#licencia)
