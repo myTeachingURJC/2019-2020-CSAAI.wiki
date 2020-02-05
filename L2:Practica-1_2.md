@@ -252,7 +252,7 @@ En la previsualización podemos **pinchar en el enlace**, y veremos cómo se nos
 
 En esta **animación** se muestra el proceso
 
-TODO
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/enlace-05.gif)
 
 ## Imágenes
 
