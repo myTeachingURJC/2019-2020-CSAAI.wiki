@@ -261,8 +261,13 @@ Para mostrar imágenes se usa una marca especial, que sólo es de inicio:  **\<i
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/img-01.png)
 
-(image)
+Pulsamos la tecla **TAB** y se nos aparece la **plantilla**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/img-02.png)
+
+En el **atributo src** ponemos el **nombre** o la **URL del fichero**. Si sólo ponemos el nombre accederá a la imagen que se encuentra en el mismo directorio donde se encuentra la página índice (index.html). También podemos poner, opcionalmente, el texto que queremos que aparezca si la imagen no se puede cargar, en el **atributo alt**. Previsualizamos:
+
+![]()
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/download/URJC-logo.jpg)
 ([Descarga imagen](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/download/URJC-logo.jpg))
