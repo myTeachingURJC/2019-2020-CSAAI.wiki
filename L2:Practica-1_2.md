@@ -236,6 +236,15 @@ Para poner enlaces se usan las etiquetas **\<a\>** y **\</a\>**, y hay que utili
 
 En el editor escribir a y nos aparece la sugerencia del **snipet**:
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/enlaces-01.png)
+
+Pulsamos **TAB** y nos aparece la **plantilla**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/enlaces-03.png)
+
+Borramos el valor que viene por defecto en href (#) y ponemos un **enlace** hacia una página externa. Añadirmos el texto que queremos que figura en el enlace. Lo previsualizamos
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/enlaces-02.png)
 
 
 TODO
