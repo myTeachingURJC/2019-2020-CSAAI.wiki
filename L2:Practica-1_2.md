@@ -255,6 +255,11 @@ En esta **animación** se muestra el proceso
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/enlace-05.gif)
 
+Los enlaces son **elementos de línea** (inline) por lo que si colocamos otro, por defecto se pondrá a la **derecha del anterior**, siempre que haya espacio:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L02/enlaces-06.png)
+
+
 ## Imágenes
 
 Para mostrar imágenes se usa una marca especial, que sólo es de inicio:  **\<img /\>**. Al teclease img nos aparece la sugerencia de **snippet**:
