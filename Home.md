@@ -47,7 +47,7 @@
 * [Jorge Delgado Valencia](https://github.com/Less101) (Repo no configurado como página web)
 * [Jorge Luis Grande González](https://github.com/jorgegragon) ([CV](https://jorgegragon.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Ignacio Cruz de la Haza](https://github.com/nachocru) ([CV](https://nachocru.github.io/2019-2020-CSAAI-Practicas/P1/))
-* [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)
+* [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)(Repo no configurado como página web)
 * [Alicia Gordo Azabal](https://github.com/aliciagaz)
 * [María de la Osa Martínez](https://github.com/mdelaosa)
 * [Lorena Lago Jaime](https://github.com/llago2017)
