@@ -38,10 +38,10 @@
 # Estudiantes
 
 * [Miguel Rojas Barbero](https://github.com/mrojbar) ([CV](https://mrojbar.github.io/2019-2020-CSAAI-Practicas/P1/))
-* [Cristina Taboada Mayo](https://github.com/TinaTabo)
-* [Yolanda Lillo Mata](https://github.com/yolandalillo)
-* [Rebeca García Mencía](https://github.com/rgarciam6)
-* [Elena Mª del Río Galera](https://github.com/Elenadr)
+* [Cristina Taboada Mayo](https://github.com/TinaTabo) (Repo no conf. como página web)
+* [Yolanda Lillo Mata](https://github.com/yolandalillo) ([CV](https://yolandalillo.github.io/2019-2020-CSAAI-Practicas/P1/))
+* [Rebeca García Mencía](https://github.com/rgarciam6) ([CV](https://rgarciam6.github.io/2019-2020-CSAAI-Practicas/P1/))
+* [Elena Mª del Río Galera](https://github.com/Elenadr) ([CV](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Lucía Leo García](https://github.com/lleo-32)
 * [Carmen Villar Romero](https://github.com/cvillarr)
 * [Jorge Delgado Valencia](https://github.com/Less101)
