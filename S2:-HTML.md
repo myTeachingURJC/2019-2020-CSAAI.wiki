@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/Portada/Portada.png)
 
-# Sesión 1: Introducción a las tecnologías web
+# Sesión 2: Introducción al HTML
 
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Martes, 4-Febrero-2020 
