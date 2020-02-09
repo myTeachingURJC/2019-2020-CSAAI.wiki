@@ -23,7 +23,7 @@
 
 [L1: Prác 1-1. Github](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L1:Practica-1)  
 [L2: Prác 1-2. Atom y HTML](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L2:Practica-1_2)  
-[L3: Práctica 1-3]  
+[L3: Práctica 1-3](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L3:Practica-1_3)   
 
 ## Práctica 2: 
 [L3: Práctica 2-1]  
