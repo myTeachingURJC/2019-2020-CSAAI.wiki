@@ -5,7 +5,8 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 13 de Febrero de 2020
 * **Objetivos de la sesión**:
- 
+ * Practicar con los estilos (css)
+ * Aplicar el estilo a nuestro CV
 
 ## Contenido
 
