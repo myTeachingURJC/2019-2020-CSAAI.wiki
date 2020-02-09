@@ -47,8 +47,7 @@
 * [Jorge Delgado Valencia](https://github.com/Less101) ([CV](https://Less101.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Jorge Luis Grande González](https://github.com/jorgegragon) ([CV](https://jorgegragon.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Ignacio Cruz de la Haza](https://github.com/nachocru) ([CV](https://nachocru.github.io/2019-2020-CSAAI-Practicas/P1/))
-* [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)(Repo no configurado como página web)
-* [Alicia Gordo Azabal](https://github.com/aliciagaz)(Repo no configurado como página web)
+
 * [María de la Osa Martínez](https://github.com/mdelaosa) ([CV](https://mdelaosa.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Lorena Lago Jaime](https://github.com/llago2017) ([CV](https://llago2017.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Ana Poveda García Herrero](https://github.com/anapgh) ([CV](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P1/))
@@ -66,15 +65,15 @@
 * [Andrea López Recio](https://github.com/andrealpezr) ([CV](https://andrealpezr.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Willians Paul Pico Quiroz](https://github.com/paulpq15) ([CV](https://paulpq15.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Eduardo Diez Blanco](https://github.com/ediezbl) ([CV](https://ediezbl.github.io/2019-2020-CSAAI-Practicas/P1))
-* [Alejandro Relaño López](https://github.com/arelanno) (Repo no configurado como página web)
 * [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1))
-* [Raúl Mesonero Fernandez](https://github.com/RaulMesoneroFernandezz) (Repo no configurado como página web) 
 * [Enrique Estebaranz Redondo](https://github.com/EnriqueEstebaranz) ([CV](https://EnriqueEstebaranz.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Andrés Matesanz De La Calle](https://github.com/andresmdlc) ([CV](https://andresmdlc.github.io/2019-2020-CSAAI-Practicas/P1))
+* [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)(Repo no configurado como página web)
+* [Alicia Gordo Azabal](https://github.com/aliciagaz)(Repo no configurado como página web)
+* [Alejandro Relaño López](https://github.com/arelanno) (Repo no configurado como página web)
+* [Raúl Mesonero Fernandez](https://github.com/RaulMesoneroFernandezz) (Repo no configurado como página web) 
 * [Luis Sánchez de Antonio](https://github.com/lsanchez95) (Repo no configurado como página web) 
 * [](https://github.com/)
-
-
 # Cursos anteriores
 
 * [Página de CSAAI del curso 2018-2019](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki)
