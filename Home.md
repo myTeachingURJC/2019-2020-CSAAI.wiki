@@ -49,6 +49,7 @@
 * [Alejandro Esteban Lopez](https://github.com/AlejandroEsLo) ([CV](https://AlejandroEsLo.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Jorge Prado Fernández](https://github.com/jprado1999) ([CV](https://jprado1999.github.io/2019-2020-CSAAI-Practicas/P1/MyCV.html))
 * [Karol Joseth Bayas Pancho](https://github.com/kjbayas) ([CV](https://kjbayas.github.io/2019-2020-CSAAI-Practicas/P1/CV.html))
+* [Willians Paul Pico Quiroz](https://github.com/paulpq15) ([CV](https://paulpq15.github.io/2019-2020-CSAAI-Practicas/P1))
 
 Test  
 * [Rosalía Figueroa Fernández](https://github.com/liafig) ([CV](https://liafig.github.io/2019-2020-CSAAI-Practicas/P1/))
@@ -64,7 +65,6 @@ Test
 * [Sandra Bleda Fernández](https://github.com/sbleda) ([CV](https://sbleda.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Alfonso Mejuto Gracia](https://github.com/Fonchi98) ([CV](https://Fonchi98.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Andrea López Recio](https://github.com/andrealpezr) ([CV](https://andrealpezr.github.io/2019-2020-CSAAI-Practicas/P1))
-* [Willians Paul Pico Quiroz](https://github.com/paulpq15) ([CV](https://paulpq15.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Eduardo Diez Blanco](https://github.com/ediezbl) ([CV](https://ediezbl.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Enrique Estebaranz Redondo](https://github.com/EnriqueEstebaranz) ([CV](https://EnriqueEstebaranz.github.io/2019-2020-CSAAI-Practicas/P1))
