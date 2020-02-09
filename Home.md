@@ -47,6 +47,7 @@
 * [María de la Osa Martínez](https://github.com/mdelaosa) ([CV](https://mdelaosa.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Lorena Lago Jaime](https://github.com/llago2017) ([CV](https://llago2017.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Alejandro Esteban Lopez](https://github.com/AlejandroEsLo) ([CV](https://AlejandroEsLo.github.io/2019-2020-CSAAI-Practicas/P1/))
+* [Jorge Prado Fernández](https://github.com/jprado1999) ([CV](https://jprado1999.github.io/2019-2020-CSAAI-Practicas/P1/MyCV.html))
 
 Test  
 * [Rosalía Figueroa Fernández](https://github.com/liafig) ([CV](https://liafig.github.io/2019-2020-CSAAI-Practicas/P1/))
@@ -58,7 +59,6 @@ Test
 * [Victor Correa Ruiz](https://github.com/Victor4correa) ([CV](https://Victor4correa.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Manuel Salcedo Alonso](https://github.com/SalcedoManuel) ([CV](https://SalcedoManuel.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Ignacio Ibáñez Ávilas](https://github.com/NachIbanez) ([CV](https://NachIbanez.github.io/2019-2020-CSAAI-Practicas/P1/))
-* [Jorge Prado Fernández](https://github.com/jprado1999) ([CV](https://jprado1999.github.io/2019-2020-CSAAI-Practicas/P1/MyCV.html))
 * [Carmen González](https://github.com/carmengl98) ([CV](https://carmengl98.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Karol Joseth Bayas Pancho](https://github.com/kjbayas) ([CV](https://kjbayas.github.io/2019-2020-CSAAI-Practicas/P1/CV.html))
 * [Sandra Bleda Fernández](https://github.com/sbleda) ([CV](https://sbleda.github.io/2019-2020-CSAAI-Practicas/P1))
