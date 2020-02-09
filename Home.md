@@ -44,7 +44,7 @@
 * [Elena Mª del Río Galera](https://github.com/Elenadr) ([CV](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Lucía Leo García](https://github.com/lleo-32) ([CV](https://lleo-32.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/))
-* [Jorge Delgado Valencia](https://github.com/Less101) (Repo no configurado como página web)
+* [Jorge Delgado Valencia](https://github.com/Less101) ([CV](https://Less101.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Jorge Luis Grande González](https://github.com/jorgegragon) ([CV](https://jorgegragon.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Ignacio Cruz de la Haza](https://github.com/nachocru) ([CV](https://nachocru.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)(Repo no configurado como página web)
