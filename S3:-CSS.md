@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S02/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S03/Portada/Portada.png)
 
 # Sesión 3: Introducción a CSS
 
