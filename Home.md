@@ -42,15 +42,17 @@
 * [Elena Mª del Río Galera](https://github.com/Elenadr) ([CV](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Rebeca García Mencía](https://github.com/rgarciam6) ([CV](https://rgarciam6.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Lucía Leo García](https://github.com/lleo-32) ([CV](https://lleo-32.github.io/2019-2020-CSAAI-Practicas/P1/))
+* [Jorge Luis Grande González](https://github.com/jorgegragon) ([CV](https://jorgegragon.github.io/2019-2020-CSAAI-Practicas/P1/))
+* [Ignacio Cruz de la Haza](https://github.com/nachocru) ([CV](https://nachocru.github.io/2019-2020-CSAAI-Practicas/P1/))
 
 Test  
-* [Jorge Luis Grande González](https://github.com/jorgegragon) ([CV](https://jorgegragon.github.io/2019-2020-CSAAI-Practicas/P1/))
+
 * [Miguel Rojas Barbero](https://github.com/mrojbar) ([CV](https://mrojbar.github.io/2019-2020-CSAAI-Practicas/P1/))
 
 * [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Jorge Delgado Valencia](https://github.com/Less101) ([CV](https://Less101.github.io/2019-2020-CSAAI-Practicas/P1/))
 
-* [Ignacio Cruz de la Haza](https://github.com/nachocru) ([CV](https://nachocru.github.io/2019-2020-CSAAI-Practicas/P1/))
+
 * [María de la Osa Martínez](https://github.com/mdelaosa) ([CV](https://mdelaosa.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Lorena Lago Jaime](https://github.com/llago2017) ([CV](https://llago2017.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Ana Poveda García Herrero](https://github.com/anapgh) ([CV](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P1/))
