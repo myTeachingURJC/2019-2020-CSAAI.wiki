@@ -878,6 +878,23 @@ El **renderizado** queda de la siguiente manera:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S03-CSS/box-08.png)
 
+### Calculando el tamaño de un objeto
+
+Cuando se establece el tamaño de cualquier objeto mediante las propiedades **width** y **height**, por defecto indican el **tamaño interior**. El tamaño real será estas dimensiones más el relleno (padding) más el borde.
+
+Esto resulta muy incómodo la mayoría de las veces. Por eso, este comportamiento se puede cambiar usando la propiedad **box-sizing: border-box;**
+
+En muchos diseños veréis al comienzo algo como esto:
+
+```
+* {
+  box-sizing: border-box;
+}
+```
+Significa que para **TODOS** los elementos se usa este modelo de dimensionado: lo que se especifica es el tamño exterior (y no el interior)
+
+Aquí puedes encontrar [más información sobre esta propiedad](https://www.w3schools.com/css/css3_box-sizing.asp)
+
 ## Más sobre el modelo de caja
 
 En estos [tutoriales del w3chool](https://www.w3schools.com/css/css_boxmodel.asp) se puede encontrar más información sobre el **modelo de caja**
