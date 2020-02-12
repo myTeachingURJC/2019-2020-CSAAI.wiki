@@ -90,6 +90,8 @@ Con sólo escribir **lin** ya nos aparece como sugerencia el **snippets** para l
 
 El **atributo rel** lo dejamos como está. **Pulsamos TAB**. En el **atributo href** ponemos el nombre del fichero css: **test-01.css**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-10.png)
+
 TODO
 
 * Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
