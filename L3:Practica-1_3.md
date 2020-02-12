@@ -194,6 +194,10 @@ Aplicamos un **margen de 5 píxeles** al cuerpor. El borde se **separa** de los 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-07.png)
 
+Damos ahora un **relleno de 10 píxeles** al **cuerpo**. El borde rojo ya **NO** toca ni a la ventana de previsualización ni tampoco a los bordes de los párrafos
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-08.png)
+
 TODO
   * Dar relleno al cuerpo
   * Dar márgenes a los párrafos
