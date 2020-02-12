@@ -205,7 +205,13 @@ Por último añadimos un **márgen de 5px** a los párrafos. Ahora ya los bordes
 
 ## Usando el editor de estilos del navegador
 
+Los navegadores integran herramientas para **trabajar con ficheros HTML** y para **examinar** y **editar el estilo**. Vamos a comprobarlo. Abrimos la última versión de la **página anterior** (box-01.html) en el *Firefox**:
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-01.png)
+
+Pinchamos en el botón del menú de la parte superior derecha y en la ventana que se despliega seleccionamos la opción de **Web developer**
+
+(Dibujo)
 
 TODO
 * Pantallazo de la anterior página en el navegador
