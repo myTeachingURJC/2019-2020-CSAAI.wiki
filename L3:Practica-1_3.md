@@ -243,6 +243,8 @@ Repetimos para el **relleno** del cuerpo, que es de **10 píxeles**. Ponemos el 
 
 En esta **animación** lo vemos en acción
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-10.gif)
+
 TODO
 * Editar el estilo
 * Grabarlo
