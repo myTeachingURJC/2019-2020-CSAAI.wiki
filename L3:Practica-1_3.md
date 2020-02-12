@@ -176,7 +176,6 @@ Distinguimos claramente que **este borde toca los límites** del visualizador. C
 
 TODO
 
-  * Activar el borde del párrafo
   * Añadir relleno
   * Activar el borde del cuerpo
   * Dar margen al cuerpo
