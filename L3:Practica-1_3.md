@@ -241,6 +241,8 @@ Repetimos para el **relleno** del cuerpo, que es de **10 píxeles**. Ponemos el 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-09.png)
 
+En esta **animación** lo vemos en acción
+
 TODO
 * Editar el estilo
 * Grabarlo
