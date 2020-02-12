@@ -18,6 +18,9 @@
 
 ## Introducción
 
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-01.png)
+
 TODO
 
 * Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
