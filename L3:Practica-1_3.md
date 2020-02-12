@@ -13,6 +13,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Hola mundo con estilo desde Atom](#hola-mundo-con-estilo-desde-atom)
 * [Modificando el fichero css y viendo los cambios](#modificando-el-fichero-css-y-viendo-los-cambios)  
+* [Practicando con el modelo de caja](#practicando-con-el-modelo-de-caja)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
