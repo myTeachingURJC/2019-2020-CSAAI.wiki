@@ -211,10 +211,9 @@ Los navegadores integran herramientas para **trabajar con ficheros HTML** y para
 
 Pinchamos en el botón del menú de la parte superior derecha y en la ventana que se despliega seleccionamos la opción de **Web developer**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-02.png)
 
 TODO
-* Pantallazo de la anterior página en el navegador
 * Abrir las herramientas de developer: Inspector
 * Ponerlo en la derecha
 * Ver el modelo de caja
