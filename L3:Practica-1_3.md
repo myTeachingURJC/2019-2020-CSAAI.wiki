@@ -82,6 +82,9 @@ No te olvides del **punto y coma final** (;), que no nos lo agrega automáticame
 
 El siguiente paso es **ligar** este **fichero de estilo** con el **docuento HTML**. Nos vamos al fichero HTML y dentro de la **cabeza** escribimos **link**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-08.png)
+
+Con sólo escribir **lin** ya nos aparece como sugerencia el **snippets** para la **etiqueta link**. Pulsamos el **TAB**
  
 TODO
 
