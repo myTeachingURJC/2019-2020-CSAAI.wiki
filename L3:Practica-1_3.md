@@ -190,8 +190,11 @@ El **relleno** de ambos párrafos se **agranda**. Hay más distancia desde las l
 
 Este borde está **tocando** los **bordes del visualizador** y también los **bordes de los párrafos**. Esto es porque los párrafos tienen **margen 0** y porque el cuerpo tiene **relleno 0**
 
+Aplicamos un **margen de 5 píxeles** al cuerpor. El borde se **separa** de los bordes del visualizador, aunque sigue tocando los bordes de los párrafos. Ahora hay un especio de 5px **alrededor** del marco rojo
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-07.png)
+
 TODO
-  * Dar margen al cuerpo
   * Dar relleno al cuerpo
   * Dar márgenes a los párrafos
 * Enseñar las herramientas **Inspector** y **Style Editor** del entorno de desarrollo web de **Firefox**
