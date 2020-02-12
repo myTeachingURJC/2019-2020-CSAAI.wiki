@@ -251,6 +251,7 @@ Si colocamos el cursor en el panel de la izquierda del modelo de caja vemos la r
 
 **Desactivamos** el **borde del cuerpo**, pinchando en la **casilla de verificación** correspondiente
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-12.png)
 
 
 TODO
