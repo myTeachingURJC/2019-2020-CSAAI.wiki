@@ -164,10 +164,16 @@ Y lo **previsualizamos**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-01.png)
 
+Como no hay margen ni relleno, el párrafo sale pegado a la parte superior y a la izquierda. Ahora activamos el borde, para comprobar qué pinta tiene. Cambiamos la **propiedad border** de **none** a **solid**, en la regla del **párrafo** 
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-02.png)
+
+Nos aparece un **borde negro** alrededor del párrafo. Como los párrafos son **elementos de bloque**, el borde ocupa **toda la anchura posible**. Para ver mejor este borde, vamos a cambiar su **color** a **azul**, usando la propiedad **border-color**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-03.png)
 
 TODO
 
-  * Escenario inicial: un párrafo dentro del cuerpo, con todo desactivado
   * Activar el borde del párrafo
   * Añadir relleno
   * Activar el borde del cuerpo
