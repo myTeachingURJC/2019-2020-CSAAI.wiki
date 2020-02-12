@@ -174,6 +174,10 @@ Nos aparece un **borde negro** alrededor del párrafo. Como los párrafos son **
 
 Distinguimos claramente que **este borde toca los límites** del visualizador. Claro, hemos puesto el margen y el relleno a 0
 
+Añadimos un **segundo párrafo** en el **HTML**. La regla que hemos puesto en la hoja de estilo afecta a **TODOS** los párrafos, por lo que este nuevo párrafo tendrá el **mismo estilo**: ningún margen, ni relleno y un borde azúl
+
+
+
 TODO
 
   * Añadir relleno
