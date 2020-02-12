@@ -217,8 +217,12 @@ Y ahora pinchamos en **Inspector**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-03.png)
 
+Nos aparece un **panel inferior** con las **herramientas de desarrollo**. A mi particularmente me gusta más tener este panel en **la zona de la derecha**. Para **moverlo** hay que apretar en el **botón** que tiene **los tres puntos**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-04.png)
+
+
 TODO
-* Abrir las herramientas de developer: Inspector
 * Ponerlo en la derecha
 * Ver el modelo de caja
 * Editar el estilo
