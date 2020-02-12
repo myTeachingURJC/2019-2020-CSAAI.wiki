@@ -96,6 +96,12 @@ Ahora, con el **fichero html seleccionado** en el editor, le damos a la opción 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-11.png)
 
+¡Hemos aplicado nuestro primer estilo! 🙂
+
+## Modificando el fichero css y viendo los cambios
+
+Ahora **activamos** en el editor el fichero css. Vamos a cambiar la propiedad de color del **encabezado H1**, para que en vez de negro, salga en blanco
+
 TODO
 
 * Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
