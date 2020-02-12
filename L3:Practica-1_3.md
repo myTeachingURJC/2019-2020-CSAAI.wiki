@@ -257,17 +257,23 @@ También podemos **editar** el **código css** desde el navegador. Para ello pin
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-13.png)
 
-Se nos abre un editor donde vemos el css. La **línea 6** está ***comentada**: es porque hemos **deshabilitado** el borde del cuerpo anteriormente
+Se nos abre un editor donde vemos el css. La **línea 6** está **comentada**: es porque hemos **deshabilitado** el borde del cuerpo anteriormente
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-14.png)
 
-TODO
-* Editar el estilo
-* Grabarlo
+**Modificamos** el **color** del borde los párrafos. Lo ponemos por ejemplo en **verde**, cambiando la propiedad **border-color** directamente en el css. Vemos cómo cambia en el navegador
 
-* Enseñar las herramientas **Inspector** y **Style Editor** del entorno de desarrollo web de **Firefox**
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-15.png)
+
+Ahora lo grabamos, pinchando en **Save**, y comprobamos que también se nos actualiza en el **Atom**. Si pulsamos **Control-S** se actuliza el previsualizador
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-16.png)
+
+De esta forma podemos trabajar en **paralelo** con el **Atom** y el **navegador**
 
 ## Actividades NO guiadas
+
+Continua con la creación de tu CV. Ya tienes todos los ingredientes. Tienes esta semana para terminar la práctica 1
 
 # Autor
 
