@@ -172,6 +172,8 @@ Nos aparece un **borde negro** alrededor del párrafo. Como los párrafos son **
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-03.png)
 
+Distinguimos claramente que **este borde toca los límites** del visualizador. Claro, hemos puesto el margen y el relleno a 0
+
 TODO
 
   * Activar el borde del párrafo
