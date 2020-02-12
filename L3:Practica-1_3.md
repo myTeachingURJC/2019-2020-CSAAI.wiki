@@ -162,6 +162,7 @@ p {
 
 Y lo **previsualizamos**:
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-01.png)
 
 
 TODO
