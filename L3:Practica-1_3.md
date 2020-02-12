@@ -205,7 +205,13 @@ Por último añadimos un **márgen de 5px** a los párrafos. Ahora ya los bordes
 
 ## Usando el editor de estilos del navegador
 
+
+
 TODO
+* Pantallazo de la anterior página en el navegador
+* Abrir las herramientas de developer
+* Ir al style editor
+
 * Enseñar las herramientas **Inspector** y **Style Editor** del entorno de desarrollo web de **Firefox**
 
 ## Actividades NO guiadas
