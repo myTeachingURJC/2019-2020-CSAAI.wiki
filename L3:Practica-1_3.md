@@ -221,6 +221,9 @@ Nos aparece un **panel inferior** con las **herramientas de desarrollo**. A mi p
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-04.png)
 
+Y en la nueva ventana pinchamos en **Dock to right**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-05.png)
 
 TODO
 * Ponerlo en la derecha
