@@ -209,8 +209,11 @@ Por último añadimos un **márgen de 5px** a los párrafos. Ahora ya los bordes
 
 TODO
 * Pantallazo de la anterior página en el navegador
-* Abrir las herramientas de developer
-* Ir al style editor
+* Abrir las herramientas de developer: Inspector
+* Ponerlo en la derecha
+* Ver el modelo de caja
+* Editar el estilo
+* Grabarlo
 
 * Enseñar las herramientas **Inspector** y **Style Editor** del entorno de desarrollo web de **Firefox**
 
