@@ -76,7 +76,13 @@ Se escribe la propiedad se añaden los dos puntos a la derecha (:). Nos aparece 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-07.png)
 
-No te olvides del **punto y coma final** (;), que no nos lo agrega automáticamente (todavía). ¡Ya tenemos nuestro primer fichero de estilo! Ahora lo tenemos que **ligar** al **documento HTML**
+No te olvides del **punto y coma final** (;), que no nos lo agrega automáticamente (todavía). **¡Ya tenemos nuestro primer fichero de estilo!**. En esta animación se muestra el proceso completo
+
+(Animación)
+
+
+
+ Ahora lo tenemos que **ligar** al **documento HTML**
 
 TODO
 
