@@ -44,7 +44,7 @@ Como no hemos definido estilo todavía, al previsualizarlo lo veremos en los **c
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-01.png)
 
-Vamos a crear el fichero **test-01.css** que contendrá el **estilo**. Creamos un **fichero nuevo** y lo guardamos como test-01.css. Aprovechamos para poner **comentarios**. En CSS se ponen igual que en el lenguaje C, comienznado por /* y terminando por */
+Vamos a crear el fichero **test-01.css** que contendrá el **estilo**. Creamos un **fichero nuevo** y lo guardamos como test-01.css. Aprovechamos para poner **comentarios**. En **CSS** se ponen igual que en el **lenguaje C**, comienznado por **/*** y terminando con **\*/**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-02.png)
 
