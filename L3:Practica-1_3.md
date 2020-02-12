@@ -225,6 +225,10 @@ Y en la nueva ventana pinchamos en **Dock to right**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-05.png)
 
+Ahora ya nos aparece en la derecha. Fíjate que la pestaña que está activa es al del **Inspector**. Debajo vemos el código HTML y tenemos **seleccionada** la **etiqueta body**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-06.png)
+
 TODO
 * Ponerlo en la derecha
 * Ver el modelo de caja
