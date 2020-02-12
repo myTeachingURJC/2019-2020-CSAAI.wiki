@@ -233,8 +233,11 @@ En la parte **inferior derecha** nos aparece el **modelo de caja** del elemento 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-07.png)
 
+Lo mismo con el **borde** del cuerpo. Si ponemos el ratón encima, se resalta en la página web. Vemos que el borde tiene un **ancho** de **3 píxeles**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-08.png)
+
 TODO
-* Ver el modelo de caja
 * Editar el estilo
 * Grabarlo
 
