@@ -74,6 +74,10 @@ Fítate también en la letra que está a la izquierda de las sugerencias: **P**.
 
 Se escribe la propiedad se añaden los dos puntos a la derecha (:). Nos aparece otra sugerencia, que tiene una V en la izquierda. Esto significa que se trata de una sugerencia de Valor. Queremos usar el **color azul claro**, por lo que escribimos **lightblue**. Desafortunadamente **NO** tiene autocompletado para esta palabra clave (seguramente en versiones futuras, esto cambia muy rápido), aunque la detecta correctamente una vez escrita y la pone en **verde**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-07.png)
+
+No te olvides del **punto y coma final** (;), que no nos lo agrega automáticamente (todavía). ¡Ya tenemos nuestro primer fichero de estilo! Ahora lo tenemos que **ligar** al **documento HTML**
+
 TODO
 
 * Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
