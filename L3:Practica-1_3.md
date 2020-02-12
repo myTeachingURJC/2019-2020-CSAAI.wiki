@@ -68,10 +68,11 @@ Le damos al **TAB** y se nos autocompleta. Esto **NO** es un snippet, por lo que
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-05.png)
 
-Vemos que en este caso la nuestra es la segunda. Fítate también en la letra que está a la izquierda de las sugerencias: **P**. Esto significa que las sugerencias que nos da son **PROPIEDADES**
+Fítate también en la letra que está a la izquierda de las sugerencias: **P**. Esto significa que las sugerencias que nos da son **PROPIEDADES**. La propiedad que nos interesa es la segunda. La seleccionamos y le damos al **TAB**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-06.png)
 
-
+Se escribe la propiedad se añaden los dos puntos a la derecha (:). Nos aparece otra sugerencia, que tiene una V en la izquierda. Esto significa que se trata de una sugerencia de Valor. Queremos usar el **color azul claro**, por lo que escribimos **lightblue**. Desafortunadamente **NO** tiene autocompletado para esta palabra clave (seguramente en versiones futuras, esto cambia muy rápido), aunque la detecta correctamente una vez escrita y la pone en **verde**
 
 TODO
 
