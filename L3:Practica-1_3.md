@@ -76,14 +76,13 @@ Se escribe la propiedad se añaden los dos puntos a la derecha (:). Nos aparece 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-07.png)
 
-No te olvides del **punto y coma final** (;), que no nos lo agrega automáticamente (todavía). **¡Ya tenemos nuestro primer fichero de estilo!**. En esta animación se muestra el proceso completo
+No te olvides del **punto y coma final** (;), que no nos lo agrega automáticamente (todavía). **¡Ya tenemos nuestro primer fichero de estilo!**. En esta **animación** se muestra el proceso completo
 
-(Animación)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-08.gif)
 
+El siguiente paso es **ligar** este **fichero de estilo** con el **docuento HTML**. Nos vamos al fichero HTML y dentro de la **cabeza** escribimos **link**
 
-
- Ahora lo tenemos que **ligar** al **documento HTML**
-
+ 
 TODO
 
 * Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
