@@ -198,9 +198,13 @@ Damos ahora un **relleno de 10 píxeles** al **cuerpo**. El borde rojo ya **NO**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-08.png)
 
-TODO
+Por último añadimos un **márgen de 5px** a los párrafos. Ahora ya los bordes no se tocan entre ellos
 
-  * Dar márgenes a los párrafos
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-09.png)
+
+## Usando el editor de estilos del navegador
+
+TODO
 * Enseñar las herramientas **Inspector** y **Style Editor** del entorno de desarrollo web de **Firefox**
 
 ## Actividades NO guiadas
