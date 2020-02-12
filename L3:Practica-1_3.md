@@ -253,6 +253,10 @@ Si colocamos el cursor en el panel de la izquierda del modelo de caja vemos la r
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-12.png)
 
+También podemos editar el código css desde el navegador. Para ello pinchamos en la pestaña **Style Editor**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-13.png)
+
 
 TODO
 * Editar el estilo
