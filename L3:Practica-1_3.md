@@ -100,7 +100,23 @@ Ahora, con el **fichero html seleccionado** en el editor, le damos a la opción 
 
 ## Modificando el fichero css y viendo los cambios
 
-Ahora **activamos** en el editor el fichero css. Vamos a cambiar la propiedad de color del **encabezado H1**, para que en vez de negro, salga en blanco
+Ahora **activamos** en el editor el fichero css. Vamos a cambiar la **propiedad** de **color** del **encabezado H1**, para que en vez de negro, salga en blanco
+
+Añadimos una **nueva regla**:
+
+```css
+h1  {
+  color: white;
+}
+```
+
+Y en cuanto **grabamos el fichero** (pulsando por ejemplo **Control-S**) se nos actualizará **automáticamente** **la previsualización**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-12.png)
+
+En esta **animación** lo podemos ver:
+
+
 
 TODO
 
