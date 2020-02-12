@@ -199,7 +199,7 @@ Damos ahora un **relleno de 10 píxeles** al **cuerpo**. El borde rojo ya **NO**
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-08.png)
 
 TODO
-  * Dar relleno al cuerpo
+
   * Dar márgenes a los párrafos
 * Enseñar las herramientas **Inspector** y **Style Editor** del entorno de desarrollo web de **Firefox**
 
