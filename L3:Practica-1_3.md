@@ -176,7 +176,7 @@ Distinguimos claramente que **este borde toca los límites** del visualizador. C
 
 Añadimos un **segundo párrafo** en el **HTML**. La regla que hemos puesto en la hoja de estilo afecta a **TODOS** los párrafos, por lo que este nuevo párrafo tendrá el **mismo estilo**: ningún margen, ni relleno y un borde azúl
 
-
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-04.png)
 
 TODO
 
