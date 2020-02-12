@@ -245,6 +245,10 @@ En esta **animación** lo vemos en acción
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-10.gif)
 
+Si colocamos el cursor en el panel de la izquierda del modelo de caja vemos la regla que se está aplicando al estilo del cuerpo. Podemos **activar** y **desactivar** las **asignación** a las propiedades, así como cambiar sus valores
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-11.png)
+
 TODO
 * Editar el estilo
 * Grabarlo
