@@ -184,9 +184,13 @@ Añadimos un **relleno** de **5 píxeles** (5px). El relleno es la distancia int
 
 El **relleno** de ambos párrafos se **agranda**. Hay más distancia desde las letras al borde
 
-TODO
+**Activamos** el **borde del cuerpo**, y cambiamos su **color a rojo** para diferenciarlo
 
-  * Activar el borde del cuerpo
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-06.png)
+
+Este borde está **tocando** los **bordes del visualizador** y también los **bordes de los párrafos**. Esto es porque los párrafos tienen **margen 0** y porque el cuerpo tiene **relleno 0**
+
+TODO
   * Dar margen al cuerpo
   * Dar relleno al cuerpo
   * Dar márgenes a los párrafos
