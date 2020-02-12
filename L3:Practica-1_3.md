@@ -92,6 +92,10 @@ El **atributo rel** lo dejamos como está. **Pulsamos TAB**. En el **atributo hr
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-10.png)
 
+Ahora, con el **fichero html seleccionado** en el editor, le damos a la opción de **previsualización** y veremos cómo nos aparece la página hola mundo con el **fondo cambiado**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-11.png)
+
 TODO
 
 * Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
