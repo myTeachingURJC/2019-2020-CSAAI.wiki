@@ -60,7 +60,7 @@ Empezamos escribiendo **body**. Antes de terminar nos aparece la sugerencia: la 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-03.png)
 
-Le damos al **TAB** y se nos autocompleta. Esto **NO** es un snippet, por lo que no añade nada más. Al color la primera llave ({) automáticamente nos aparecerá la llave de cierre y el cursos se situará entre ellas:
+Le damos al **TAB** y se nos autocompleta. Esto **NO** es un snippet, por lo que no añade nada más. Al color la primera llave (**{**) automáticamente nos aparecerá la **llave de cierre** y el cursor se situará entre ellas:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-04.png)
 
