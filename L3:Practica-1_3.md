@@ -48,6 +48,14 @@ Vamos a crear el fichero **test-01.css** que contendrá el **estilo**. Creamos u
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-02.png)
 
+Comenzaremos cambiando el **color del fondo** de la página. Para ello tenemos que asignar un valor a la propiedad **background-color** del **cuerpo** (body). Esta es la **regla**:
+
+```css
+body {
+  background-color: lightblue;
+}
+```
+
 TODO
 
 * Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
