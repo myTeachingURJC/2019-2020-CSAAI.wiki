@@ -178,6 +178,10 @@ Añadimos un **segundo párrafo** en el **HTML**. La regla que hemos puesto en l
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-04.png)
 
+Añadimos un **relleno** de **5 píxeles** (5px). El relleno es la distancia interior, la que hay desde el párrafo a su borde. Cambiamos la **propiedad padding** de la **regla p**
+
+
+
 TODO
 
   * Añadir relleno
