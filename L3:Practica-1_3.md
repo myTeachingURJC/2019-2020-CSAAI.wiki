@@ -182,6 +182,8 @@ Añadimos un **relleno** de **5 píxeles** (5px). El relleno es la distancia int
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/box-05.png)
 
+El **relleno** de ambos párrafos se **agranda**. Hay más distancia desde las letras al borde
+
 TODO
 
   * Añadir relleno
