@@ -186,7 +186,6 @@ El **relleno** de ambos párrafos se **agranda**. Hay más distancia desde las l
 
 TODO
 
-  * Añadir relleno
   * Activar el borde del cuerpo
   * Dar margen al cuerpo
   * Dar relleno al cuerpo
