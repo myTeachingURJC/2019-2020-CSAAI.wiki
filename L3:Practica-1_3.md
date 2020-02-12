@@ -56,6 +56,23 @@ body {
 }
 ```
 
+Empezamos escribiendo **body**. Antes de terminar nos aparece la sugerencia: la etiqueta body. En la parte inferior nos dice en inglés lo que es: El **selector** para **elementos body**. Es lo que queremos
+
+![https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-03.png]
+
+Le damos al **TAB** y se nos autocompleta. Esto **NO** es un snippet, por lo que no añade nada más. Al color la primera llave ({) automáticamente nos aparecerá la llave de cierre y el cursos se situará entre ellas:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-04.png)
+
+**Pulsamos Enter**. El cursor pasa a la siguiente línea y aplica **automáticamente** un **indentado**. Comenzamos a escribir la **propiedad background-color**, en cuanto hemos escrito las primeras letras nos aparecen las **sugerencias**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-05.png)
+
+Vemos que en este caso la nuestra es la segunda. Fítate también en la letra que está a la izquierda de las sugerencias: **P**. Esto significa que las sugerencias que nos da son **PROPIEDADES**
+
+
+
+
 TODO
 
 * Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
