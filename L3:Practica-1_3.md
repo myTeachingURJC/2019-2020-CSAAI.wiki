@@ -122,7 +122,7 @@ En esta **animación** lo podemos ver:
 
 ## Practicando con el modelo de caja
 
-Todos los elementos de HTML se presentan dentro de una **caja** rectangular. En el interior está el contenido, alrededor el relleno (padding), luego el borde (border) y finalmente el margen (margin). En [este apartado de la sesión de teoría puedes encontrar más información](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S3:-CSS#modelo-de-caja)
+Todos los **elementos de HTML** se presentan dentro de una **caja** rectangular. En el interior está el **contenido**, alrededor el **relleno** (padding), luego el **borde** (border) y finalmente el **margen** (margin). En [este apartado de la sesión de teoría puedes encontrar más información](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S3:-CSS#modelo-de-caja)
 
 
 
