@@ -117,6 +117,7 @@ Y en cuanto **grabamos el fichero** (pulsando por ejemplo **Control-S**) se nos 
 
 En esta **animación** lo podemos ver:
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-13.gif)
 
 
 TODO
