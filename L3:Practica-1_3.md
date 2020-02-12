@@ -213,6 +213,10 @@ Pinchamos en el botón del menú de la parte superior derecha y en la ventana qu
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-02.png)
 
+Y ahora pinchamos en **Inspector**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-03.png)
+
 TODO
 * Abrir las herramientas de developer: Inspector
 * Ponerlo en la derecha
