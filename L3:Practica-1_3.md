@@ -14,7 +14,7 @@
 * [Hola mundo con estilo desde Atom](#hola-mundo-con-estilo-desde-atom)
 * [Modificando el fichero css y viendo los cambios](#modificando-el-fichero-css-y-viendo-los-cambios)  
 * [Practicando con el modelo de caja](#practicando-con-el-modelo-de-caja)
-* TODO
+* [Usando el editor de estilos del navegador](#usando-el-editor-de-estilos-del-navegador)  
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
