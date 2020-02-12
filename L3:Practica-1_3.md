@@ -24,6 +24,24 @@ Para dar estilo a nuestras páginas HTML tenemos que crear archivos CSS. Utiliza
 
 ## "Hola mundo" con estilo, desde Atom
 
+Empezamos escribiendo el **fichero HTML hola mundo**, que ya conocemos. Colocamos un **encabezado H1** y un **párrafo**. 
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Test 01</title>
+  </head>
+  <body>
+    <h1>Encabezado H1</h1>
+    <p>Esto es un párrafo</p>
+  </body>
+</html>
+```
+
+Como no hemos definido estilo todavía, al previsualizarlo lo veremos en los **colores por defecto**: letras negras sobre fondo blanco
+
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/css-01.png)
 
 TODO
