@@ -124,11 +124,48 @@ En esta **animación** lo podemos ver:
 
 Todos los **elementos de HTML** se presentan dentro de una **caja** rectangular. En el interior está el **contenido**, alrededor el **relleno** (padding), luego el **borde** (border) y finalmente el **margen** (margin). En [este apartado de la sesión de teoría puedes encontrar más información](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S3:-CSS#modelo-de-caja)
 
+Partimos de este **fichero HTML** (box-01.html) que sólo tiene **un párrafo** y que está **ligado** al fichero de estilo **box-01.css**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Modelo de caja 1</title>
+  </head>
+  <body>
+    <p>Estudiando el modelo de caja de un párrafo</p>
+  </body>
+</html>
+```
+
+Ahora creamos la **hoja de estilo** (box-01.css). Empezamos **desactivando** todas las propiedades del model de caja: **sin relleno**, **sin borde** y **sin margen**, tanto para el **cuerpo** como para **el párrafo**
+
+```css
+/* Ponemos a cero todas las propiedades del cuerpo */
+/* Sin margen, sin relleno y sin borde              */
+body {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+}
+
+/*  Propiedades de la caja del párrafo
+    Ponemos todo a cero
+*/
+p {
+  margin: 0px;
+  padding:0px;
+  border: none;
+}
+```
+
+Y lo **previsualizamos**:
+
 
 
 TODO
 
-* Practicar con el **modelo de caja**. Hacer los [ejemplos de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-3:-CSS#modelo-de-caja)
   * Escenario inicial: un párrafo dentro del cuerpo, con todo desactivado
   * Activar el borde del párrafo
   * Añadir relleno
