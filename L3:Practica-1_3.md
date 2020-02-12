@@ -7,6 +7,7 @@
 * **Objetivos de la sesión**:
   * Practicar con los estilos (css)
   * Aplicar el estilo a nuestro CV
+  * Es la última clase de la práctica 1
 
 ## Contenido
 
