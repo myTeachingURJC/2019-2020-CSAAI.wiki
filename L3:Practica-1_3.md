@@ -237,6 +237,10 @@ Lo mismo con el **borde** del cuerpo. Si ponemos el ratón encima, se resalta en
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-08.png)
 
+Repetimos para el **relleno** del cuerpo, que es de **10 píxeles**. Ponemos el ratón encima y vemos el resaltado
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L03/firefox-09.png)
+
 TODO
 * Editar el estilo
 * Grabarlo
