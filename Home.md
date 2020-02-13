@@ -56,7 +56,7 @@
 * [Rosalía Figueroa Fernández](https://github.com/liafig) ([CV](https://liafig.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Juan Jose Sanchez Maroto](https://github.com/jjmaroto) ([CV](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Miguel Rojas Barbero](https://github.com/mrojbar) ([CV](https://mrojbar.github.io/2019-2020-CSAAI-Practicas/P1/))
-* [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/))
+* [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/cv.html))
 * [Jorge Delgado Valencia](https://github.com/Less101) ([CV](https://Less101.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Ana Poveda García Herrero](https://github.com/anapgh) ([CV](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Victor Correa Ruiz](https://github.com/Victor4correa) ([CV](https://Victor4correa.github.io/2019-2020-CSAAI-Practicas/P1/))
