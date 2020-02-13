@@ -68,7 +68,7 @@
 * [Andrea López Recio](https://github.com/andrealpezr) ([CV](https://andrealpezr.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Enrique Estebaranz Redondo](https://github.com/EnriqueEstebaranz) ([CV](https://EnriqueEstebaranz.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)(Repo no configurado como página web)
-* [Alicia Gordo Azabal](https://github.com/aliciagaz)(Repo no configurado como página web)
+* [Alicia Gordo Azabal](https://aliciagaz.github.io/2019-2020-CSAAI-Practicas/P1/CV.html)
 * [Alejandro Relaño López](https://github.com/arelanno) (Repo no configurado como página web)
 * [Raúl Mesonero Fernandez](https://github.com/RaulMesoneroFernandezz) (Repo no configurado como página web) 
 * [Luis Sánchez de Antonio](https://github.com/lsanchez95) (Repo no configurado como página web) 
