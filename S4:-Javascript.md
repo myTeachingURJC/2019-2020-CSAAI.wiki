@@ -5,7 +5,9 @@
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Martes, 17-Febrero-2020 
 * **Objetivos de la sesión**:
-  * TODO
+  * Introducción al lenguaje Javascript
+  * Acceso a los elementos HTML
+  * Acceso al estilo
 
 ## Contenido
 
