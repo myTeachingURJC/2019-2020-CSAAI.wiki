@@ -39,10 +39,6 @@
 
 ## Introducción
 
-TODO
-
-## Introducción
-
 * Sintáxis derivada de C y Java. No tiene nada que ver con Java
 * Aparición 1995. Netscape. Lenguaje de scripts para navegadores
 * 1997 sale el primer estándar: ECMAScript 
