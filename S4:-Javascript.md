@@ -328,12 +328,9 @@ Partimos de este **fichero HTML** donde hay un párrafo identificado como "test"
     <meta charset="utf-8">
     <title>Ejemplo 1</title>
     <!-- Código javascript -->
-    <script src="ejemplo-1.js"></script>
+    <script src="ejemplo-1.js" defer></script>
   </head>
-
-  <!-- Punto de entrada a nuestro código: en cuanto se haya
-       cargado la página se llama a main() -->
-  <body onload="main()">
+  <body>
     <p id="test">Esto es un párrafo de prueba</p>
   </body>
 </html>
@@ -344,18 +341,14 @@ El **nodo raiz** del documento HTML es el objeto **document**, que tiene una ser
 Este es el código **javascript** de ejemplo, que se invoca una vez cargada la página. Lo primero que hacemos es **localizar** el párrafo test, y luego **imprimimos su texto**
 
 ```javascript
-//-- Punto de entrada: una vez cargada la página se llama a esta
-//-- funcion: ahí comienza nuestro programa principal
-function main()
-{
-  //-- Leer el párrafo identificado como test
-  test = document.getElementById('test')
 
-  //-- Mostrar en la consola el contenido del párrafo
-  //-- (es la propiedad innerHTML)
-  console.log("Párrafo test leido. Dice:")
-  console.log(test.innerHTML)
-}
+//-- Leer el párrafo identificado como test
+test = document.getElementById('test')
+
+//-- Mostrar en la consola el contenido del párrafo
+//-- (es la propiedad innerHTML)
+console.log("Párrafo test leido. Dice:")
+console.log(test.innerHTML)
 ```
 
 Al **ejecutarlo** en el navegador y abrir la **consola** vemos lo siguiente:
