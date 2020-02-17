@@ -223,7 +223,31 @@ Lo **ejecutamos** y abrimos la **consola**:
 
 ### Usando el atributo defer
 
-TODO
+Otra forma de hacer lo mismo, es definir el fichero javascript en la **cabeza del HTML** y utilizar el **atributo defer**. Esto retrasa la ejecución del javascritp hasta que se ha leido el fichero HTML completo
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Main 1</title>
+    <!-- Código javascript -->
+    <!-- Este script se ejecutará una vez
+         leido y procesado el html completo -->
+    <script src="main-1.js" defer></script>
+  </head>
+  <body>
+    <p>Párrafo del ejemplo MAIN 1</p>
+  </body>
+</html>
+```
+Y este es el código **javascript**
+
+```js
+console.log("La página ya está cargada")
+console.log("Ahora es seguro ejecutar el código js")
+console.log("defer....")
+```
 
 ### Plantilla para nuestros proyectos
 
@@ -242,12 +266,10 @@ Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, o
     <link rel="stylesheet" href="plantilla.css">
 
     <!-- Código javascript -->
-    <script src="plantilla.js"></script>
+    <script src="plantilla.js" defer></script>
   </head>
 
-  <!-- Punto de entrada a nuestro código: en cuanto se haya
-       cargado la página se llama a main() -->
-  <body onload="main()">
+  <body>
     <h2>Proyecto plantilla</h2>
     <p>Plantilla mínima para nuestros proyecos, que tendrán un fichero HTML,
        uno CSS para la hoja de estilo, y otro para el código JS. Todos
@@ -257,7 +279,7 @@ Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, o
 </html>
 ```
 
-Esta plantilla carga una **hoja de estilos** y un **código javascript** desde ficheros exteriores. Llama a la **función main()** cuando ha terminado de cargar la página
+Esta plantilla carga una **hoja de estilos** y un **código javascript** desde ficheros exteriores
 
 El resto del fichero HTML lo haremos como hasta ahora: colocando etiquetas con sus identificadores **id** y agrupándolas en clases con **class**
 
@@ -283,13 +305,8 @@ y el **codigo javascript** este:
 ```javascript
 
 //-- Punto de entrada: una vez cargada la página se llama a esta
-//-- funcion: ahí comienza nuestro programa principal
-function main()
-{
-  console.log("Aquí comienza tu código JS...")
-  console.log("¡Que comiencen los juegos del JS!")
-}
-
+console.log("Aquí comienza tu código JS...")
+console.log("¡Que comiencen los juegos del JS!")
 ```
 
 Al **ejecutarlo** en el navegador y **abrir la consola** vemos estos:
