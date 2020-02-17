@@ -221,7 +221,13 @@ Lo **ejecutamos** y abrimos la **consola**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/js-07.png)
 
+### Usando el atributo defer
+
+TODO
+
 ### Plantilla para nuestros proyectos
+
+TODO: Cambiar para usar el atributo defer
 
 Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, otro **CSS** con el estilo y un tercero **JS** con el código. La **plantilla HTML** es la siguiente:
 
