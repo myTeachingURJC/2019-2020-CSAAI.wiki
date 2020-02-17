@@ -374,15 +374,13 @@ Vamos a **configurar un manejador** para que cada vez que se haga **click** sobr
     <meta charset="utf-8">
     <title>Ejemplo 2</title>
     <!-- Código javascript -->
-    <script src="ejemplo-2.js"></script>
+    <script src="ejemplo-2.js" defer></script>
   </head>
-
-  <!-- Punto de entrada a nuestro código: en cuanto se haya
-       cargado la página se llama a main() -->
-  <body onload="main()">
+  <body>
     <p id="test">Esto es un párrafo de prueba</p>
   </body>
 </html>
+
 ```
 El **código javascript** es el siguiente. Definimos la función **manejador_parrafo()** para que se ejecute con cada click de ratón. En el **main()** configuramos el manejador
 
@@ -394,21 +392,16 @@ function manejador_parrafo()
   console.log("Click sobre el párrafo...")
 }
 
-//-- Punto de entrada: una vez cargada la página se llama a esta
-//-- funcion: ahí comienza nuestro programa principal
-function main()
-{
-  console.log("En función main()...")
+console.log("En función main()...")
 
-  //-- Leer el párrafo identificado como test
-  test = document.getElementById('test')
+//-- Leer el párrafo identificado como test
+test = document.getElementById('test')
 
-  //-- Configurar el manejador para el evento de
-  //-- pulsación de botón: que se ejecute la
-  //-- funcion manejador_parrafo()
-  test.onclick = manejador_parrafo;
+//-- Configurar el manejador para el evento de
+//-- pulsación de botón: que se ejecute la
+//-- funcion manejador_parrafo()
+test.onclick = manejador_parrafo;
 
-}
 ```
 **FIJATE** en la línea:
 
