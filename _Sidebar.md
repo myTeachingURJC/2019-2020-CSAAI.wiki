@@ -2,7 +2,7 @@
 
 ---
 
-## Sesiones de Teoría
+## Teoría
 
 [S0: Presentación](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/Presentaci%C3%B3n)  
 [S1: Tecnologías web](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S1:-Introducci%C3%B3n-a-las-tecnolog%C3%ADas-web)  
@@ -21,9 +21,9 @@
 
 ## Práctica 1: CV
 
-[L1: Prác 1-1. Github](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L1:Practica-1)  
-[L2: Prác 1-2. Atom y HTML](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L2:Practica-1_2)  
-[L3: Prác 1-3. Atom y CSS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L3:Practica-1_3)   
+[L1: P1-1. Github](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L1:Practica-1)  
+[L2: P1-2. Atom y HTML](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L2:Practica-1_2)  
+[L3: P1-3. Atom y CSS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L3:Practica-1_3)   
 
 ## Práctica 2: 
 [L3: Práctica 2-1]  
