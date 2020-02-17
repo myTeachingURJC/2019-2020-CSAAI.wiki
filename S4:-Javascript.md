@@ -479,12 +479,9 @@ Haremos un ejemplo que **cambie el texto** de un párrafo al hacer click sobre o
     <meta charset="utf-8">
     <title>Ejemplo 5</title>
     <!-- Código javascript -->
-    <script src="ejemplo-5.js"></script>
+    <script src="ejemplo-5.js" defer></script>
   </head>
-
-  <!-- Punto de entrada a nuestro código: en cuanto se haya
-       cargado la página se llama a main() -->
-  <body onload="main()">
+  <body>
     <p id="test1">Este es el párrafo test1</p>
     <p id="test2">Haz click aquí para modificar el párrafo 1</p>
   </body>
@@ -492,28 +489,20 @@ Haremos un ejemplo que **cambie el texto** de un párrafo al hacer click sobre o
 ```
 Desde el código javascript definimos el **manejador** para que se ejecute al hacer **click** sobre el **párrafo 2**. Dentro del manejador, obtenemos el elemento párrafo 1 y cambiamos su texto asignando uno nuevo a través de la propiedad **innerHTML**
 
-```javascript
-//-- Punto de entrada: una vez cargada la página se llama a esta
-//-- funcion: ahí comienza nuestro programa principal
-function main()
-{
-  console.log("En función main()...")
+```js
+//-- Leer el elemento párrafo test2
+test2 = document.getElementById('test2')
 
-  //-- Leer el elemento párrafo test2
-  test2 = document.getElementById('test2')
+//-- Configurar el manejador para el evento de
+//-- pulsación de botón
+test2.onclick = () => {
+  console.log("Click sobre el párrafo 2...")
 
-  //-- Configurar el manejador para el evento de
-  //-- pulsación de botón
-  test2.onclick = () => {
-    console.log("Click sobre el párrafo 2...")
+  //-- Obtener el elemento párrafo 1 para modificarlo
+  test1 = document.getElementById('test1')
 
-    //-- Obtener el elemento párrafo 1 para modificarlo
-    test1 = document.getElementById('test1')
-
-    //-- Cambiar su texto
-    test1.innerHTML = "¡TEXTO CAMBIADO!"
-  }
-
+  //-- Cambiar su texto
+  test1.innerHTML = "¡TEXTO CAMBIADO!"
 }
 ```
 Ejecutamos el código en el navegador, con la consola abierta. Al hacer click en el párrafo inferior, el texto del párrafo superior cambia:
