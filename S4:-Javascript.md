@@ -391,7 +391,7 @@ function manejador_parrafo()
   console.log("Click sobre el párrafo...")
 }
 
-console.log("En función main()...")
+console.log("Ejecutando js...")
 
 //-- Leer el párrafo identificado como test
 const test = document.getElementById('test')
@@ -424,7 +424,7 @@ Si **recargamos** la página, se hace un **reset** y se ejecuta el programa otra
 En Javascript se usan tanto los eventos, que no hace falta definir una nueva función externa, sino que se puede **crear en la propia asignación del manejador**. Así, el código javascript del ejemplo anterior se podría escribir de esta manera:
 
 ```javascript
-console.log("En función main()...")
+console.log("Ejecutando js...")
 
 //-- Leer el párrafo identificado como test
 const test = document.getElementById('test')
@@ -451,7 +451,7 @@ El **comportamiento** es **exactamente el mismo** que antes: cada vez que se hac
 Existe todavía otra notación más compacta para definir los manejadores, que nos ahorra escribir la palabra clave **function**. Este ejemplo es igual que los dos anteriores, pero usando esta nueva notación
 
 ```javascript
-console.log("En función main()...")
+console.log("Ejecutando js...")
 
 //-- Leer el párrafo identificado como test
 const test = document.getElementById('test')
