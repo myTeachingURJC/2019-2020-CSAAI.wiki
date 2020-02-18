@@ -20,6 +20,7 @@
     * [Usando la etiqueta <script>](#usando-la-etiqueta-script)
     * [Javascript en un fichero externo](#javascript-en-un-fichero-externo)
   * [Punto de entrada al cargar la página: main()](#punto-de-entrada-al-cargar-la-p%C3%A1gina-main)
+  * [Usando el atributo defer](#usando-el-atributo-defer)
   * [Plantilla para nuestros proyectos](#plantilla-para-nuestros-proyectos)
 * [Accediendo a los elementos HTML](#accediento-a-los-elementos-html)
   * [Ejemplo 1: Leyendo un párrafo](#ejemplo-1-leyendo-un-p%C3%A1rrafo)
