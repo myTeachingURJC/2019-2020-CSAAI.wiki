@@ -251,8 +251,6 @@ console.log("defer....")
 
 ### Plantilla para nuestros proyectos
 
-TODO: Cambiar para usar el atributo defer
-
 Nuestros proyectos tendrán un fichero **HTML** con la estructura y contenido, otro **CSS** con el estilo y un tercero **JS** con el código. La **plantilla HTML** es la siguiente:
 
 ```html
