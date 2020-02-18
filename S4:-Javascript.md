@@ -7,7 +7,7 @@
 * **Objetivos de la sesión**:
   * Introducción al lenguaje Javascript
   * Acceso a los elementos HTML
-  * Acceso al estilo
+  * eventos y funciones de retrollamada (callbacks)
 
 ## Contenido
 
