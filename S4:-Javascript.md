@@ -394,7 +394,7 @@ function manejador_parrafo()
 console.log("En función main()...")
 
 //-- Leer el párrafo identificado como test
-test = document.getElementById('test')
+const test = document.getElementById('test')
 
 //-- Configurar el manejador para el evento de
 //-- pulsación de botón: que se ejecute la
@@ -427,7 +427,7 @@ En Javascript se usan tanto los eventos, que no hace falta definir una nueva fun
 console.log("En función main()...")
 
 //-- Leer el párrafo identificado como test
-test = document.getElementById('test')
+const test = document.getElementById('test')
 
 //-- Configurar el manejador para el evento de
 //-- pulsación de botón
@@ -454,7 +454,7 @@ Existe todavía otra notación más compacta para definir los manejadores, que n
 console.log("En función main()...")
 
 //-- Leer el párrafo identificado como test
-test = document.getElementById('test')
+const test = document.getElementById('test')
 
 //-- Configurar el manejador para el evento de
 //-- pulsación de botón
@@ -490,7 +490,7 @@ Desde el código javascript definimos el **manejador** para que se ejecute al ha
 
 ```js
 //-- Leer el elemento párrafo test2
-test2 = document.getElementById('test2')
+const test2 = document.getElementById('test2')
 
 //-- Configurar el manejador para el evento de
 //-- pulsación de botón
@@ -498,7 +498,7 @@ test2.onclick = () => {
   console.log("Click sobre el párrafo 2...")
 
   //-- Obtener el elemento párrafo 1 para modificarlo
-  test1 = document.getElementById('test1')
+  const test1 = document.getElementById('test1')
 
   //-- Cambiar su texto
   test1.innerHTML = "¡TEXTO CAMBIADO!"
@@ -520,9 +520,7 @@ En esta **animación** vemos el proceso completo. Al hacer una **recarga** de la
 
 # El rincón Friki
 
-TODO
-
-# Descargas
+Ejemplo de creación de un fichero vectorial 2D con Inkscape y cómo convertirlo a 3D en FreeCAD
 
 # Autor
 
