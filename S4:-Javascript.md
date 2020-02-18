@@ -342,7 +342,7 @@ Este es el código **javascript** de ejemplo, que se invoca una vez cargada la p
 ```javascript
 
 //-- Leer el párrafo identificado como test
-test = document.getElementById('test')
+const test = document.getElementById('test')
 
 //-- Mostrar en la consola el contenido del párrafo
 //-- (es la propiedad innerHTML)
