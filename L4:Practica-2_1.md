@@ -230,6 +230,64 @@ test.style.color="blue"
 
 Vamos a experimentar con el **evento click**. Cada vez que **pulsemos** sobre el **párrafo de prueba**, imprimiremos un **mensaje en la consola** y cambiaremos **el color** de fondo del párrafo
 
+* Fichero **ejemplo-02.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Probando eventos</title>
+    <script src="ejemplo-02.js" defer>
+    </script>
+  </head>
+  <body>
+    <p id="test">Haz click en este párrafo</p>
+  </body>
+</html>
+```
+
+* Fichero **ejemplo-02.js**:
+
+```js
+console.log("Ejecutando JS...");
+
+// -- Acceder al párrafo de prueba
+const test = document.getElementById('test');
+
+//-- Funcion de retrollamada
+test.onclick = () => {
+  console.log("Click!");
+
+  //-- Cambiar el color de fondo
+  //-- Si no tenia color asignado, poner amarillo
+  if (test.style.backgroundColor=="") {
+    test.style.backgroundColor = "yellow";
+
+  //-- Ya tiene color: quitarselo
+  } else {
+    test.style.backgroundColor = "";
+  }
+}
+```
+
+Lo cargamos en el **navegador** y abrimos **la consola**. Comprobamos que **el programa ha arrancado** porque vemos el mensaje inicial
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/evento-01.png)
+
+Ahora hacemos **click en párrafo**. Vemos la nueva **traza** que aparece en la consola y cómo **el párrafo** ha cambiado a **color amarillo**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/evento-02.png)
+
+Si volvemos a hacer **click** en el párrafo, vuelve a su **color original**, pero no vemos un mensaje nuevo. En realidad sí que ha salido, pero como es igual que el anterior, la consola lo mantiene e incrementa **un contador** que está a su derecha
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/evento-03.png)
+
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/evento-04.gif)
+
+## Usando el depurador
 
 TODO
 Ejemplo de click en el párrafo (formato compacto)  
