@@ -62,6 +62,11 @@ Nos aparecerá la **consola**. En la sesión pasada vimos cómo configurar las h
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-03.png)
 
+Ya podemos **escribir** instrucciones en javascript. Empezamos a escribir el hola mundo
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-04.png)
+
+Cuando hemos escrito las primeras letras, nos aparecen las **sugerencias** de lo que podemos escribir. Si está seleccionada la que queremos (console) le damos al **TAB** y se nos **autocompleta**
 
 ## Ejercicios
 
