@@ -9,7 +9,6 @@
   * Manejo de la consola del navegador
   * Primeros ejemplos en Javascript, desde el Atom
   
-
 ## Contenido
 
 * [Enunciado de la Práctica 1](#enunciado-de-la-pr%C3%A1ctica-1)  
@@ -29,6 +28,8 @@ Programar una **calculadora** en Javascript. Para la interfaz se usará un fiche
 (Imagen de la calculadora de Marta Quintana portales. Curso 2018-2019)
 
 ## Introducción
+
+Para programar **aplicaciones web** en **javascript**, primero aprenderemos a usar las herramientas y a hacer pequeños ejemplos que nos ayuden a comprender el funcionamiento. Utilizaremos el editor **Atom** para el javascript, HTML y CSS y el **navegador Firefox** para **depurar** y usar la **consola** de los desarrolladores
 
 
 ## Ejercicios
