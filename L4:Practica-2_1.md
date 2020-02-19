@@ -290,6 +290,21 @@ En esta **animación** lo vemos en funcionamiento
 
 ## Usando el depurador
 
+Con el ejemplo anterior cargado, si pinchamos en el nombre del programa en js, en la parte de la derecha...
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-02.png)
+
+accedemos al **código js**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-03.png)
+
+Se puede hacer **click** en los **números de línea** de la izquierda para establecer **puntos de ruptura** (Breakpoints). Ponemos uno en la **línea 8**, por ejemplo. Vemos que **cambia el color**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-04.png)
+
+Ahora, cuando se vaya a ejecutar esa línea, el programa se detiene. Lo comprobamos haciendo click en el párrafo
+
+
 TODO
 Ejemplo de click en el párrafo (formato compacto)  
 Introducción a la depuración...
