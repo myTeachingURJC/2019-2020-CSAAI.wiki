@@ -218,6 +218,14 @@ y por supuesto también podemos **cambiar el valor** y poner uno nuevo. Al hacer
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/dom-06.png)
 
+Y También tenemos acceso a las **propiedades del estilo**, a través del **atributo style**. Con el siguiente comando cambiamos el color a **azul**:
+
+```
+test.style.color="blue"
+```
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/dom-07.png)
+
 ## Manejando eventos
 
 TODO
