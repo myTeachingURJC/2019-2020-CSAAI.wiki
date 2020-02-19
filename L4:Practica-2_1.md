@@ -79,6 +79,32 @@ En esta **animación** se muestra el proceso completo
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-06.gif)
 
+### Creando una variable
+
+Podemos poner todas las **instrucciones** que queramos. También podemos **definir variables** y luego usarlas. Para declarar una variable no hay más que poner su **nombre** y asignarle un **valor**. Por ejemplo le asignamos a la variable mi_variable el valor 73:
+
+```js
+mi_variable = 73
+```
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-07.png)
+
+Una vez **definina una variable**, con escribir su nombre en la consola podemos obtener su **valor**. Pero lo que es más interesante: nos aparece la variable como **sugerencia**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-08.png)
+
+Ahora pulsamos **TAB** y luego **Enter**. Se imprime su valor:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-09.png)
+
+También podemos **imprimir la variable** usando console.log():
+
+```js
+console.log(mi_variable)
+```
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-10.png)
+
+
 ## Ejercicios
 
 
