@@ -157,6 +157,12 @@ En la cabeza hemos puesto la **etiqueta <script\>** con el atributo **src** para
 
 ### Probando el fichero en el navegador
 
+Abrimos el **fichero html** desde el **navegador** y activamos la **consola**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-07.png)
+
+**¡Nuestro programa se ha ejecutado!** En la consola vemos la cadena. Además vemos el nombre del fichero que se ha ejecutado: **hola-mundo.js**
+
 
 
 ## Ejercicios
