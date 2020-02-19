@@ -68,6 +68,16 @@ Ya podemos **escribir** instrucciones en javascript. Empezamos a escribir el hol
 
 Cuando hemos escrito las primeras letras, nos aparecen las **sugerencias** de lo que podemos escribir. Si está seleccionada la que queremos (console) le damos al **TAB** y se nos **autocompleta**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-05.png)
+
+Ahora colocamos el punto y nos ocurre lo mismo: nos aparecen las **sugerencias** con todos los métodos a los que podemos acceder. Elegimos **log** y damos al **Tab**. Luego escribimos el mensaje a imprimir y pulsamos **Enter**.  El mensaje se escribe en **negro** en la segunda línea. En la primera vemos en **gris** la palabra **undefined**. Esto significa que la función console.log() **NO** ha devuelto **ningún valor**
+
+**¡Ya hemos ejecutado nuestro primer programa en javascript!**
+
+En esta **animación** se muestra el proceso completo
+
+
+
 ## Ejercicios
 
 
