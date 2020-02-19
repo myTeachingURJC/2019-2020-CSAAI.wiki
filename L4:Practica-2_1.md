@@ -56,7 +56,9 @@ Lo que hace es imprimir el mensaje indicado en la **consola del navegador**. As�
 
 y pinchamos en **Web Console** 
 
-(Imagen)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-02.png)
+
+Nos aparecerá la **consola**. En la sesión pasada vimos cómo configurar las herramientas para que aparezca en la zona de la **derecha** en vez de abajo, que es donde sale por defecto
 
 
 
