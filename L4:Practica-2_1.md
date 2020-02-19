@@ -130,6 +130,26 @@ Escribimos el mensaje "Hola Mundo!!!!!". Ya tenemos listo el programa
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-05.png)
 
+### Fichero HTML hola mundo
+
+Nuestro código javascript se referenciará desde el **HTML**. Escribimos el siguiente **código HTML** en el fichero **hola-mundo.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Hola Mundo</title>
+    <script src="hola-mundo.js" defer>
+    </script>
+  </head>
+  <body>
+    <h1>Hola Mundo</h1>
+    <p>Mira en la consola...</p>
+  </body>
+</html>
+```
+
 ## Ejercicios
 
 
