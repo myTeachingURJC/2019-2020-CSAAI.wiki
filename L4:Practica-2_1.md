@@ -60,6 +60,7 @@ y pinchamos en **Web Console**
 
 Nos aparecerá la **consola**. En la sesión pasada vimos cómo configurar las herramientas para que aparezca en la zona de la **derecha** en vez de abajo, que es donde sale por defecto
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-03.png)
 
 
 ## Ejercicios
