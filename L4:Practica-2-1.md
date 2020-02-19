@@ -10,20 +10,19 @@
 
 ## Contenido
 
-* [Introducción](#introducci%C3%B3n)  
 * [Enunciado de la Práctica 1](#enunciado-de-la-pr%C3%A1ctica-1)  
+* [Introducción](#introducci%C3%B3n)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
-## Introducción
-
-
 ## Enunciado de la Práctica 2
 
+Programar una **calculadora** en Javascript. Para la interfaz se usará un fichero **HTML** y otro de estilo **CSS**, y el código **Javascript** estará en otro separado. La calculadora tendrá **botones** para introducir los dígitos 0,1...9, un **display** donde se muestra lo introducido, los botones para realizar las operaciones: suma, resta, producto y división, y el **botón de =** para calcular el resultado 
 
+## Introducción
 
 
 ## Ejercicios
