@@ -114,7 +114,7 @@ Creamos el fichero **hola-mundo.js** en blanco y lo **guardamos**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-01.png)
 
-Empezamos **escribiendo comentarios**. En **javascript** usamos lo mismo que en **C*. Si queremos poner comentarios de sólo **una línea**, usamos **//**. Si queremos poner **varias líneas** usamos **/\*** para abrir y **\*/** para cerrar
+Empezamos **escribiendo comentarios**. En **javascript** usamos lo mismo que en **C**. Si queremos poner comentarios de sólo **una línea**, usamos **//**. Si queremos poner **varias líneas** usamos **/\*** para abrir y **\*/** para cerrar
 
 
 ## Ejercicios
