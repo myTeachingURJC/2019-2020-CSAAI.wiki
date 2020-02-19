@@ -105,9 +105,11 @@ console.log(mi_variable)
 ```
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-10.png)
 
-## Hola mundo desde un fichero HTML
+## Hola mundo desde un fichero
 
-Vamos a ejecutar nuestro programa hola mundo desde un **fichero HTML**.
+Abrimos el **Atom**. Vamos a escribir el programa **hola mundo*** y lo guardaremos en el fichero **hola-mundo.js**. Para guardar los ejemplos de esta sesión crear la **carpeta L4** dentro **P2**
+
+Creamos el fichero **hola-mundo.js** en blanco y lo **guardamos**
 
 ## Ejercicios
 
