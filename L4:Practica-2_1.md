@@ -118,6 +118,16 @@ Empezamos **escribiendo comentarios**. En **javascript** usamos lo mismo que en 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-02.png)
 
+Para escribir la instrucción console.log() usamos el **snippet** correspondiente. En este caso es la 'l', de **log**. Con solo escribir la l ya nos **sugiere** ese snippet
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-03.png)
+
+Le damos al **TAB** y nos aparece un precioso **console.log();** con el cursor dentro de los paréntesis para empezar a escribir
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-04.png)
+
+
+
 ## Ejercicios
 
 
