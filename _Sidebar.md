@@ -26,7 +26,7 @@
 [L3: P1-3. Atom y CSS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L3:Practica-1_3)   
 
 ## Práctica 2: 
-[L3: Práctica 2-1]  
+[L3: P2-1. Atom y JS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L4:Practica-2_1)  
 [L4: Práctica 2-2]  
 [L5: Práctica 2-3]  
 
