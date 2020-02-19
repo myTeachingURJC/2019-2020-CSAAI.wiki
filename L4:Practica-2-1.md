@@ -6,7 +6,9 @@
 * **Fecha**: Jueves, 20 de Febrero de 2020
 * **Objetivos de la sesión**:
   * Enunciado de la práctica 2
-  * TODO
+  * Manejo de la consola del navegador
+  * Primeros ejemplos en Javascript, desde el Atom
+  
 
 ## Contenido
 
