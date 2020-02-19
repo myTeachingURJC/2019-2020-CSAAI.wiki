@@ -33,7 +33,7 @@ En esta **animación** la puedes ver en funcionamiento
 
 ## Introducción
 
-Para programar **aplicaciones web** en **javascript**, primero aprenderemos a usar las herramientas y a hacer pequeños ejemplos que nos ayuden a comprender el funcionamiento. Utilizaremos el editor **Atom** para el javascript, HTML y CSS y el **navegador Firefox** para **depurar** y usar la **consola** de los desarrolladores
+Para programar **aplicaciones web** en **javascript**, primero aprenderemos a usar **las herramientas** y a hacer pequeños **ejemplos** que nos ayuden a comprender el funcionamiento. Utilizaremos el editor **Atom** para el javascript, HTML y CSS y el **navegador Firefox** para **depurar** y usar la **consola** de los desarrolladores
 
 ## Consola Javascript del navegador
 
