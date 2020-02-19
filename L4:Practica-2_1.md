@@ -167,6 +167,57 @@ Abrimos el **fichero html** desde el **navegador** y activamos la **consola**
 
 ## Accediendo a los elementos del DOM
 
+Probaremos el **ejemplo 1** visto en la **sesión 4 de teoría**. En el **fichero HTML** (ejemplo-01.html) creamos un **párrafo de prueba**, identificado con el **id "test"**. Cargamos el fichero **ejemplo-01.js**, con el atributo **defer**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Ejemplo 1</title>
+    <script src="ejemplo-01.js" defer>
+    </script>
+  </head>
+  <body>
+    <p id="test">Este es un párrafo de prueba</p>
+  </body>
+</html>
+```
+
+* Este el fichero **ejemplo-01.js**: Se accede al párrafo con su **identificador** y se imprime en la consola su **contenido**
+
+```js
+const test = document.getElementById('test')
+
+console.log("Texto del párrafo: ");
+console.log(test.innerHTML);
+
+```
+
+Lo cargamos en el **navegador**. En la consola, efectivamente vemos el **contenido del párrafo**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/dom-01.png)
+
+Desde la consola tenemos accedo a la variable **test**. Escribimos su nombre en la consola y pulsamos **ENTER**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/dom-02.png)
+
+Vemos el elemento: es un **párrafo** (p), identificado con el **id "test"**. Si pasamos el **ratón** por el icono de la derecha, se nos **resalta el elemento** en la **página web**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/dom-03.png)
+
+En la **animación** se aprecia mejor el funcionamiento **interactivo**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/dom-04.gif)
+
+El **contenido del párrafo test** está accesible mediante su propiedad **innerHTML**. Desde la consola también tenemos acceso a ella:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/dom-05.png)
+
+y por supuesto también podemos **cambiar el valor** y poner uno nuevo. Al hacer, el párrafo de la ***página web** también **cambiará**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/dom-06.png)
+
 TODO
 
 ## Ejercicios
