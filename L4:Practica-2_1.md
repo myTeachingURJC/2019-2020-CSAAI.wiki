@@ -20,7 +20,7 @@
   * [Fichero HTML hola mundo](#fichero-html-hola-mundo)  
   * [Probando el fichero en el navegador](#probando-el-fichero-en-el-navegador)  
 * [Accediendo a los elementos del DOM](#accediendo-a-los-elementos-del-dom)  
-* TODO
+* [Manejando eventos](#manejando-eventos)  
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
