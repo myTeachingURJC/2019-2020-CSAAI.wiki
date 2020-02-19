@@ -15,6 +15,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Console Javascript en el navegador](#consola-javascript-del-navegador)
   * [Ejecutando el programa hola mundo](#ejecutando-el-programa-hola-mundo)  
+  * [Creando una variable](#creando-una-variable)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
