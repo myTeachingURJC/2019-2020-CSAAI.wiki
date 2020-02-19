@@ -302,20 +302,46 @@ Se puede hacer **click** en los **números de línea** de la izquierda para esta
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-04.png)
 
-Ahora, cuando se vaya a ejecutar esa línea, el programa se detiene. Lo comprobamos haciendo click en el párrafo
+Ahora, cuando se vaya a ejecutar esa línea, el programa se **detendrá**. Lo comprobamos haciendo **click** en el párrafo
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-05.png)
 
-TODO
-Ejemplo de click en el párrafo (formato compacto)  
-Introducción a la depuración...
+Vemos el mensaje de que el programa se ha detenido. Está en la línea 8. Esa línea todavía no se ha ejecutado. Pinchamos en el icono de **Step Over** en la parte inferior
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-06.png)
+
+La instrucción se **ejecuta** y se marca la **siguiente instrucción** a ejecutar. A esta acción de ejecutar una instrucción y pasar a la siguiente se le denomina dar **un paso**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-08.png)
+
+Si ahora pinchamos en la **pestaña de la consola**, veremos que efectivamente se ha impreso el **mensaje "Click!"**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-07.png)
+
+Volvemos al depurador. Avanzamos un par de pasos, pinchando en STEP OVER, y el fondo del párrafo se pone amarillo
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-09.png)
+
+Para **continuar** con la ejecución pulsamos el botón triangular
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-10.png)
+
+El **breakpoint** sigue en la línea 8, por lo que cuando se reciba otro evento de click se volverá a detener. Para **quitarlo** volvemos a pinchar en la línea 8
+
+En esta **animación** se muestra el proceso completo:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/debugger-11.gif)
 
 ## Ejercicios
 
-TODO
+Para seguir practicando te proponemos que hagas los siguientes ejercicios:
+
 * Pon un boton y que al pulsarlo saque un valor en la consola
-* Modifícalo para que imprima el texto en un párrafo
-* Modifícalo para que añada un número al texto (1) por ejemplo
-* Añade otro botón y que añada un 2 al pulsarlo
+* Modifícalo para que imprima un texto (el que quieras) en un párrafo
+* Modifícalo para que añada un número al texto por ejemplo el 1
+* Coloca otro botón y que otro número diferente al pulsarlo (por ejemplo el 2)
+
+Esto todavía no es una calculadora, pero se va acercando 🙂
 
 # Autor
 
