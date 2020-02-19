@@ -19,6 +19,7 @@
 * [Hola mundo desde un fichero](#hola-mundo-desde-un-fichero)  
   * [Fichero HTML hola mundo](#fichero-html-hola-mundo)  
   * [Probando el fichero en el navegador](#probando-el-fichero-en-el-navegador)  
+* [Accediendo a los elementos del DOM](#accediendo-a-los-elementos-del-dom)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
