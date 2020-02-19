@@ -164,7 +164,9 @@ Abrimos el **fichero html** desde el **navegador** y activamos la **consola**
 
 **¡Nuestro programa se ha ejecutado!** En la consola vemos la cadena. Además vemos el nombre del fichero que se ha ejecutado: **hola-mundo.js**
 
+## Accediendo a los elementos del DOM
 
+TODO
 
 ## Ejercicios
 
