@@ -76,7 +76,7 @@ Ahora colocamos el punto y nos ocurre lo mismo: nos aparecen las **sugerencias**
 
 En esta **animación** se muestra el proceso completo
 
-
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-06.gif)
 
 ## Ejercicios
 
