@@ -50,7 +50,11 @@ Ya sabemos que el programa **hola mundo** en **javascript** es el siguiente:
 console.log("Hola mundo!!")
 ```
 
-Lo que hace es imprimir el mensaje indicado en la **consola del navegador**. Así que abrimos el **navegador** y pinchamos en la opción de **herramientas de desarrollo**
+Lo que hace es imprimir el mensaje indicado en la **consola del navegador**. Así que abrimos el **navegador** y pinchamos en la opción de **Web developer**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-01.png)
+
+y pinchamos en **Web Console** 
 
 (Imagen)
 
