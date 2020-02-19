@@ -155,6 +155,10 @@ En la cabeza hemos puesto la **etiqueta <script\>** con el atributo **src** para
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-06.png)
 
+### Probando el fichero en el navegador
+
+
+
 ## Ejercicios
 
 
