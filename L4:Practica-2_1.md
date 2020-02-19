@@ -105,6 +105,9 @@ console.log(mi_variable)
 ```
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/developer-10.png)
 
+## Hola mundo desde un fichero HTML
+
+Vamos a ejecutar nuestro programa hola mundo desde un **fichero HTML**.
 
 ## Ejercicios
 
