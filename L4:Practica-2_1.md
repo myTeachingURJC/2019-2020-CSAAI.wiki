@@ -150,6 +150,10 @@ Nuestro código javascript se referenciará desde el **HTML**. Escribimos el sig
 </html>
 ```
 
+En la cabeza hemos puesto la **etiqueta <script\>** con el atributo **src** para **ligar el HTML** con el **código javascript**. También fíjate en que hemos añadido el atributo **defer**. Lo pondremos siempre para que nuestro código javascript se ejecute en cuanto se **haya terminado** de procesar el **fichero HTML completo**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-06.png)
+
 ## Ejercicios
 
 
