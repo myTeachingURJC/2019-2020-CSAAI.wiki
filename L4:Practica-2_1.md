@@ -18,6 +18,7 @@
   * [Creando una variable](#creando-una-variable)  
 * [Hola mundo desde un fichero](#hola-mundo-desde-un-fichero)  
   * [Fichero HTML hola mundo](#fichero-html-hola-mundo)  
+  * [Probando el fichero en el navegador](#probando-el-fichero-en-el-navegador)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
