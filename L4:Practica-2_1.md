@@ -38,6 +38,23 @@ Para programar **aplicaciones web** en **javascript**, primero aprenderemos a us
 
 ## Consola Javascript del navegador
 
+En esta asignatura estamos trabajando en el **cliente**. Los programas de javascript se hagamos se ejecutarán en el **navegador**, y tendrán acceso a los elementos definidos en los documentos **HTML** y de **estilo** que carguemos
+
+Para **depurar** y comprobar que nuestros programas funcionan, utilizaremos la **consola del navegador**. Ahí tendremos acceso directo al **intérprete de javascript**, y podremos **ejecutar instrucciones** y **ver las variables**
+
+### Ejecutando el programa "Hola mundo"
+
+Ya sabemos que el programa **hola mundo** en **javascript** es el siguiente:
+
+```js
+console.log("Hola mundo!!")
+```
+
+Lo que hace es imprimir el mensaje indicado en la **consola del navegador**. Así que abrimos el **navegador** y pinchamos en la opción de **herramientas de desarrollo**
+
+(Imagen)
+
+
 
 ## Ejercicios
 
