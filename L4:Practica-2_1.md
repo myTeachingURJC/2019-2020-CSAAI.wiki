@@ -126,7 +126,9 @@ Le damos al **TAB** y nos aparece un precioso **console.log();** con el cursor d
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-04.png)
 
+Escribimos el mensaje "Hola Mundo!!!!!". Ya tenemos listo el programa
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/hola-mundo-05.png)
 
 ## Ejercicios
 
