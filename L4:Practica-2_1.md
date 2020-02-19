@@ -24,6 +24,10 @@
 
 Programar una **calculadora** en Javascript. Para la interfaz se usará un fichero **HTML** y otro de estilo **CSS**, y el código **Javascript** estará en otro separado. La calculadora tendrá **botones** para introducir los dígitos 0,1...9, un **display** donde se muestra lo introducido, los botones para realizar las operaciones: suma, resta, producto y división, y el **botón de =** para calcular el resultado 
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/intro-01.png)
+
+(Imagen de la calculadora de Marta Quintana portales. Curso 2018-2019)
+
 ## Introducción
 
 
