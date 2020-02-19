@@ -21,6 +21,7 @@
   * [Probando el fichero en el navegador](#probando-el-fichero-en-el-navegador)  
 * [Accediendo a los elementos del DOM](#accediendo-a-los-elementos-del-dom)  
 * [Manejando eventos](#manejando-eventos)  
+* [Usando el depurador](#usando-el-depurador)  
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
