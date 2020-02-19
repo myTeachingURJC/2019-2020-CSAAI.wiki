@@ -229,10 +229,16 @@ test.style.color="blue"
 ## Manejando eventos
 
 TODO
+Ejemplo de click en el párrafo (formato compacto)  
+Introducción a la depuración...
 
 ## Ejercicios
 
-
+TODO
+* Pon un boton y que al pulsarlo saque un valor en la consola
+* Modifícalo para que imprima el texto en un párrafo
+* Modifícalo para que añada un número al texto (1) por ejemplo
+* Añade otro botón y que añada un 2 al pulsarlo
 
 # Autor
 
