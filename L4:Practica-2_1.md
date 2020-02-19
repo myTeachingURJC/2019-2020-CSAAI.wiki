@@ -13,7 +13,7 @@
 
 * [Enunciado de la Práctica 1](#enunciado-de-la-pr%C3%A1ctica-1)  
 * [Introducción](#introducci%C3%B3n)  
-* [Console Javascript en el navegador](#consola-javascript-del-navegador)
+* [Consola Javascript en el navegador](#consola-javascript-del-navegador)
   * [Ejecutando el programa hola mundo](#ejecutando-el-programa-hola-mundo)  
   * [Creando una variable](#creando-una-variable)  
 * TODO
