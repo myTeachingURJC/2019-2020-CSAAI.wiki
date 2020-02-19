@@ -228,6 +228,9 @@ test.style.color="blue"
 
 ## Manejando eventos
 
+Vamos a experimentar con el **evento click**. Cada vez que **pulsemos** sobre el **párrafo de prueba**, imprimiremos un **mensaje en la consola** y cambiaremos **el color** de fondo del párrafo
+
+
 TODO
 Ejemplo de click en el párrafo (formato compacto)  
 Introducción a la depuración...
