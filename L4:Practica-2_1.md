@@ -16,7 +16,7 @@
 * [Consola Javascript en el navegador](#consola-javascript-del-navegador)
   * [Ejecutando el programa hola mundo](#ejecutando-el-programa-hola-mundo)  
   * [Creando una variable](#creando-una-variable)  
-  * [Hola mundo desde un fichero](#hola-mundo-desde-un-fichero)  
+* [Hola mundo desde un fichero](#hola-mundo-desde-un-fichero)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
