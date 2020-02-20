@@ -45,7 +45,7 @@ Para programar **aplicaciones web** en **javascript**, primero aprenderemos a us
 
 ## Consola Javascript del navegador
 
-En esta asignatura estamos trabajando en el **cliente**. Los programas de javascript se hagamos se ejecutarán en el **navegador**, y tendrán acceso a los elementos definidos en los documentos **HTML** y de **estilo** que carguemos
+En esta asignatura estamos trabajando en el **cliente**. Los programas javascript que hagamos se ejecutarán en el **navegador**, y tendrán acceso a los elementos definidos en los documentos **HTML** y de **estilo** que carguemos
 
 Para **depurar** y comprobar que nuestros programas funcionan, utilizaremos la **consola del navegador**. Ahí tendremos acceso directo al **intérprete de javascript**, y podremos **ejecutar instrucciones** y **ver las variables**
 
