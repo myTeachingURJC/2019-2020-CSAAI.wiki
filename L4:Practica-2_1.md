@@ -339,7 +339,7 @@ Para seguir practicando te proponemos que hagas los siguientes ejercicios:
 * Pon un boton y que al pulsarlo saque un valor en la consola
 * Modifícalo para que imprima un texto (el que quieras) en un párrafo
 * Modifícalo para que añada un número al texto por ejemplo el 1
-* Coloca otro botón y que otro número diferente al pulsarlo (por ejemplo el 2)
+* Coloca otro botón y que añada otro número diferente al pulsarlo (por ejemplo el 2)
 
 Esto todavía no es una calculadora, pero se va acercando 🙂
 
