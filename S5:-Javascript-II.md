@@ -6,6 +6,12 @@
 * **Fecha**: Martes, 25-Febrero-2020 
 * **Objetivos de la sesión**:
   * Seguimos aprendiendo conceptos básicos de Javascript, que nos permitan hacer las prácticas
+  * Manejando variables
+  * Trabajando con objetos
+  * Temporizaciones
+  * Arrays
+  * Agrupando elementos
+  
 
 ## Contenido
 
