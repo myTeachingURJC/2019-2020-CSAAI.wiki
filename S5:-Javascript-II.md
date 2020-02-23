@@ -12,6 +12,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Contando clicks](#contando-clicks)  
   * [Añadiendo los clicks al párrafo](#a%C3%B1adiendo-los-clicks-al-p%C3%A1rrafo)  
+* [Creando objetos](#creando-objetos)  
 * TODO
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
