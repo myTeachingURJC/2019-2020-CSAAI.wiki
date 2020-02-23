@@ -536,13 +536,61 @@ Al **ejecutarlo**, vemos en la **consola** sus valores:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-01.png)
 
-TODO
+### Estableciendo la misma función de retrollamada para los miembros de una clase
 
-Agrupar botones, párrafos o lo que sea....
+Ahora que sabemos recorrer todos los elementos de la misma clase, basta con **establecer la función de retrollamada** dentro del **bucle**. Así conseguimos que se llame a esa función cuando se pulse cualquier de los botones de la misma clase
 
-* Guías dadas por el profesor para la resolución de la práctica de la calculadora
-* Concepto de máquina de estados
+La **función de retrollamada** del evento **click** recibe el **argumento ev**, que tiene una **propiedad** llamada **target** que es el botón que ha sido pulsado. Invocamos a la **función digito()** pasándole el valor del botón, obtenido de **ev.target.value**
 
+```js
+console.log("Ejecutando JS...");
+
+const botones = document.getElementsByClassName("digito")
+
+//-- Función de retrollamada de los botones
+//-- botones de la clase dígito
+function digito(value)
+{
+  console.log("Valor: " + value);
+}
+
+for (i=0; i<botones.length; i++) {
+
+  //-- Establecer la funcion de llamada del boton i
+  //-- El parámetro ev.target contiene el boton
+  //-- que ha recibido el click
+  botones[i].onclick = (ev) => {
+    digito(ev.target.value)
+  }
+}
+```
+
+Al ejecutarlo se muestra en la **consola** el valor del botón apretado
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-02.png)
+
+Lo interesante de este método, es que ahora podemos **añadir otro botón** de la misma clase dígito en el **HTML** y se mostrará también su valor en la consola **sin modificar** el programa **javascript**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Prueba de Botones</title>
+    <script src="botones-02.js" defer></script>
+  </head>
+  <body>
+    <p id="display">0</p>
+    <button type="button" value="1" class="digito">1</button>
+    <button type="button" value="2" class="digito">2</button>
+    <button type="button" value="3" class="digito">3</button>
+  </body>
+</html>
+```
+
+Simplemente hemos añadido un nuevo botón en el HTML. Ahora **recargamos** la página y probamos:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-03.png)
 
 # Descarga
 * Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
