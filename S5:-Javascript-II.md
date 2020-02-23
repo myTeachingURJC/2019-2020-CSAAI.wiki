@@ -117,6 +117,42 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/cont-02.gif)
 
+## Creando objetos
+
+Los **objetos** en javascript son **contenedores** que almacenan pares **nombre:valor**.  Se puede tratar bien de **datos**, denominados **atributos**, o bien de **acciones** (funciones) que se denominan **métodos**
+
+Partimos del ejemplo anterior del **contador** y lo rehacemos de la siguiente manera. Por un lado, **agrupamos** los dos elementos de la **interfaz** en el objeto **gui**. A través de gui tenemos acceso a todo lo relacionado con la interfaz gráfica, en vez que tenerlo disperson en elmentos aislados. Esto es muy cómodo porque el **objeto gui** lo podemos pasar como parámetro a otras **funciones**
+
+Por otro lado, el elemento **contador** lo convertimos en un **objeto** que contiene por un lado su **valor** y por otro el método **inc** para incrementarlo
+
+El **fichero HTML** sigue siendo el mismo que antes:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Contador 02</title>
+    <!-- Código javascript -->
+    <script src="counter-02.js"></script>
+  </head>
+
+  <!-- Punto de entrada a nuestro código: en cuanto se haya
+       cargado la página se llama a main() -->
+  <body onload="main()">
+    <p id="display">0</p>
+    <button type="button" id="boton">INC</button>
+  </body>
+</html>
+```
+
+La **función de retrollamada** del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se **decremente**, sin más que cambiar el parámetro por -1. El funcionamiento es exactamente igual que el del ejemplo anterior
+
+Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meter dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
+
+---
+TODO
+
 # Descarga
 * Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
   * [Introducción a Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/intro%20a%20js.pdf)
