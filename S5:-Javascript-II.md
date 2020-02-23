@@ -320,6 +320,33 @@ Tenemos **dos contadores** independientes, pero con su estructura definida en un
 
 ## Cronometrando con setinterval
 
+En javascript podemos ejecutar **acciones temporizadas** por medio de la función **setinterval**, que llama a una función cada cierto **tiempo**
+
+El siguiente programa se puede **probar directamente** en la **consola** de javascript del navegador. Primero definimos la funcion que queremos que se ejecute cada cierto tiempo. La podemos llamar como queramos:
+
+```javascript
+function timer() {
+  console.log("Tic")
+}
+```
+
+Simplemente haremos que salga un **mensaje** por la consola cada vez que se llama. Ahora la activamos con setInterval para que se ejecute cada **segundo** (1000 milisegundos)
+
+```javascript
+t1 = setInterval(timer, 1000)
+```
+
+Al hacerlo, veremos cómo la consola se actualiza **cada segundo**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-07.gif)
+
+Para **desactivarlo** hay que llamar a la **funcion clearInterval** y pasarle como argumento el valor de temporizador obtenido en su creación:
+
+```javascript
+clearInterval(t1)
+```
+
+
 ---
 TODO
 
