@@ -318,7 +318,7 @@ y en esta **animación** se muestra su **funcionamiento**
 
 Tenemos **dos contadores** independientes, pero con su estructura definida en un **constructor único**
 
-## Cronometrando con setinterval
+## Cronometrando con setInterval
 
 En javascript podemos ejecutar **acciones temporizadas** por medio de la función **setinterval**, que llama a una función cada cierto **tiempo**
 
@@ -340,12 +340,13 @@ Al hacerlo, veremos cómo la consola se actualiza **cada segundo**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-07.gif)
 
-Para **desactivarlo** hay que llamar a la **funcion clearInterval** y pasarle como argumento el valor de temporizador obtenido en su creación:
+Para **desactivarlo** hay que llamar a la **funcion clearInterval** y pasarle como argumento el **temporizador** obtenido en su creación:
 
 ```javascript
 clearInterval(t1)
 ```
 
+### Ejemplo: Cronómetro
 
 ---
 TODO
