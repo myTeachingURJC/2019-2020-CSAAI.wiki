@@ -83,6 +83,32 @@ Y en esta **animación** lo vemos en **acción**:
 
 ### Añadiendo los clicks al párrafo
 
+Haremos lo mismo que anes: un contador de click, pero ahora en vez meter el nuevo valor machacando el que había antes, lo añadiremos al párrafo a continuación del anterior. Basta con usar el operador de añadir cadenas +=
+
+```js
+//-- Contador de clicks de boton
+
+console.log("Ejecutando JS...");
+
+//-- Acceder a los elementos del DOM
+const display = document.getElementById("display");
+const boton = document.getElementById("boton");
+
+//-- Contador de clicks
+let cont = 0;
+
+//-- Configurar retrollamada del boton
+boton.onclick = () => {
+  console.log("Click!");
+
+  //-- Incrementar contador
+  cont += 1;
+
+  //-- Añadir el numero al párrafo
+  display.innerHTML += " " + cont;
+}
+```
+
 # Descarga
 * Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
   * [Introducción a Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/intro%20a%20js.pdf)
