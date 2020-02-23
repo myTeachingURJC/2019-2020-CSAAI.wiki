@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Contando clicks](#contando-clicks)  
 * TODO
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
