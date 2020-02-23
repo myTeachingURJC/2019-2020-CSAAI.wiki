@@ -16,6 +16,7 @@
   * [Añadiendo un botón de decremento](#a%C3%B1adiendo-un-bot%C3%B3n-de-decremento)  
   * [Constructores](#constructores)  
 * [Cronometrando con setinterval](#cronometrando-con-setinterval)  
+  * [Ejemplo: cronómetro](#ejemplo-cron%C3%B3metro)  
 * TODO
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
