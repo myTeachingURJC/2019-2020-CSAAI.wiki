@@ -83,7 +83,7 @@ Y en esta **animación** lo vemos en **acción**:
 
 ### Añadiendo los clicks al párrafo
 
-Haremos lo mismo que anes: un contador de click, pero ahora en vez meter el nuevo valor machacando el que había antes, lo añadiremos al párrafo a continuación del anterior. Basta con usar el operador de añadir cadenas +=
+Haremos lo mismo que antes: un **contador de clicks**, pero ahora en vez de meter el nuevo valor machacando el que había antes, lo **añadiremos al párrafo** a continuación del anterior. Basta con usar el **operador de añadir** cadenas **+=**
 
 ```js
 //-- Contador de clicks de boton
