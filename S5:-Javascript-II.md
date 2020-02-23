@@ -36,7 +36,7 @@
 
 ## Introducción
 
-TODO
+Aprenderemos **conceptos de javascript** mediante **ejemplos** que iremos poco a poco ampliando
 
 ## Contando clicks
 
