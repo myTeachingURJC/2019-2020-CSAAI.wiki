@@ -349,6 +349,8 @@ clearInterval(t1)
 
 ### Ejemplo: Cronómetro
 
+Vamos a usar **setInterval** para crear un **cronómetro con dos botones**, uno para **arrancar** y otro para **parar**. Para ponerlo a cero hay que **recargar la página**. Empezamos por el **html**:
+
 ---
 TODO
 
