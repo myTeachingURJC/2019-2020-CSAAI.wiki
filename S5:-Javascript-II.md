@@ -497,13 +497,39 @@ Así, todos los botones que representan **números** en nuestra calculadora, lo 
 
 Además, la **etiqueta button** permite usar el **atributo value** para asignar un valor a cada botón
 
-En este **fichero HTML** tenemos definidos dos botones para los **dígitos** 1 y 2 respectivamente. 
+En este **fichero HTML** tenemos definidos dos botones para los **dígitos** 1 y 2 respectivamente
 
 ```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Prueba de Botones</title>
+    <script src="botones-01.js" defer></script>
+  </head>
+  <body>
+    <p id="display">0</p>
+    <button type="button" value="1" class="digito">1</button>
+    <button type="button" value="2" class="digito">2</button>
+  </body>
+</html>
 ```
 
-Este programa javascript  recorre los dos botones y muestra sus valores
+Este **programa javascript**  recorre los dos botones y muestra sus valores:
 
+```js
+console.log("Ejecutando JS...");
+
+const botones = document.getElementsByClassName("digito")
+
+for (i=0; i<botones.length; i++) {
+  console.log("Boton " + i+ "--> Valor: " + botones[i].value);
+}
+```
+
+Al **ejecutarlo**, vemos en la **consola** sus valores:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/botones-01.png)
 
 TODO
 
