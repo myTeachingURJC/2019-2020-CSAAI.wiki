@@ -487,12 +487,11 @@ identificador.forEach((value) => {console.log(value)})
 
 * **Más información** sobre los arrays en [El tutorial del W3School](https://www.w3schools.com/js/js_arrays.asp)
 
----
+## Calculadora
+
 TODO
 
 Agrupar botones, párrafos o lo que sea....
-
-### Calculadora
 
 * Guías dadas por el profesor para la resolución de la práctica de la calculadora
 * Concepto de máquina de estados
