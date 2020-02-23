@@ -490,6 +490,14 @@ identificador.forEach((value) => {console.log(value)})
 ---
 TODO
 
+Agrupar botones, párrafos o lo que sea....
+
+### Calculadora
+
+* Guías dadas por el profesor para la resolución de la práctica de la calculadora
+* Concepto de máquina de estados
+
+
 # Descarga
 * Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
   * [Introducción a Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/intro%20a%20js.pdf)
