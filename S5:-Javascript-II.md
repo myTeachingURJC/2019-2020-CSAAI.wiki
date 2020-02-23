@@ -80,6 +80,8 @@ Y en esta **animación** lo vemos en **acción**:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-02.gif)
 
+### Añadiendo los clicks al párrafo
+
 # Descarga
 * Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
   * [Introducción a Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/intro%20a%20js.pdf)
