@@ -1,4 +1,4 @@
-![]()
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/Portada/Portada.png)
 
 # Sesión 5: Javascript
 
