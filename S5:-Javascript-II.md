@@ -149,7 +149,71 @@ El **fichero HTML** sigue siendo el mismo que antes:
 
 La **función de retrollamada** del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se **decremente**, sin más que cambiar el parámetro por -1. El funcionamiento es exactamente igual que el del ejemplo anterior
 
-Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meter dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
+Las **funciones en javascript** se tratan como cualquier otro **objeto**, y por tanto se pueden usar para meterlas dentro de otros objeto, en un array, pasarlo como parámetro a otra función, etc...
+
+### Añadiendo un botón de decremento
+
+Ahora queremos añadir un **nuevo botón** para **decrementar** el contador cada vez que se pulse. Por un lado **modificamos el HTML** para añadir el nuevo elemento:
+
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Contador 04</title>
+    <script src="counter-04.js" defer></script>
+  </head>
+  <body>
+    <p id="display">0</p>
+    <button type="button" id="boton_inc">INC</button>
+    <button type="button" id="boton_dec">DEC</button>
+  </body>
+</html>
+```
+
+En el **código javascript** añadimos el nuevo elemento dentro del objeto **gui** y establecemos una **nueva función de retrollamada** que invocará a **counter.inc(-1)**. El **objeto contador queda exactamente igual**: lo hemos podido reutilizar
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Crear objeto gui, con los elementos de la interfaz gráfica
+//-- Al tenerlo agrupado podemos pasarlo como parámetro o asignárselo
+//-- a otro objeto
+const gui = {
+  display: document.getElementById("display"),
+  boton_inc: document.getElementById("boton_inc"),
+  boton_dec: document.getElementById("boton_dec")
+}
+
+//-- Objeto contador: Contiene el valor y el método para incrementarse
+const counter = {
+  valor: 0,
+  inc : function(value) {
+    this.valor += value;
+    gui.display.innerHTML = this.valor;
+  }
+}
+
+//-------- Accciones:
+//-- Incrementar contador
+gui.boton_inc.onclick = () => {
+  counter.inc(1);
+}
+
+//-- Decrementar contador
+gui.boton_dec.onclick = () =>{
+  counter.inc(-1);
+}
+```
+
+En la interfaz aparecen ahora los **dos botones**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-03.png)
+
+Y el nuevo **funcionamiento** se muestra en esta **animación**: incrementamos y decrementamos el contador
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-4.gif)
 
 ---
 TODO
