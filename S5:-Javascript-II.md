@@ -315,6 +315,10 @@ y en esta **animación** se muestra su **funcionamiento**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S05-Javascript/contador-06.gif)
 
+Tenemos **dos contadores** independientes, pero con su estructura definida en un **constructor único**
+
+## Cronometrando con setinterval
+
 ---
 TODO
 
