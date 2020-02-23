@@ -17,6 +17,7 @@
   * [Constructores](#constructores)  
 * [Cronometrando con setinterval](#cronometrando-con-setinterval)  
   * [Ejemplo: cronómetro](#ejemplo-cron%C3%B3metro)  
+* [Arrays](#arrays)  
 * TODO
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
