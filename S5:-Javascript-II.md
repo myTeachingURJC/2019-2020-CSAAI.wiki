@@ -86,6 +86,10 @@ Y en esta **animación** lo vemos en **acción**:
   * [Javascript DOM](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/javascript-dom.pdf)
   * [Javascript eventos](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/js%20eventos.pdf)
 
+### Añadiendo los clicks al párrafo
+
+
+
 # El rincón Friki
 
 * Calcando diseños con Inkscape
