@@ -19,6 +19,7 @@
   * [Ejemplo: cronómetro](#ejemplo-cron%C3%B3metro)  
 * [Arrays](#arrays)  
 * [Calculadora](#calculadora)
+ * [Agrupando los botones por clase](#agrupando-los-botones-por-clase)  
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
 * [Autor](#autor)
