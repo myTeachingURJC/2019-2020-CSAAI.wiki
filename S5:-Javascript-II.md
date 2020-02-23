@@ -489,6 +489,22 @@ identificador.forEach((value) => {console.log(value)})
 
 ## Calculadora
 
+Las **funciones de retrollamada** de los **botones** de la calculadora se pueden establecer como ya sabemos: asignamos un **identificador único** (id) a cada botón y utilizamos el método **document.getElementByID()** para acceder al componente
+
+Sin embargo, en aplicaciones en las que hay **muchos botones**, este método es poco recomendable. Es mejor automatizarlo, haciendo un **bucle** que lea todos los botones y que establezca sus funciones de retrollamada
+
+Así, todos los botones que representan **números** en nuestra calculadora, lo podemos agrupar en la **clase dígito**
+
+Además, la **etiqueta button** permite usar el **atributo value** para asignar un valor a cada botón
+
+En este **fichero HTML** tenemos definidos dos botones para los **dígitos** 1 y 2 respectivamente. 
+
+```html
+```
+
+Este programa javascript  recorre los dos botones y muestra sus valores
+
+
 TODO
 
 Agrupar botones, párrafos o lo que sea....
