@@ -351,6 +351,103 @@ clearInterval(t1)
 
 Vamos a usar **setInterval** para crear un **cronómetro con dos botones**, uno para **arrancar** y otro para **parar**. Para ponerlo a cero hay que **recargar la página**. Empezamos por el **html**:
 
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Cronometro 1</title>
+    <script src="crono-01.js" defer></script>
+  </head>
+  <body>
+    <p id="display">0</p>
+    <button type="button" id="start">Start</button>
+    <button type="button" id="stop">Stop</button>
+  </body>
+</html>
+```
+
+Sólo definimos un párrafo que hace de **display**, y los **dos botones**, identificador como **start** y **stop**. El código **javascript** es el siguiente:
+
+```js
+//-- Cronometro
+console.log("Ejecuitando JS...");
+
+//-- Elementos de la gui
+const gui = {
+  display : document.getElementById("display"),
+  start : document.getElementById("start"),
+  stop : document.getElementById("stop"),
+}
+
+//-- Objeto cronometro
+const crono = {
+
+  //-- Elemento donde mostrar el cronometro
+  display : gui.display,
+
+  //-- Tiempo
+  cent : 0,  //-- Centesimas
+  seg: 0,    //-- Segundos
+  min: 0,    //-- Minutos
+
+  //-- Temporizador
+  timer : null,
+
+  //-- Funcion que se ejecuta cada centesima
+  tic : function() {
+
+    //-- Incrementar en una centesima
+    this.cent += 1;
+
+    //-- 100 centésimas hacen 1 segundo
+    if (this.cent == 100) {
+      this.seg += 1;
+      this.cent = 0;
+    }
+
+    //-- 60 segundos hacen un minuto
+    if (this.seg == 60) {
+      this.min = 1;
+      this.seg = 0;
+    }
+
+    //-- Mostrar el valor actual
+    this.display.innerHTML = this.min + ":" + this.seg + ":" + this.cent
+  },
+
+}
+
+//-- Arranque del cronometro
+gui.start.onclick = () => {
+  console.log("Start!!");
+  if (!crono.timer) {
+    //-- Lanzamos el temporizador
+    crono.timer = setInterval(()=>{crono.tic()}, 10);
+  }
+}
+
+//-- Detener el cronómetro
+gui.stop.onclick = () => {
+  console.log("Stop!");
+  if (crono.timer) {
+    clearInterval(crono.timer);
+    crono.timer = null;
+    console.log("Paramos!");
+  }
+}
+```
+
+Creamos el objeto **gui** que contine a todos los elementos de la interfaz html: el display y los dos botones. Luego creamos el **objeto crono** que almacena las propiedades **cent**, **seg** y **min** con las centésimas, segundos y minutos transcurridos. Este objeto también almacena el **identificador del temporizador** (timer) devuelto por setInterval. Esto nos permitirá **desactivarlo**
+
+El objeto crono tiene un único **método**: **tic()**, que es el que se ejecuta cada **centésima** (10 milisegundos), y es el que recalcula el tiempo, además de actualizar el **display** con el nuevo valor
+
+La función de **retrollamada** del **botón de start** se encarga de llamar a **setInterval**, pero sólo una vez. Se usa el atributo timer para saber si ya estaba en marcha o no. Con la función de retrollamada de stop se elimina el temporizador, si es que estaba lanzado
+
+Este es un ejemplo de **funcionamiento**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/crono-01.gif)
+
 ---
 TODO
 
