@@ -109,6 +109,14 @@ boton.onclick = () => {
 }
 ```
 
+Lo que veremos en el párrafo es similar a esto. Cada vez que hacemos click el **contador se incrementa** y se **añade** al párrafo, por lo que va **creciendo**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/cont-01.png)
+
+En esta **animación** lo vemos en acción:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S5/cont-02.gif)
+
 # Descarga
 * Transparencias de la asigntura de Tecnologías web de la **Universidad de Alicante**
   * [Introducción a Javascript](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S04-Javascript/downloads/intro%20a%20js.pdf)
