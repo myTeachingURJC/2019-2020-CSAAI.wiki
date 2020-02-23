@@ -489,6 +489,10 @@ identificador.forEach((value) => {console.log(value)})
 
 ## Calculadora
 
+Vamos a ver algunas cosas **útiles** para hacer la calculadora de la práctica 2
+
+### Agrupando los botones por clase
+
 Las **funciones de retrollamada** de los **botones** de la calculadora se pueden establecer como ya sabemos: asignamos un **identificador único** (id) a cada botón y utilizamos el método **document.getElementByID()** para acceder al componente
 
 Sin embargo, en aplicaciones en las que hay **muchos botones**, este método es poco recomendable. Es mejor automatizarlo, haciendo un **bucle** que lea todos los botones y que establezca sus funciones de retrollamada
