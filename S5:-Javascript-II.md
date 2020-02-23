@@ -451,7 +451,7 @@ Este es un ejemplo de **funcionamiento**:
 
 ## Arrays
 
-Los arrays nos permiten agrupar elementos heterogéneos, y enumerarlos. A diferencia de otros lenguajes, los elementos almacenados en un array pueden ser cualquier objeto javascript: una cadena, una función, un objecto...
+Los arrays nos permiten **agrupar** elementos heterogéneos, y **enumerarlos**. A diferencia de otros lenguajes, los elementos almacenados en un array pueden ser **cualquier objeto javascript**: una cadena, una función, un objecto...
 
 Este es un ejemplo de **array de cadenas**:
 
@@ -459,7 +459,7 @@ Este es un ejemplo de **array de cadenas**:
 var identificador = ["display", "boton1", "boton2"];
 ```
 
-Accedemos a los elementos usando su índice. El primer elemento es el 0. Así, el elemento identificador[0] representa a la cadena "display". El atributo **length** nos da su tamaño
+Accedemos a los elementos usando su **índice**. El primer elemento es el 0. Así, el elemento identificador[0] representa a la cadena "display". El atributo **length** nos da su tamaño
 
 Los arrays los podemos **recorrer** de diversas formas. Este ejemplo recorre los tres identificadores anteriores e imprime sus cadenas
 
