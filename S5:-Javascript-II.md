@@ -20,6 +20,7 @@
 * [Arrays](#arrays)  
 * [Calculadora](#calculadora)
  * [Agrupando los botones por clase](#agrupando-los-botones-por-clase)  
+ * [Estableciendo la misma función de retrollamada para todos los miembros de una clase](#estableciendo-la-misma-funci%C3%B3n-de-retrollamada-para-los-miembros-de-una-clase) 
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
 * [Autor](#autor)
