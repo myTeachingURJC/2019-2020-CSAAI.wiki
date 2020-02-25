@@ -156,7 +156,7 @@ El **fichero HTML** sigue siendo el mismo que antes:
 </html>
 ```
 
-y este es el fichero javascript:
+y este es el fichero **javascript**:
 
 ```js
 console.log("Ejecutando JS...");
