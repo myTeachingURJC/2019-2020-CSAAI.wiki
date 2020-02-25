@@ -449,33 +449,42 @@ const crono = {
     this.display.innerHTML = this.min + ":" + this.seg + ":" + this.cent
   },
 
+  start : function() {
+    if (!this.timer) {
+      //-- Lanzamos el temporizador
+      this.timer = setInterval(()=>{this.tic()}, 10);
+    }
+  },
+
+  stop : function() {
+    if (this.timer) {
+      clearInterval(this.timer);
+      this.timer = null;
+    }
+  }
+
 }
 
 //-- Arranque del cronometro
 gui.start.onclick = () => {
   console.log("Start!!");
-  if (!crono.timer) {
-    //-- Lanzamos el temporizador
-    crono.timer = setInterval(()=>{crono.tic()}, 10);
-  }
+  crono.start();
 }
 
 //-- Detener el cronómetro
 gui.stop.onclick = () => {
   console.log("Stop!");
-  if (crono.timer) {
-    clearInterval(crono.timer);
-    crono.timer = null;
-    console.log("Paramos!");
-  }
+  crono.stop();
 }
+
 ```
 
 Creamos el objeto **gui** que contine a todos los elementos de la interfaz html: el display y los dos botones. Luego creamos el **objeto crono** que almacena las propiedades **cent**, **seg** y **min** con las centésimas, segundos y minutos transcurridos. Este objeto también almacena el **identificador del temporizador** (timer) devuelto por setInterval. Esto nos permitirá **desactivarlo**
 
-El objeto crono tiene un único **método**: **tic()**, que es el que se ejecuta cada **centésima** (10 milisegundos), y es el que recalcula el tiempo, además de actualizar el **display** con el nuevo valor
-
-La función de **retrollamada** del **botón de start** se encarga de llamar a **setInterval**, pero sólo una vez. Se usa el atributo timer para saber si ya estaba en marcha o no. Con la función de retrollamada de stop se elimina el temporizador, si es que estaba lanzado
+El objeto crono tiene tres métodos: 
+* **tic()**, que es el que se ejecuta cada **centésima** (10 milisegundos), y es el que recalcula el tiempo, además de actualizar el **display** con el nuevo valor
+* **start()**: Arrancar el cronómetro. Se encarga de llamar a **setInterval**, pero sólo una vez. e usa el atributo timer para saber si ya estaba en marcha o no
+* **stop()**: Parar el cronómetro. Se elimina el temporizador, si es que estaba lanzado
 
 Este es un ejemplo de **funcionamiento**:
 
