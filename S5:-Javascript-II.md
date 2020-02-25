@@ -146,18 +146,42 @@ El **fichero HTML** sigue siendo el mismo que antes:
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Contador 02</title>
-    <!-- Código javascript -->
-    <script src="counter-02.js"></script>
+    <title>Contador 03</title>
+    <script src="counter-03.js" defer></script>
   </head>
-
-  <!-- Punto de entrada a nuestro código: en cuanto se haya
-       cargado la página se llama a main() -->
-  <body onload="main()">
+  <body>
     <p id="display">0</p>
     <button type="button" id="boton">INC</button>
   </body>
 </html>
+```
+
+y este es el fichero javascript:
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Crear objeto gui, con los elementos de la interfaz gráfica
+//-- Al tenerlo agrupado podemos pasarlo como parámetro o asignárselo
+//-- a otro objeto
+const gui = {
+  display: document.getElementById("display"),
+  boton: document.getElementById("boton"),
+}
+
+//-- Objeto contador: Contiene el valor y el método para incrementarse
+const counter = {
+  valor: 0,
+  inc : function(value) {
+    this.valor += value;
+    gui.display.innerHTML = this.valor;
+  }
+}
+
+//-- Acciones: Ligar el boton al contador
+gui.boton.onclick = () => {
+  counter.inc(1)
+}
 ```
 
 La **función de retrollamada** del botón ahora sólo tiene que llamar al método **counter.inc(1)** para incrementarlo. Hemos añadido el parámetro para poder hacer, en el siguiente ejemplo, que también se **decremente**, sin más que cambiar el parámetro por -1. El funcionamiento es exactamente igual que el del ejemplo anterior
