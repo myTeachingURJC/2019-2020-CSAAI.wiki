@@ -5,7 +5,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 27 de Febrero de 2020
 * **Objetivos de la sesión**:
-  * 
+  * Praticar con ejemplos
+  * Implementar una primera calculadora "cutre"
+  * Dar las ideas de cómo implementar la calculadora usando máquinas de estados
   
 ## Contenido
 
