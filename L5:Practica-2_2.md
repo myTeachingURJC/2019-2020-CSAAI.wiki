@@ -101,8 +101,85 @@ El problema de la calculadora se reduce ahora a ser capaces de **generar una cad
 
 Vamos a crear una **calculadora mini** con sólo dos dígitos: el **1** y el **2**. Además añadimos la tecla de **sumar (+)**, la tecla para calcular el **resultado (=)** y una para poner **inicializar** todo a 0 y comenzar una nueva expresión: en total **5 teclas**
 
-* Calculadora de dos botones
-* Agrupando botones en la misma clase
+Este es el fichero HTML: **calc0-01.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Calculadora 0</title>
+    <script src="calc0-01.js" defer></script>
+  </head>
+  <body>
+    <p id="display">0</p>
+    <button type="button" id="boton1">1</button>
+    <button type="button" id="boton2">2</button>
+    <button type="button" id="suma">+</button>
+    <br>
+    <br>
+    <button type="button" id="clear">AC</button>
+    <button type="button" id="igual">=</button>
+  </body>
+</html>
+```
+
+* Fichero javacript: **calc0-01.js**
+
+```js
+console.log("Ejecutando JS...");
+
+display = document.getElementById("display")
+boton1 = document.getElementById("boton1")
+suma = document.getElementById("suma")
+igual = document.getElementById("igual")
+clear = document.getElementById("clear")
+
+// -- Insertar digito 1
+boton1.onclick = () => {
+  display.innerHTML += "1";
+}
+
+//-- Insertar digito 2
+boton2.onclick = () => {
+  display.innerHTML += "2";
+}
+
+//-- Insertar simbolo de sumar
+suma.onclick = () => {
+  display.innerHTML += "+";
+}
+
+//-- Evaluar la expresion
+igual.onclick = () => {
+  display.innerHTML = eval(display.innerHTML);
+}
+
+//-- Poner a cero la expresion
+clear.onclick = () => {
+  display.innerHTML = "0";
+}
+```
+
+Al apretarse las teclas 1,2 y suma, se insertan en el **párrafo display** cada uno de sus símbolos correspondientes: el 1, el 2 ó el "+". Se utiliza el operador **"+="** para **añadirlos al final**
+
+El **botón de igual** es el que llama a la **función de evaluación**, leyendo la expresión insertada en el párrafo y colocando el resultado
+
+Y finalmente el **botón de AC** lo que hace es elminar la expresión que hubiese sustituyéndola por el carácter "0"
+
+Lo **previsualizamos** en el Atom y lo probamos
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc0-02.png)ç
+
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc0-03.gif)
+
+Todavía hay que pulir muchos detalles, pero con muy poquitas líneas de código hemos conseguido tener algo que empieza a comportarse como una calculadora 🙂
+
+### Agrupando botones en la misma clase
+
+
 
 ## Calculadora Versión 1: Estados
 
