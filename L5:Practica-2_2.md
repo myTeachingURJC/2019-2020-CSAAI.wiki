@@ -133,6 +133,7 @@ console.log("Ejecutando JS...");
 
 display = document.getElementById("display")
 boton1 = document.getElementById("boton1")
+boton2 = document.getElementById("boton2")
 suma = document.getElementById("suma")
 igual = document.getElementById("igual")
 clear = document.getElementById("clear")
@@ -214,6 +215,7 @@ console.log("Ejecutando JS...");
 
 display = document.getElementById("display")
 boton1 = document.getElementById("boton1")
+boton2 = document.getElementById("boton2")
 suma = document.getElementById("suma")
 igual = document.getElementById("igual")
 clear = document.getElementById("clear")
@@ -244,7 +246,7 @@ clear.onclick = () => {
 }
 ```
 
-Ahora no tenemos "valores mágicos" para en las **funciones de retrollamada** de los botones, sigo que el valor a introducir en el párrafo display se lee directamente del **valor del botón**. Es una pequeña mejora, pero que nos permitirá **simplificar** la configuración de las retrollamdas en las mejoras siguientes
+Ahora no tenemos "valores mágicos" para  las **funciones de retrollamada** de los botones, sino que el valor a introducir en el párrafo display se lee directamente del **valor del botón**. Es una pequeña mejora, pero que nos permitirá **simplificar** la configuración de las retrollamdas en las mejoras siguientes
 
 ### Leyendo el elemento target de los eventos
 
@@ -269,10 +271,54 @@ suma.onclick = (ev) => {
 }
 ```
 
-
 ### Agrupando botones en la misma clase
 
+Si **agrupamos** en una **misma clase** todos los botones que son **dígitos**, podremos obtener un **Array** de todos ellos, y lo podremos recorrer con un bucle. De esta forma podemos asignar sus funciones de retrollamada de forma más compacta
 
+En el **HTML** metemos a los botones 1 y 2 en dentro de la **clase dígito**:
+
+```HTML
+  <button type="button" id="boton1" value="1" class="digito">1</button>
+  <button type="button" id="boton2" value="2" class="digito">2</button>
+```
+
+Y en el **programa javascript** usamos el método **getElementsByClassName()** para obtener el Array de todos los botones de tipo dígito:
+
+```js
+console.log("Ejecutando JS...");
+
+display = document.getElementById("display")
+suma = document.getElementById("suma")
+igual = document.getElementById("igual")
+clear = document.getElementById("clear")
+
+//-- Crear un array con todos los elementos
+//-- de la clase digito
+digito = document.getElementsByClassName("digito")
+
+for (i=0; i<digito.length; i++) {
+  digito[i].onclick = (ev) => {
+    display.innerHTML += ev.target.value;
+  }
+}
+
+//-- Insertar simbolo de sumar
+suma.onclick = (ev) => {
+  display.innerHTML += ev.target.value;
+}
+
+//-- Evaluar la expresion
+igual.onclick = () => {
+  display.innerHTML = eval(display.innerHTML);
+}
+
+//-- Poner a cero la expresion
+clear.onclick = () => {
+  display.innerHTML = "0";
+}
+```
+
+Como en este ejemplo sólo tenemos 2 botones de dígito, no se nota mucho la diferencia. Pero ahora este código nos vale para **cualquier número de dígitos** (10 para decimal, y 16 para hexadecimal)
 
 ## Calculadora Versión 1: Estados
 
