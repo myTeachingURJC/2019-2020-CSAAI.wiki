@@ -13,6 +13,7 @@
 * [Calculadora versión 0](#calculadora-versi%C3%B3n-0)
   * [La función eval](#la-funcion-eval)  
   * [Calculadora de dos dígitos](#calculadora-de-dos-d%C3%ADgitos)  
+  * [Agrupando botones en la misma clase](#agrupando-botones-en-la-misma-clase)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
