@@ -320,7 +320,17 @@ clear.onclick = () => {
 
 Como en este ejemplo sólo tenemos 2 botones de dígito, no se nota mucho la diferencia. Pero ahora este código nos vale para **cualquier número de dígitos** (10 para decimal, y 16 para hexadecimal)
 
+Esto mismo lo podemos hacer con los **botones de tipo operación**: suma, resta, producto y división. Los agrupamos en una clase y asignamos sus funciones de retrollamada con un bucle
+
 ## Calculadora Versión 1: Estados
+
+En la calculadora no sólo es importante **qué teclas** se aprieta, sino **cúando** se aprieta. El **orden importa** mucho. Por ejemplo, tras el reset (botón AC) hay que introducir un número. No sería válido introducir un operador. En este **estado inicial**, las entradas de **operadores** se deben ignorar. También la entrada de la tecla "=", porque no hay nada que calcular todavía
+
+Una forma de resolver este tipo de problemas es usando una **máquina de estados**. Definimos los **estados posibles** de la calculadora y las **transiciones** entre unos y otros según las entradas recibidas. Así, por ejemplo, si estamos en el **estado inicial** y llega un dígito, cambiamos al **estado Operando 1**: en el que se espera la llegada del primer operando completo
+
+Esto lo dibujamos en un **diagrama de estados**
+
+
 
 TODO
 
