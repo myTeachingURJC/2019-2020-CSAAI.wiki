@@ -15,7 +15,7 @@
   * [Calculadora de dos dígitos](#calculadora-de-dos-d%C3%ADgitos)  
   * [Leyendo el elemento target de los eventos](#leyendo-el-elemento-target-de-los-eventos)  
   * [Agrupando botones en la misma clase](#agrupando-botones-en-la-misma-clase)  
-* TODO
+* [Calculadora versión 1: Estados](#calculadora-versi%C3%B3n-1-estados)  
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
