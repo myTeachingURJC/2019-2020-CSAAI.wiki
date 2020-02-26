@@ -81,17 +81,21 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/contador-02.gif)
 
+## Calculadora Versión 0
+
+TODO
+
+* Función eval
+* Calculadora de dos botones
+* Agrupando botones en la misma clase
+
+## Calculadora Versión 1: Estados
+
+TODO
 
 ## Ejercicios
 
 Para seguir practicando te proponemos que hagas los siguientes ejercicios:
-
-* Pon un boton y que al pulsarlo saque un valor en la consola
-* Modifícalo para que imprima un texto (el que quieras) en un párrafo
-* Modifícalo para que añada un número al texto por ejemplo el 1
-* Coloca otro botón y que añada otro número diferente al pulsarlo (por ejemplo el 2)
-
-Esto todavía no es una calculadora, pero se va acercando 🙂
 
 # Autor
 
