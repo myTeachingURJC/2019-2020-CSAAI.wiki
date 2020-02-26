@@ -332,11 +332,41 @@ Esto lo dibujamos en un **diagrama de estados**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc1-01.png)
 
-TODO
+En el programa en javascript, los estados de la máquina los implementamos mediante un objeto cuyas propiedades son los estados, y a los que asinamos un número diferente:
 
-## Ejercicios
+```js
+//-- Estados de la calculadora
+const ESTADO = {
+  INIT: 0,
+  OP1: 1,
+  OPERATION: 2,
+  OP2_INIT: 3,
+  OP2: 4,
+}
+```
 
-Para seguir practicando te proponemos que hagas los siguientes ejercicios:
+Necesitamos tener **tres funciones de retrollamada**: una para los **dígitos**, otra para los **operandos** y otra para la **tecla igual**, que calcula el **resultado final**
+
+Este sería un fragmento de la función de retrollamada de cuando llega un dígito:
+
+```js
+//-- Ha llegado un dígito
+function number(num)
+{
+  //-- Segun el estado hacemos una cosa u otra
+  if (estado == ESTADO.INIT) {
+    display.innerHTML = num;
+    estado = ESTADO.OP1;
+  } 
+  // .......... Resto del código
+}
+```
+
+Implementando el diagrama de estados logramos que la calculadora sólo permita la entrada de expresiones correctas
+
+## Actividades no guiadas
+
+Ya tienes **todos** los **ingredientes** para poder hacer tu calculadoras. **¡A por ello!**
 
 # Autor
 
