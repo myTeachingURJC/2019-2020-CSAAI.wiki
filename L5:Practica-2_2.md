@@ -83,9 +83,12 @@ En esta **animación** lo vemos en acción:
 
 ## Calculadora Versión 0
 
+Como en cualquier **reto de programación**, existen **infinitas** soluciones para resolver el mismo problema. En esta sección daremos algunas pinceladas de cómo se puede implementar una **calculadora muy básica**
+
+### La funcion eval
+
 TODO
 
-* Función eval
 * Calculadora de dos botones
 * Agrupando botones en la misma clase
 
