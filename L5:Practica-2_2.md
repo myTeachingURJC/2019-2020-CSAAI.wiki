@@ -250,7 +250,7 @@ Ahora no tenemos "valores mágicos" para en las **funciones de retrollamada** de
 
 Hasta ahora no lo hemos usado, pero cuando ocurre el **evento de click**, el navegador prepara un **objeto** llamado **ev** que contiene **información** sobre ese **evento**. En concreto, la propiedad **ev.target** contiene el **elemento html** sobre el que se ha hecho click
 
-Esto nos permite **unificar** el código javascrip un poquito más, haciendo que la **implementación** de las **retrollamadas** de los botones 1, 2 y más sea **exactamente igual**:
+Esto nos permite **unificar** el código javascrip un poquito más, haciendo que la **implementación** de las **retrollamadas** de los botones 1, 2 y "+" sea **exactamente igual**:
 
 ```js
 // -- Digito 1
