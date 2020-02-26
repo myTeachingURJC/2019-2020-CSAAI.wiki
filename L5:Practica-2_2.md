@@ -9,6 +9,7 @@
   
 ## Contenido
 
+* [Probando el contador de incremento/decremento](#probando-el-contador-de-incrementodecremento)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
