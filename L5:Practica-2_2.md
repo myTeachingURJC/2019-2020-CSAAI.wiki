@@ -88,6 +88,15 @@ En esta **animación** lo vemos en acción:
 Como en cualquier **reto de programación**, existen **infinitas** soluciones para resolver el mismo problema. En esta sección daremos algunas pinceladas de cómo se puede implementar una **calculadora muy básica**
 
 ### La funcion eval
+Un enfoque sencillo para implementar la calculadora es usar la función **eval()**. Lo que hace es evaluar la expresión contenida en la cadena que se le pasa como parámetro y devolver el número calculo
+
+Así, si invocamos a la función eval() sobre la cadena **"1+2"**, nos devuelve el 3
+
+```
+eval("1+2")
+```
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc0-01.png)
 
 TODO
 
