@@ -18,7 +18,7 @@
   * [Leyendo el elemento target de los eventos](#leyendo-el-elemento-target-de-los-eventos)  
   * [Agrupando botones en la misma clase](#agrupando-botones-en-la-misma-clase)  
 * [Calculadora versión 1: Estados](#calculadora-versi%C3%B3n-1-estados)  
-* [Ejercicios](#ejercicios)
+* [Actividades NO guiadas](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
