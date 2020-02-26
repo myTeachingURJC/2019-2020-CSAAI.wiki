@@ -14,6 +14,7 @@
   * [La función eval](#la-funcion-eval)  
   * [Calculadora de dos dígitos](#calculadora-de-dos-d%C3%ADgitos)  
   * [Agrupando botones en la misma clase](#agrupando-botones-en-la-misma-clase)  
+  * [Leyendo el elemento target de los eventos](#leyendo-el-elemento-target-de-los-eventos)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
