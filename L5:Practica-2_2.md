@@ -90,15 +90,15 @@ Como en cualquier **reto de programación**, existen **infinitas** soluciones pa
 ### La funcion eval
 Un enfoque sencillo para implementar la calculadora es usar la función **eval()**. Lo que hace es evaluar la expresión contenida en la cadena que se le pasa como parámetro y devolver el número calculo
 
-Así, si invocamos a la función eval() sobre la cadena **"1+2"**, nos devuelve el 3
-
-```
-eval("1+2")
-```
+Así, si invocamos a la función eval() sobre la cadena **"1+2"**, nos devuelve el 3. Lo comprobamos en la **consola javascript** del navegador
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc0-01.png)
 
-TODO
+El problema de la calculadora se reduce ahora a ser capaces de **generar una cadena** con la **expresión** que queremos luego evaluar
+
+### Calculadora de dos dígitos
+
+Vamos a crear una **calculadora mini** con sólo dos dígitos: el **1** y el **2**. Además añadimos la tecla de **sumar (+)**, la tecla para calcular el **resultado (=)** y una para poner **inicializar** todo a 0 y comenzar una nueva expresión: en total **5 teclas**
 
 * Calculadora de dos botones
 * Agrupando botones en la misma clase
