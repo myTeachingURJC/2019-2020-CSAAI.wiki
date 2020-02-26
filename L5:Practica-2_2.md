@@ -19,7 +19,7 @@
   * [Agrupando botones en la misma clase](#agrupando-botones-en-la-misma-clase)  
 * [Calculadora versión 1: Estados](#calculadora-versi%C3%B3n-1-estados)  
 * [Actividades NO guiadas](#ejercicios)
-* [Autores](#autores)
+* [Autor](#autor)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
