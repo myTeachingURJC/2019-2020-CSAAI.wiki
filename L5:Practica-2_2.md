@@ -330,7 +330,7 @@ Una forma de resolver este tipo de problemas es usando una **máquina de estados
 
 Esto lo dibujamos en un **diagrama de estados**
 
-
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/calc1-01.png)
 
 TODO
 
