@@ -26,24 +26,24 @@
 [L3: P1-3. Atom y CSS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L3:Practica-1_3)   
 
 ## Práctica 2: 
-[L3: P2-1. Atom y JS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L4:Practica-2_1)  
-[L4: Práctica 2-2]  
-[L5: Práctica 2-3]  
+[L4: P2-1. Atom y JS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L4:Practica-2_1)  
+[L5: Práctica 2-2]  
+[L6: Práctica 2-3]  
 
 ## Práctica 3: Videojuego retro: 
-[L6: Práctica 3-1]  
-[L7: Práctica 3-2]  
-[L8: Práctica 3-3]  
+[L7: Práctica 3-1]  
+[L8: Práctica 3-2]  
+[L9: Práctica 3-3]  
 
 ## Práctica 4: Vídeo
 
-[L9: Práctica 4-1]  
-[L10: Práctica 4-2]  
+[L10: Práctica 4-1]  
+[L11: Práctica 4-2]  
 
 ## Práctica 5: Procesado de imagen
 
-[L11: Práctica 5-1]  
-[L12: Práctica 5-2]  
+[L12: Práctica 5-1]  
+[L13: Práctica 5-2]  
 
 ## Examenes
 * **Ordinario**: 18-Mayo-2019. Hora: 9h-13h
