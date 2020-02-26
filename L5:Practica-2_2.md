@@ -178,6 +178,77 @@ En esta **animación** lo vemos en funcionamiento
 
 Todavía hay que pulir muchos detalles, pero con muy poquitas líneas de código hemos conseguido tener algo que empieza a comportarse como una calculadora 🙂
 
+### Usando el atributo value de los botones
+
+Los **botones de HTML** tienen un atributo que se llama **value**. Su función es asignar un valor a cada botón. Este valor lo podemos **leer** en cualquier momento. Lo vamos a utilizar para dar un **valor a cada tecla**. Así, las teclas numéricas tendrán un valor igual a su número. La tecla de la suma tendrá un valor igual a **"+"** 
+Modificamos el HTML:  
+
+* Fichero **calc0-02.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Calculadora 0</title>
+    <script src="calc0-02.js" defer></script>
+  </head>
+  <body>
+    <p id="display">0</p>
+    <button type="button" id="boton1" value="1">1</button>
+    <button type="button" id="boton2" value="2">2</button>
+    <button type="button" id="suma" value="+">+</button>
+    <br>
+    <br>
+    <button type="button" id="clear">AC</button>
+    <button type="button" id="igual">=</button>
+  </body>
+</html>
+```
+
+* Fichero **calc0-02.j2**
+
+```js
+console.log("Ejecutando JS...");
+
+display = document.getElementById("display")
+boton1 = document.getElementById("boton1")
+suma = document.getElementById("suma")
+igual = document.getElementById("igual")
+clear = document.getElementById("clear")
+
+// -- Insertar digito 1
+boton1.onclick = () => {
+  display.innerHTML += boton1.value;
+}
+
+//-- Insertar digito 2
+boton2.onclick = () => {
+  display.innerHTML += boton2.value;
+}
+
+//-- Insertar simbolo de sumar
+suma.onclick = () => {
+  display.innerHTML += suma.value;
+}
+
+//-- Evaluar la expresion
+igual.onclick = () => {
+  display.innerHTML = eval(display.innerHTML);
+}
+
+//-- Poner a cero la expresion
+clear.onclick = () => {
+  display.innerHTML = "0";
+}
+```
+
+Ahora no tenemos "valores mágicos" para en las **funciones de retrollamada** de los botones, sigo que el valor a introducir en el párrafo display se lee directamente del **valor del botón**. Es una pequeña mejora, pero que nos permitirá **simplificar** la configuración de las retrollamdas en las mejoras siguientes
+
+### Leyendo el elemento target de los eventos
+
+
+
 ### Agrupando botones en la misma clase
 
 
