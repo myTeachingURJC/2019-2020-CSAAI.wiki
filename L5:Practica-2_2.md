@@ -12,6 +12,7 @@
 ## Contenido
 
 * [Probando el contador de incremento/decremento](#probando-el-contador-de-incrementodecremento)  
+  * [Incremento automático](#incremento-autom%C3%A1tico)  
 * [Calculadora versión 0](#calculadora-versi%C3%B3n-0)
   * [La función eval](#la-funcion-eval)  
   * [Calculadora de dos dígitos](#calculadora-de-dos-d%C3%ADgitos)  
