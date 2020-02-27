@@ -88,6 +88,18 @@ En esta **animación** lo vemos en acción:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L05/contador-02.gif)
 
+### Incremento automático
+
+Si además de incrementar decrementar con los botones, queremos que se incremente automáticamente, por ejemplo cada segundo, usamos la función setInterval(). En el código javascript añadirmos lo siguiente:
+
+```js
+//-- Incrementar el contador automáticamente
+//-- cada segundo (1000 ms)
+setInterval(()=>{
+  counter.inc(1);
+}, 1000);
+```
+
 ## Calculadora Versión 0
 
 Como en cualquier **reto de programación**, existen **infinitas** soluciones para resolver el mismo problema. En esta sección daremos algunas pinceladas de cómo se puede implementar una **calculadora muy básica**
