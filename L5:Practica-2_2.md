@@ -91,7 +91,7 @@ En esta **animación** lo vemos en acción:
 
 ### Incremento automático
 
-Si además de incrementar decrementar con los botones, queremos que se incremente automáticamente, por ejemplo cada segundo, usamos la función setInterval(). En el código javascript añadirmos lo siguiente:
+Si además de incrementar decrementar con los botones, queremos que se **incremente automáticamente**, por ejemplo cada segundo, usamos la **función setInterval()**. En el código javascript añadirmos lo siguiente:
 
 ```js
 //-- Incrementar el contador automáticamente
