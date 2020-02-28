@@ -109,7 +109,7 @@ Esto es lo que nos aparece al abrirlo en el **navegador**:
 
 Vamos a dibujar un **rectángulo** en el interior del canvas. Utilizaremos el mismo HTML y CSS que en el ejemplo anterior, pero cambiamos el código **javascript**
 
-Para poder dibujar en el canvas hay que obtener un **objeto HTML especial*** que permite hacer dibujos, que denominamos el **contexto**. El contexto lo obtenemos mediante el método **getContext("2d")** del canvas:
+Para poder dibujar en el canvas hay que obtener un **objeto HTML especial** que permite hacer dibujos, que denominamos el **contexto**. El contexto lo obtenemos mediante el método **getContext("2d")** del canvas:
 
 ```javascript
 var ctx = canvas.getContext("2d");
