@@ -207,33 +207,33 @@ Es posible dibujar tanto el **relleno** como el **trazo**, y cambiar sus propied
 El **programa completo** es el siguiente. Primero se dibuja el relleno, con el **método fill()** y luego el contorno, con el **método stroke()**
 
 ```javascript
-function main()
-{
+console.log("Ejecutando JS...");
 
-  //-- Obtener el elemento canvas
-  var canvas = document.getElementById("display");
+const canvas = document.getElementById("canvas");
 
-  //-- Definir el tamaño del canvas
-  canvas.width = 200;
-  canvas.height = 100;
+//-- Definir el tamaño del convas
+canvas.width = 200;
+canvas.height = 100;
 
-  //-- Obtener su contexto, para dibujar en él
-  var ctx = canvas.getContext("2d");
+//-- Obtener el contexto del canvas
+const ctx = canvas.getContext("2d");
 
-  //-- Definir un rectangulo de dimensiones 100x50,
-  //-- cuya esquina superior izquierda está en (5,5)
-  ctx.rect(5,5, 100, 50);
+//-- Definir un rectangulo de dimensiones 100x50,
+//-- cuya esquina superior izquierda está en (5,5)
+ctx.rect(5,5, 100, 50);
 
-  //-- Dibujar el relleno, de rojo
-  ctx.fillStyle = 'red';
-  ctx.fill()
+//-- Dibujar
+ctx.fillStyle = 'red';
 
-  //-- Cambiar el tamaño de la linea del trazo
-  ctx.lineWidth = 4;
+//-- Cambiar el tamaño de la linea del trazo
+ctx.lineWidth = 4;
 
-  //-- Dibujar el trazo
-  ctx.stroke()
-}
+//-- Rellenar
+ctx.fill();
+
+//-- Dibujar el trazo
+ctx.stroke()
+
 ```
 El **resultado** es este:
 
