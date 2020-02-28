@@ -62,42 +62,46 @@ Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el docu
   <head>
     <meta charset="utf-8">
     <title>Canvas 01</title>
+    <script src="canvas-01.js" defer></script>
     <link rel="stylesheet" href="canvas-01.css">
-    <script src="canvas-01.js"> </script>
   </head>
-  <body onload="main()">
+  <body>
     <h2>Canvas</h2>
-    <canvas id="display"></canvas>
+    <canvas id="canvas"></canvas>
+    <br>
+    <button id="inc">INC</button>
   </body>
 </html>
+
 ``` 
 
 En el fichero **canvas-01.css** definimos su **estilo**: lo bordeamos con una línea negra y establecemos el color de su fondo a azul, para distinguirlo
 
 ```css
-/* Estilo del canvas:
-   Lo bordeamos con una linea negra, y le damos
-   fondo azul para distinguirlo
+/* Estilo del canvas
+  Lo bordeamos con una línea negra y le damos fondo
+  azul para distinguirlo
 */
-canvas {
-  background-color: lightblue;
-  border-style: solid;
-  border-width: 1px;
-  border-color: black;
-}
+
+  canvas {
+    background-color: lightblue;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+  }
+
 ```
 En el **código javascript** obtenemos el elemento canvas y fijamos sus **dimensiones** a **200x100**
 
 ```js
-function main()
-{
-  //-- Obtener el elemento canvas
-  var canvas = document.getElementById("display");
+console.log("Ejecutando JS...");
 
-  //-- Definir el tamaño del canvas
-  canvas.width = 200;
-  canvas.height = 100;
-}
+const canvas = document.getElementById("canvas");
+
+//-- Definir el tamaño del convas
+canvas.width = 300;
+canvas.height = 100;
+
 ```
 Esto es lo que nos aparece al abrirlo en el **navegador**:
 
