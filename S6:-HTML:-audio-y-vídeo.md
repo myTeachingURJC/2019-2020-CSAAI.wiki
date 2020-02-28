@@ -634,9 +634,9 @@ Los elementos de tipo vídeo también incluyen una **api de javascript** para mo
   <head>
     <meta charset="utf-8">
     <title>Video 3</title>
-    <script src="video-03.js"></script>
+    <script src="video-03.js" defer></script>
   </head>
-  <body onload="main();">
+  <body>
     <h2>Vídeo</h2>
     <p>Control desde Javascript</p>
     <video width="300" height="200" id="video">
@@ -647,7 +647,6 @@ Los elementos de tipo vídeo también incluyen una **api de javascript** para mo
   <button type="button" id="big">Big</button>
   <button type="button" id="small">Small</button>
   <button type="button" id="time2">Time 0:2</button>
-
   </body>
 </html>
 ```
