@@ -68,8 +68,6 @@ Comenzaremos creando un **canvas vacío**. Como siempre, lo definimos en el docu
   <body>
     <h2>Canvas</h2>
     <canvas id="canvas"></canvas>
-    <br>
-    <button id="inc">INC</button>
   </body>
 </html>
 
