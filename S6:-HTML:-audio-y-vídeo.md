@@ -112,7 +112,7 @@ Vamos a dibujar un **rectángulo** en el interior del canvas. Utilizaremos el mi
 Para poder dibujar en el canvas hay que obtener un **objeto HTML especial** que permite hacer dibujos, que denominamos el **contexto**. El contexto lo obtenemos mediante el método **getContext("2d")** del canvas:
 
 ```javascript
-var ctx = canvas.getContext("2d");
+const ctx = canvas.getContext("2d");
 ```
 
 Ahora ya podemos dibujar usando los **métodos del contexto**. Para definir un **rectángulo** invocamos al método **rect()**, pasándole como parámetros las **cordenadas x**,**y** de la esquina superior izquierda, su **anchura** y su **altura**. En este ejemplo pintaremos el trazado de un rectángulo de **dimensiones 100x50**, y cuya esquina superior izquierda está situada en la **coordenada (5,5)**.  El **origin de coordenadas** (0,0) está situado en la **esquina superior izquierda** del canvas
@@ -130,26 +130,24 @@ ctx.stroke()
 El **código javascript** completo es el siguiente:
 
 ```javascript
-function main()
-{
+console.log("Ejecutando JS...");
 
-  //-- Obtener el elemento canvas
-  var canvas = document.getElementById("display");
+const canvas = document.getElementById("canvas");
 
-  //-- Definir el tamaño del canvas
-  canvas.width = 200;
-  canvas.height = 100;
+//-- Definir el tamaño del convas
+canvas.width = 200;
+canvas.height = 100;
 
-  //-- Obtener su contexto, para dibujar en él
-  var ctx = canvas.getContext("2d");
+//-- Obtener el contexto del canvas
+const ctx = canvas.getContext("2d");
 
-  //-- Definir un rectangulo de dimensiones 100x50,
-  //-- cuya esquina superior izquierda está en (5,5)
-  ctx.rect(5,5, 100, 50);
+//-- Definir un rectangulo de dimensiones 100x50,
+//-- cuya esquina superior izquierda está en (5,5)
+ctx.rect(5,5, 100, 50);
 
-  //-- Dibujar
-  ctx.stroke()
-}
+//-- Dibujar
+ctx.stroke();
+
 ```
 
 Y al **ejecutarlo** en el **navegador** nos aparece el **rectángulo** dentro del canvas:
