@@ -246,35 +246,32 @@ Para dibujar **líneas** en el canvas se usan los **métodos moveTo()** y **line
 En este ejemplo se tiran **3 líneas**. La primera es una **horizontal**. La siguiente es una **horizontal** seguida de una **vertical**, unidas
 
 ```javascript
-function main()
-{
+console.log("Ejecutando JS...");
 
-  //-- Obtener el elemento canvas
-  var canvas = document.getElementById("display");
+const canvas = document.getElementById("canvas");
 
-  //-- Definir el tamaño del canvas
-  canvas.width = 200;
-  canvas.height = 100;
+//-- Definir el tamaño del convas
+canvas.width = 200;
+canvas.height = 100;
 
-  //-- Obtener su contexto, para dibujar en él
-  var ctx = canvas.getContext("2d");
+//-- Obtener el contexto del canvas
+const ctx = canvas.getContext("2d");
 
-  //-- Línea horizontal
-  ctx.moveTo(10, 20);
-  ctx.lineTo(100, 20);
+//-- Línea horizontal
+ctx.moveTo(10, 20);
+ctx.lineTo(100, 20);
 
-  //-- Línea horizontal y vertical, unidas
-  ctx.moveTo(10, 80);
-  ctx.lineTo(150,80);
-  ctx.lineTo(150,20);
+//-- Línea horizontal y vertical, unidas
+ctx.moveTo(10, 80);
+ctx.lineTo(150,80);
+ctx.lineTo(150,20);
 
-  ctx.strokeStyle = 'blue';
-  //-- Cambiar el tamaño de la linea del trazo
-  ctx.lineWidth = 4;
+ctx.strokeStyle = 'blue';
+//-- Cambiar el tamaño de la linea del trazo
+ctx.lineWidth = 4;
 
-  //-- Dibujar el trazo
-  ctx.stroke()
-}
+//-- Dibujar el trazo
+ctx.stroke()
 ```
 
 Este es el **resultado**:
