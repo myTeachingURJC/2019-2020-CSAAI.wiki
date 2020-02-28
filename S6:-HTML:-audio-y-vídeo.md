@@ -347,7 +347,7 @@ Este es el **resultado**:
 
 ### Ejemplo 8: Poniendo imágenes
 
-Dentro del canvas también podemos meter **imágenes**. Las imágenes las colocamos dentro del **fichero HTML**, pero cambiamos sus **propiedades de estilo** modificadas para que estén **deshabilitadas **y NO se muestren. Desde el programa javascript accedemos a esas imágenes y las insertamos en el canvas. En este ejemplo insertamos una única imágen. El **fichero HTML** es el siguiente:
+Dentro del canvas también podemos meter **imágenes**. Las imágenes las colocamos dentro del **fichero HTML**, pero cambiamos sus **propiedades de estilo** modificadas para que estén **deshabilitadas** y NO se muestren. Desde el programa javascript accedemos a esas imágenes y las insertamos en el canvas. En este ejemplo insertamos una única imágen. El **fichero HTML** es el siguiente:
 
 ```html
 <!DOCTYPE html>
