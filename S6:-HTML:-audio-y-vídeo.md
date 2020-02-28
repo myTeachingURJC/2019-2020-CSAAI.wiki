@@ -362,6 +362,7 @@ Dentro del canvas también podemos meter **imágenes**. Las imágenes las coloca
     <h2>Canvas</h2>
     <canvas id="canvas"></canvas>
     <img src="logo-urjc.png" alt="No encontrada" id="logo-urjc">
+    <p>Texto de prueba</p>
   </body>
 </html>
 ```
