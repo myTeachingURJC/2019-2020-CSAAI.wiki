@@ -354,15 +354,14 @@ Dentro del canvas también podemos meter **imágenes**. Las imágenes las coloca
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Canvas-08</title>
+    <title>Canvas 01</title>
+    <script src="canvas-08.js" defer></script>
     <link rel="stylesheet" href="canvas-08.css">
-    <script src="canvas-08.js"> </script>
   </head>
-  <body onload="main()">
+  <body>
     <h2>Canvas</h2>
-    <canvas id="display"></canvas>
+    <canvas id="canvas"></canvas>
     <img src="logo-urjc.png" alt="No encontrada" id="logo-urjc">
-    <p>Texto de prueba</p>
   </body>
 </html>
 ```
@@ -387,31 +386,33 @@ canvas {
 #logo-urjc {
   display: none;
 }
+
 ```
 
 Desde el fichero **javascript** accedemos al elemento **imagen** y usando el método **drawImage()** lo insertamos en el **canvas**, haciendo que la esquina superior izquierda de la imagen esté en la **coordenada (15, 18)** 
 
 ```javascript
-function main()
-{
+console.log("Ejecutando JS...");
 
-  //-- Obtener el elemento canvas
-  var canvas = document.getElementById("display");
+const canvas = document.getElementById("canvas");
 
-  //-- Definir el tamaño del canvas
-  canvas.width = 500;
-  canvas.height = 250;
+//-- Definir el tamaño del canvas
+canvas.width = 500;
+canvas.height = 250;
 
-  //-- Obtener su contexto, para dibujar en él
-  var ctx = canvas.getContext("2d");
+//-- Obtener el contexto del canvas
+const ctx = canvas.getContext("2d");
 
-  //-- Leer la imagen del documento html
-  //-- Esta deshabilitada
-  var logo = document.getElementById("logo-urjc");
+//-- Leer la imagen del documento html
+//-- Esta deshabilitada
+var logo = document.getElementById("logo-urjc");
 
-  //-- Insertar la imagen en el canvas
+logo.onload = ()=> {
+  //-- Insertar la imagen en el canvas, una vez que
+  //-- ya esté cargada!
   ctx.drawImage(logo, 15,18);
-}
+};
+
 ```
 
 Este es el **resultado** en el **navegador**:
