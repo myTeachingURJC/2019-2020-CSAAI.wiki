@@ -283,33 +283,31 @@ Este es el **resultado**:
 Para dibujar **círculos**, **circunferencias** y **arcos** usamos el **método arc()**. Primero hay que invocar el **método beginPath()**, y luego se dibujan las curvas. En este ejemplo se dibuja un **círculo** con relleno **amarillo** y **trazo azul**
 
 ```javascript
-function main()
-{
+console.log("Ejecutando JS...");
 
-  //-- Obtener el elemento canvas
-  var canvas = document.getElementById("display");
+const canvas = document.getElementById("canvas");
 
-  //-- Definir el tamaño del canvas
-  canvas.width = 200;
-  canvas.height = 100;
+//-- Definir el tamaño del convas
+canvas.width = 200;
+canvas.height = 100;
 
-  //-- Obtener su contexto, para dibujar en él
-  var ctx = canvas.getContext("2d");
+//-- Obtener el contexto del canvas
+const ctx = canvas.getContext("2d");
 
-  ctx.beginPath();
-  //-- Dibujar un circulo: coordenadas x,y del centro
-  //-- Radio, Angulo inicial y angulo final
-  ctx.arc(100, 50, 10, 0, 2 * Math.PI);
-  ctx.strokeStyle = 'blue';
-  ctx.lineWidth = 3;
+ctx.beginPath();
+//-- Dibujar un circulo: coordenadas x,y del centro
+//-- Radio, Angulo inicial y angulo final
+ctx.arc(100, 50, 10, 0, 2 * Math.PI);
+ctx.strokeStyle = 'blue';
+ctx.lineWidth = 3;
+ctx.fillStyle = 'yellow';
 
-  //-- Dibujar el trazo
-  ctx.stroke()
+//-- Dibujar el trazo
+ctx.stroke()
 
-  //-- Dibujar el relleno
-  ctx.fillStyle = 'yellow';
-  ctx.fill()
-}
+//-- Dibujar el relleno
+ctx.fill()
+
 ```
 
 El **resultado** es:
