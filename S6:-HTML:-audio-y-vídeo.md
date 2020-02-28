@@ -23,11 +23,19 @@
 TODO
 
 
-# Descarga
+
+# Descargas
+
+* [Dispositivas: Introducción al elemento HTML Vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S06-Audio-video/slides/T10-API_video.pdf)
+* [Tutorial del canvas en el W3School](https://www.w3schools.com/html/html5_canvas.asp)
+* [Tutorial de vídeo en el W3School](https://www.w3schools.com/html/html5_video.asp)
+* [Tutorial de vídeos en youtube en el W3School](https://www.w3schools.com/html/html_youtube.asp)
+* [Tutorial de Audio en el W3School](https://www.w3schools.com/html/html5_audio.asp)
+
 
 # El rincón Friki
 
-* Calcando diseños con Inkscape
+* Web-serial
 
 # Autor
 
