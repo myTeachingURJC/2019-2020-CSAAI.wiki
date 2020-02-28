@@ -665,38 +665,36 @@ Y las **propiedades** usadas son:
 * **paused**: Indica si el vídeo está pausado o no
 
 ```javascript
-function main()
-{
-  //-- Obtener el elemento canvas
-  var video = document.getElementById("video");
-  var play = document.getElementById("play");
-  var big = document.getElementById("big");
-  var small = document.getElementById("small");
-  var time = document.getElementById("time2");
+console.log("Ejecutando JS...");
 
-  play.onclick = () => {
-    if (video.paused)
-      video.play()
-    else {
-      video.pause()
-    }
-  }
+const video = document.getElementById("video");
+const play = document.getElementById("play");
+const big = document.getElementById("big");
+const small = document.getElementById("small");
+const time = document.getElementById("time2");
 
-  big.onclick = () => {
-    video.width = 500;
-    video.height = 300;
-  }
-
-  small.onclick = () => {
-    video.width = 300;
-    video.height = 200;
-  }
-
-  time.onclick = () => {
-    video.currentTime = 2;
-  }
-
+play.onclick = () => {
+ if (video.paused)
+   video.play()
+ else {
+   video.pause()
+ }
 }
+
+big.onclick = () => {
+ video.width = 500;
+ video.height = 300;
+}
+
+small.onclick = () => {
+ video.width = 300;
+ video.height = 200;
+}
+
+time.onclick = () => {
+ video.currentTime = 2;
+}
+
 ```
 
 Al verlo en el **navegador** nos aparece esto:
