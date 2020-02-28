@@ -759,7 +759,7 @@ El Audio funciona exactamente igual que el vídeo. Para más información y ejem
 
 # El rincón Friki
 
-* Web-serial
+* Ejemplo de la nueva API **Web-serial** para conectarte desde el navegador a hardware por el puerto serie
 
 # Autor
 
