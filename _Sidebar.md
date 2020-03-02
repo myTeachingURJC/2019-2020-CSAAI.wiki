@@ -28,7 +28,7 @@
 ## Práctica 2: 
 [L4: P2-1. Atom y JS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L4:Practica-2_1)  
 [L5: P2-2. Mini-calc](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L5:Practica-2_2)  
-[L6: Práctica 2-3]  
+[L6: P2-3](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/%23-Sesi%C3%B3n-Laboratorio-6:-Pr%C3%A1ctica-2_3)   
 
 ## Práctica 3: Videojuego retro: 
 [L7: Práctica 3-1]  
