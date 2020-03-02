@@ -1,6 +1,6 @@
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/Portada/Portada.png)
 
-# Sesión Laboratorio 5: Práctica 2-2
+# Sesión Laboratorio 5: Práctica 2-3
 
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 05 de Marzo de 2020
