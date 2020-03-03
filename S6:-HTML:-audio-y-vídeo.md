@@ -760,6 +760,7 @@ El Audio funciona exactamente igual que el vídeo. Para más información y ejem
 # El rincón Friki
 
 * Ejemplo de la nueva API **Web-serial** para conectarte desde el navegador a hardware por el puerto serie
+* [Panel de ejemplo](https://fpgawars.github.io/LOVE-FPGA/Examples/02-Not-gate/)
 
 # Autor
 
