@@ -37,7 +37,7 @@
 
 # Estudiantes
 
-* [Cristina Taboada Mayo](https://github.com/TinaTabo) ([CV](https://TinaTabo.github.io/-2019-2020-CSAAI-Practicas/P1/cv.html)✅✅)
+* [Cristina Taboada Mayo](https://github.com/TinaTabo) ([CV](https://TinaTabo.github.io/-2019-2020-CSAAI-Practicas/P1/cv.html)✅✅)([Calc](https://tinatabo.github.io/-2019-2020-CSAAI-Practicas/P2/calculadora.html))
 * [Yolanda Lillo Mata](https://github.com/yolandalillo) ([CV](https://yolandalillo.github.io/2019-2020-CSAAI-Practicas/P1/)✅✅)
 * [Elena Mª del Río Galera](https://github.com/Elenadr) ([CV](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/)✅✅)
 * [Rebeca García Mencía](https://github.com/rgarciam6) ([CV](https://rgarciam6.github.io/2019-2020-CSAAI-Practicas/P1/)✅✅)
