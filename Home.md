@@ -69,7 +69,7 @@
 * [Alfonso Mejuto Gracia](https://github.com/Fonchi98) ([CV](https://Fonchi98.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Enrique Estebaranz Redondo](https://github.com/EnriqueEstebaranz) ([CV](https://EnriqueEstebaranz.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Raúl Mesonero Fernandez](https://github.com/RaulMesoneroFernandezz) ([CV](https://raulmesonerofernandezz.github.io/2019-2020-CSAAI-Practicas/P1/)) 
-* [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)(Repo no configurado como página web)
+* [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)([CV](https://jrodmo.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Alejandro Relaño López](https://github.com/arelanno) (Repo no configurado como página web)
 * [Luis Sánchez de Antonio](https://github.com/lsanchez95) (Repo no configurado como página web) 
 * [Alvaro Delgado Monteagudo](https://github.com/TheChupacabras) (Repo no configurado como página web) 
