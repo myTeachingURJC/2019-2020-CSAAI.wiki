@@ -206,11 +206,9 @@ Un **ejemplo** de línea inicial es:
 GET /directorio/otro/fichero.html HTTP/1.0
 ```
 
-Este es el un **ejempo** de un **mensaje de solicitud completo**:
+Este es un **ejempo** de un **mensaje de solicitud completo**:
 
-
-
-TODO
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S07/req-02.png)
 
 ### Mensajes de respuesta
 
