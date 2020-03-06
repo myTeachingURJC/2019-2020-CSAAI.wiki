@@ -9,8 +9,6 @@
 
 ## Contenido
 
-## Contenido
-
 * [Introducción](#introducci%C3%B3n)
   * [Definiciones](#definiciones)
   * [Sobre HTTP](#sobre-http)
