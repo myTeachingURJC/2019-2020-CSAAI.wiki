@@ -212,27 +212,27 @@ Este es un **ejempo** de un **mensaje de solicitud completo**:
 
 ### Mensajes de respuesta
 
-(TODO)
+Este es el formato de un **mensaje de respuesta**
 
-### Cabeceras
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S07/response-01.png)
 
-(TODO)
+La **línea inicial** consta de tres partes separadas por un espacio:
+* **Versión**: Versión de HTTP. De la forma HTTP/x.6
+* **Código de estado**: Número que indica lo que ha ocurrido con la petición
+  * 200 --> OK
+  * 404 --> Not Found
+  * 304 --> Not modified
+* **Estado**: Información sobre el estado, pero en texto
 
-## Cachés en clientes
+**Ejemplo** de línea de inicial:
 
-(TODO)
+```
+HTTP/1.0 200 OK
+```
 
-## Proxyes (Intermediarios)
+Este es un **ejempo** de un **mensaje de respuesta completo**:
 
-(TODO)
-
-## Virtual Host
-
-(TODO)
-
-## Cookies
-
-(TODO)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S07/response-02.png)
 
 # Descargas
 
