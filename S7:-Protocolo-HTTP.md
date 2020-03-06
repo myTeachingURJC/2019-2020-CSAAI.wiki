@@ -1,32 +1,29 @@
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S07-HTTP/portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S07/Portada/Portada.png)
 
 # Sesión 7: Protocolo HTTP
 
 * **Tiempo**: 2h (50 + 50min)
 * **Fecha**: Martes, 10-Marzo-2020 
 * **Objetivos de la sesión**:
-  * 
+  * Repaso del funcionamiento del protocolo HTTP
+
+## Contenido
 
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Elemento Canvas: Dibujando gráficos 2D](#elemento-canvas-dibujando-gr%C3%A1ficos-2d)
-  * [Ejemplo 1: Creando el canvas](#ejemplo-1-creando-el-canvas)
-  * [Ejemplo 2: Dibujando el trazo de un rectángulo](#ejemplo-2-dibujando-el-trazo-de-un-rect%C3%A1ngulo)
-  * [Ejemplo 3: Rellenando el rectángulo](#ejemplo-3-rellenando-el-rect%C3%A1ngulo)
-  * [Ejemplo 4: Trazos y relleno](#ejemplo-4-trazos-y-relleno)
-  * [Ejemplo 5: Tirando líneas](#ejemplo-5-tirando-l%C3%ADneas)
-  * [Ejemplo 6: Dibujando círculos](#ejemplo-6-dibujando-c%C3%ADrculos)
-  * [Ejemplo 7: Poniendo textos](#ejemplo-7-poniendo-textos)
-  * [Ejemplo 8: Poniendo imágenes](#ejemplo-8-poniendo-im%C3%A1genes)
-* [Animaciones](#animaciones)
-  * [Ejemplo 9: Movimiento horizontal de un rectángulo](#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo)
-* [Elemento vídeo](#elemento-v%C3%ADdeo)
-  * [Ejemplo 10: Autorreproducción de un vídeo](#ejemplo-10-autoreproducci%C3%B3n-de-un-v%C3%ADdeo)
-  * [Ejemplo 11: Vídeo con controles](#ejemplo-11-v%C3%ADdeo-con-controles)
-  * [Ejemplo 12: Control desde Javascript](#ejemplo-12-control-desde-javascript)
-* [Youtube](#youtube)
-* [Elemento Audio](#elemento-audio)
+  * [Definiciones](#definiciones)
+  * [Sobre HTTP](#sobre-http)
+  * [Ejemplo: Página web de varios objetos](#ejemplo-p%C3%A1gina-web-de-varios-objetos)
+* [Conexión TCP en HTTP](#conexi%C3%B3n-tcp-en-http)
+  * [Modelo de tiempo de respuesta](#modelo-de-tiempo-de-respuesta)
+  * [Conexiones NO persistentes](#conexiones-no-persistentes)
+  * [Conexiones persistentes](#conexiones-persistentes)
+    * [Sin pipelining](#sin-pipelining)
+    * [Con pipelining](#con-pipelining)
+  * [Ejemplo: Comparativa](#ejemplo-comparativa)
+* [Mensajes HTTP](#mensajes-http)
+  * [Mensajes de solicitud](#mensajes-de-solicitud)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Descargas](#descargas)
 * [Autor](#autor)
