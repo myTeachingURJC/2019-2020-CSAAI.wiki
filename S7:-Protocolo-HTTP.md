@@ -187,6 +187,29 @@ En este ejemplo, con la conexión no persistente necesitamos un total de **8 RTT
 
 ### Mensajes de solicitud
 
+Este es el formato de un **mensjae de solicitud**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S07/req-01.png)
+
+La **línea inicial** consta de tres partes separadas por un espacio:
+
+* **Método**: Nombre del método de acceso al servidor. Hay tres: GET, POST, HEAD
+  * **GET**: Solicitar un objeto al servidor, mediante su Path
+  * **POST**: Enviar datos al servidor. Los datos se colocan en el cuerpo
+  * **HEAD**: Es igual que GET, pero sólo pide las cabeceras. Permite saber si ha habido modificaciones en el objeto sin necesidad de transferirlo
+* **Path**: El el nombre del objeto que se quiere obtener del servidor, o al que se quieren enviar datos
+* **Versión**: Versión del protocolo HTTP usada. Es de la forma: HTTP/x.y
+
+Un **ejemplo** de línea inicial es:
+
+```
+GET /directorio/otro/fichero.html HTTP/1.0
+```
+
+Este es el un **ejempo** de un **mensaje de solicitud completo**:
+
+
+
 TODO
 
 ### Mensajes de respuesta
