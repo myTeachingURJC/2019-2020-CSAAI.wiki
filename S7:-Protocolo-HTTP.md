@@ -241,7 +241,10 @@ Este es un **ejempo** de un **mensaje de respuesta completo**:
 
 # El rincón Friki
 
-* TODO
+Más componentes web que usan la api WebSerial:
+
+* [Panel con un LED](https://fpgawars.github.io/LOVE-FPGA/Web-panels/01-One-LED/panel.html). Conexión directa a la FPGA (Alhambra II) ([Panel-test.ice](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/01-One-LED/Panel-test.ice))
+* []()
 
 # Autor
 
