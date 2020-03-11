@@ -56,7 +56,7 @@ La **práctica** deberá estar dentro del **directorio P3** del **proyecto 2019-
 
 Todas las **pruebas** y experimentos que hagas durante **esta sesión** guárdalos en el **directorio P3/L7**. Súbelos también a github. Son una prueba de que has estado trabajando
 
-### Configurando la pantalla gráfica: Canvas
+## Configurando la pantalla gráfica: Canvas
 
 Toda la parte **gráfica** del juego estará **dibujada** en un elemento de tipo **Canvas**. 
 
