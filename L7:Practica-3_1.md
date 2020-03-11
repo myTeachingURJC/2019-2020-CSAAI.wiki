@@ -1,21 +1,405 @@
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L04/Portada/Portada.png)
 
-# Sesión Laboratorio 4: Práctica 2-1
+# Sesión Laboratorio 7: Práctica 3-1
 
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 12 de Marzo de 2020
 * **Objetivos de la sesión**:
-  * 
+  * Ayudar a la contención del Corona virus
+  * Presentar la práctica 3
+  * Experimentar con el canvas
+  * Aprender a hacer las primeras animaciones
+  * Lectura de eventos del teclado
   
 ## Contenido
-
+  * [Enunciado práctica 3](#enunciado-pr%C3%A1ctica-3)
+  * [Mejoras (opcionales)](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-de-Laboratorio-7:-Pr%C3%A1ctica-3_1#mejoras-opcionales)
+* [Actividades guiadas](#actividades-guiadas)
+  * [Preparar práctica 3](#preparar-pr%C3%A1ctica-3)
+  * [Puesta en marcha del canvas](#puesta-en-marcha-del-canvas)
+  * [Pintando elementos](#pintando-elementos)
+  * [Animando la bola](#animando-la-bola)
+  * [Movimimento con teclas](#movimiento-con-teclas)
+  * [Ejemplo: detectando pulsaciones y liberaciones de teclas](#ejemplo-detectando-pulsaciones-y-liberaciones-de-teclas)
+* [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
+## Enunciado Práctica 3
 
+Programar en javascript, en el navegador, el juego retro [Pong](https://es.wikipedia.org/wiki/Pong). En este [vídeo de youtube](https://www.youtube.com/watch?v=fiShX2pTz9A) puedes ver un ejemplo de cómo era el juego original (1972)
+
+[![Click to see the youtube video](http://img.youtube.com/vi/fiShX2pTz9A/0.jpg)](https://www.youtube.com/watch?v=fiShX2pTz9A)
+
+El juego está pensado para **2 jugadores**. Cada jugador moverá su **raqueta** con **dos teclas**: arriba y abajo. Habrá una tecla adicional para el **saque**. Inicialmente sacará el jugador 1. Los siguientes saques los hace el jugador que ha perdido el punto. Cuando un jugador gana el punto, se incrementa su **puntuación** en 1
+
+En la **versión básica**, el **ángulo de la pelota** se puede dejar constante (por ejemplo a 45 grados: mismo incremento horizontal que vertical). Al chocar contra la raqueta simplemente cambia de signo su incremento horizontal
+
+En esta versión básica, tampoco hace falta que tenga sonido
+
+### Mejoras (Opcionales)
+
+* Implementa la **lógica** necesaria para que una de la raquetas del **jugador 2** la **controle el ordenador**. De manera que se pueda jugar contra la máquina
+* **Cambio del ángulo de rebote**: posibilidad de que la pelota salga de la raqueta con un ángulo diferente al de entrada, dependiendo de la parte de la raqueta en la que choque o de la velocidad vertical de la raqueta
+* **Introducción de sonidos**: pitidos cuando se produzcan los golpes de la raqueta o los rebotes de la bola en el campo
+* **Velocidad y ángulo aleatorios de la bola en el saque**: Al sacar, tanto el ángulo como la velocidad de la bola serán aleatorios (dentro de un rango), haciendo el saque más impredecible
+* **Añadir un cronómetro** de la duración del juego: Al sacar se pone en marcha. Con cada tanto anotado se para
+* ¿Se te ocurren otras mejoras? ¡Adelante! ¡Usa tu **creatividad** para añadir nuevas funcionalidades a tu juego retro!
+
+## Actividades guiadas
+
+### Preparar práctica 3
+
+* Créate en el github un repositorio con este nombre:  **2018-19-CSAAI-Pong**
+* **¡Importante!**. Al crear el repo inicialízalo con un **README**
+* Cambia las **propiedades** del repo para que sea accesible como un **página web**
+
+### Puesta en marcha del canvas
+
+En el [Ejemplo 1 de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-1-creando-el-canvas) vimo cómo poner un **canvas** en marcha. Aquí lo adaptaremos para el juego del **pong**. Este es el **HTML**
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>PONG 01</title>
+    <link rel="stylesheet" href="pong-01.css">
+    <script src="pong-01.js"> </script>
+  </head>
+  <body onload="main();">
+   <p>Mi juego del pong...</p>
+   <canvas id="display"></canvas>
+  </body>
+</html>
+```
+
+En el **fichero de estilo** establecemos el **fondo negro** para el canvas
+
+```css
+#display {
+  background-color: black;
+}
+```
+En el **fichero javascript** establecemos las dimensiones del canvas: **600x400**
+
+```javascript
+function main()
+{
+  console.log("Pong: Main: Start!")
+
+  var canvas = document.getElementById('display')
+  canvas.width = 600;
+  canvas.height = 400;
+}
+```
+
+En el **navegador** vemos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-01.png)
+
+### Pintando elementos
+
+Empezamos **pintando** una de las **raquetas** del juego, de color **blanco**, situada en una **posición cualquiera**:
+
+```javascript
+function main()
+{
+  console.log("Pong: Main: Start!")
+
+  var canvas = document.getElementById('display')
+  canvas.width = 600;
+  canvas.height = 400;
+
+  var ctx = canvas.getContext("2d");
+
+  //-- Raquetas
+  ctx.fillStyle = 'white';
+  ctx.fillRect(50,100, 10, 40)
+}
+```
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-02.png)
+
+En la teoría vimos ejemplos de [cómo dibujar líneas en el canvas](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-5-tirando-l%C3%ADneas) y [cómo poner texto](#ejemplo-7-poniendo-textos). Usando rectángulos, líneas y texto... **¿Podrías dibujar los siguientes elementos?**: Raquetas, bola, red y puntuaciones
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-03.png)
+
+### Animando la bola
+
+Haremos un ejemplo para **animar la bola**, siguiendo el ejemplo que vimos de la [animación de un cubo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo), pero en nuestro **canvas**
+
+En el **fichero html** colocamos un **botón** para **sacar**
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Bola</title>
+    <link rel="stylesheet" href="pelota.css">
+    <script src="pelota.js"> </script>
+  </head>
+  <body onload="main();">
+   <p>Mi juego del pong...</p>
+   <canvas id="display"></canvas>
+   <br>
+   <button type="button" id="sacar">Sacar</button>
+  </body>
+</html>
+```
+
+Y este es el fichero **javascript**. Hemos definido el **objeto bola** que contiene sus **propiedades**: Posición, velocidad, posición inicial, dimensiones, velocidad y contexto. Los métodos definidos son:
+
+* **Reset**: Llevar la bola a su posición inicial
+* **Init**: Inicializar la bola, pasándole como argumento el contexto del canvas
+* **Draw**: Dibujar la bola
+* **Update**: Actualizar el estado de la bola
+
+```javascript
+function main()
+{
+
+  //-- Crear el canvas
+  var canvas = document.getElementById('display')
+  canvas.width = 600;
+  canvas.height = 400;
+
+  //-- Obtener el contexto del canvas
+  var ctx = canvas.getContext("2d");
+
+  //-- Definir el objeto BOLA
+  var bola = {
+    //-- Posición inicial de la pelota
+    x_ini: 50,
+    y_ini: 50,
+
+    //-- Dimensiones de la Bola
+    width: 5,
+    height: 5,
+
+    //-- Coornenadas
+    x : 0,
+    y : 0,
+
+    //-- Velocidad
+    vx : 4,
+    vy : 1,
+
+    //-- Contexto
+    ctx: null,
+
+    //-- Inicializar la bola
+    init: function(ctx) {
+      this.ctx = ctx;
+      this.reset();
+    },
+
+    //-- Dibujar
+    draw: function () {
+      this.ctx.fillStyle = 'white';
+      this.ctx.fillRect(this.x, this.y, this.width, this.height)
+    },
+
+    //-- Update
+    update: function () {
+      this.x += this.vx;
+      this.y += this.vy;
+    },
+
+    //-- Reset: Set the ball to the initial state
+    reset: function() {
+      this.x = this.x_ini;
+      this.y = this.y_ini;
+    }
+  }
+
+  //-- Inicializar y pintar la bola
+  bola.init(ctx)
+  bola.draw()
+
+  //-- Crear timer para la animación
+  //-- Inicialmente a null
+  var timer = null;
+
+  //-- Boton de salcar
+  var sacar = document.getElementById('sacar')
+
+  //-- Función de retrollamda del botón de sacar.
+  //-- ¡Que comience la animación!
+  sacar.onclick = () => {
+
+    //-- Si la bola ya se está animando,
+    //-- no hacer nada
+    if (!timer) {
+
+      //-- Lanzar el timer. Su funcion de retrollamada la definimos
+      //-- en su primer parámetro
+      timer = setInterval(()=>{
+
+        //-- Esto se ejecuta cada 20ms
+
+        //-- Actualizar la bola
+        bola.update();
+
+        //-- Borrar el canvas
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        //-- Dibuar la bola
+        bola.draw();
+
+        //-- Si la bola llega a la parte derecha del canvas:
+        //-- Terminar
+        if (bola.x > canvas.width) {
+
+          //-- Eliminar el timer
+          clearInterval(timer)
+          timer = null;
+
+          //-- Bola a su posicion inicial
+          bola.reset();
+
+          //-- Dibujar la bola en pos. inicial
+          bola.draw();
+        }
+      },20); //-- timer
+    }
+  } //-- Fin onclick
+}
+```
+
+En el **navegador** veremos lo siguiente:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-04.png)
+
+y en esta **animación** se muestra su funcionamiento
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-05.gif)
+
+### Movimiento con teclas
+
+Podemos detectar la **pulsación de teclas** en la ventana actual de nuestro navegador. Tenemos acceso a los eventos de la ventana activa mediante el **objeto window**. Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suleta. Así, para que se ejecute un función de retrollamada al apretarse una tecla cambiamos el manejador **window.onkeydown()**
+
+#### Ejemplo: Detectando la tecla espacio
+
+Cada vez que se aprieta la **tecla espacio**, se cambia el **color del fondo** de un párrafo. Este es el **fichero HTML**
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Teclas 01</title>
+    <script src="teclas-01.js"></script>
+  </head>
+  <body onload="main();">
+    <p id="texto">Prueba de lectura de teclas:</p>
+    <p>Pulsa la tecla ESPACIO</p>
+  </body>
+</html>
+```
+
+En el código javascript establecemos la función de retrollamada para el evento keydown. Esta función se invoca con el parámetro e, que tiene definido el atributo key con el carácter recibido. Para detectar el **espacio** se usa la comdición **e.key == ' '**
+
+```javascript
+function main()
+{
+  console.log("Teclas: Main: Start!")
+
+  //-- Obtener el párrafo
+  texto = document.getElementById('texto')
+
+  //-- Función de retrollamada de la pulsación de una tecla
+  window.onkeydown = (e) => {
+
+    //-- Eliminar el comportamiento por defecto de la tecla
+    e.preventDefault();
+
+    //-- Detectar si es la tecla Espacio
+    if (e.key == ' ') {
+
+      //-- Cambiar el fondo del texto. Si no tenía se pone
+      //-- rojo. Si ya era rojo se quita
+      if (texto.style.backgroundColor == "") {
+        texto.style.backgroundColor = "red"
+      } else {
+        texto.style.backgroundColor = ""
+      }
+    }
+  }
+}
+```
+Al **ejecutarlo** vemos esto en el **navegador**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-06.png)
+
+Y en esta **animación** lo vemos el funcionamiento. Se está **apretando la tecla espacio** para ver qué ocurre
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-07.gif)
+
+#### Ejemplo: Detectando Pulsaciones y liberaciones de teclas
+
+Para detectar la **liberación de una tecla** se usa el **evento keyup**. En este ejemplo se muestra la información de la **tecla apretada**: su nombre y su código, mientras se mantiene apretada. Al **liberarla** se elimina esta info. El **fichero HTML** es este:
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Teclas 02</title>
+    <script src="teclas-02.js"></script>
+  </head>
+  <body onload="main();">
+    <p>Pulsa una tecla</p>
+    <p id="texto"></p>
+  </body>
+</html>
+```
+
+Este es el **código javascript**. En la propieda **e.keyCode** se encuentra el código de la tecla
+
+```javascript
+function main()
+{
+  console.log("Teclas: Main: Start!")
+
+  //-- Obtener el parrafo donde mostra la info
+  texto = document.getElementById('texto')
+
+  //-- Evento: Tecla pulsada
+  window.onkeydown = (e) => {
+
+    //-- Eliminar comportamiento predeterminado de la tecla
+    e.preventDefault();
+
+    //-- Mostrar la info de la tecla: Nombre y código
+    texto.innerHTML = "Tecla apretada: " + e.key + ' ' +
+                      "Código: " + e.keyCode
+  }
+
+ //-- Evento: Tecla liberada
+  window.onkeyup = (e) => {
+
+    //-- Eliminar la info
+    texto.innerHTML = ""
+  }
+}
+```
+
+En esta **animación** se muestra en funcionamiento. Se aprietan **diferentes teclas** para ver lo que ocurre
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-08.gif)
+
+## Actividades no guiadas
+
+* Empieza con la práctica 3
+* Empieza haciendo un programa javascript que haga que **una bola rebote por el canvas**. Modela la bola para que sea un **objeto**, que luego reutilizarás en tu juego
+* Haz otro programa que permita **mover una raqueta** mediante las **teclas**. Modélalo también como un **objeto**, para luego reutilizarlo en tu juego como una de las raquetas
+* Tu juego tendrá al menos **tres objetos definidos**: la bola, la raqueta y el tablero. Piensa en sus propiedades y métodos. Al menos habrá 2 raquetas, por lo que tendrás que crearlas con la función constructora. Sólo hay 1 bola, pero es un mejor diseño si también la creas con otra función constructora
+* Combínalo todo para crear la primera versión del juego
 
 # Autor
 
