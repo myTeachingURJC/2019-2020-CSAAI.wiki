@@ -56,9 +56,19 @@ La **práctica** deberá estar dentro del **directorio P3** del **proyecto 2019-
 
 Todas las **pruebas** y experimentos que hagas durante **esta sesión** guárdalos en el **directorio P3/L7**. Súbelos también a github. Son una prueba de que has estado trabajando
 
+### Configurando la pantalla gráfica: Canvas
+
+Toda la parte **gráfica** del juego estará **dibujada** en un elemento de tipo **Canvas**. 
+
+En [la sesión 6 de teoría](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S6:-HTML:-audio-y-v%C3%ADdeo#elemento-canvas-dibujando-gr%C3%A1ficos-2d) vimos el **funcionamiento del canvas**. Aprovecha para repasarla, y **probar los ejemplos** allí presentados
+
+Comenzaremos **desde cero**, diseñando el juego y aprendiendo a la vez. Lo primero será definir el fichero HTML con la estructura y las dependencias. Tendremos un **fichero de estilo**, uno con el **javascript** y otro con el **HTML**
+
+TODO
+
 ## Actividades guiadas
 
-### Puesta en marcha del canvas
+
 
 En el [Ejemplo 1 de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-1-creando-el-canvas) vimo cómo poner un **canvas** en marcha. Aquí lo adaptaremos para el juego del **pong**. Este es el **HTML**
 
