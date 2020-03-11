@@ -15,6 +15,7 @@
 * [Enunciado práctica 3](#enunciado-pr%C3%A1ctica-3)
   * [Mejoras (opcionales)](#mejoras-opcionales)
   * [Directorios y preparación](#directorios-y-preparaci%C3%B3n)  
+* [Configurando la pantalla gráfica: Canvas](#configurando-la-pantalla-gr%C3%A1fica-canvas)  
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 3](#preparar-pr%C3%A1ctica-3)
   * [Puesta en marcha del canvas](#puesta-en-marcha-del-canvas)
