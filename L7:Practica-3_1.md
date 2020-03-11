@@ -14,6 +14,7 @@
 ## Contenido
 * [Enunciado práctica 3](#enunciado-pr%C3%A1ctica-3)
   * [Mejoras (opcionales)](#mejoras-opcionales)
+  * [Directorios y preparación](#directorios-y-preparaci%C3%B3n)  
 * [Actividades guiadas](#actividades-guiadas)
   * [Preparar práctica 3](#preparar-pr%C3%A1ctica-3)
   * [Puesta en marcha del canvas](#puesta-en-marcha-del-canvas)
@@ -30,7 +31,7 @@
 
 ## Enunciado Práctica 3
 
-Programar en javascript, en el navegador, el juego retro [Pong](https://es.wikipedia.org/wiki/Pong). En este [vídeo de youtube](https://www.youtube.com/watch?v=fiShX2pTz9A) puedes ver un ejemplo de cómo era el juego original (1972)
+Programar en **javascript**, en el navegador, el juego retro [Pong](https://es.wikipedia.org/wiki/Pong). En este [vídeo de youtube](https://www.youtube.com/watch?v=fiShX2pTz9A) puedes ver un ejemplo de cómo era el juego original (1972)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/fiShX2pTz9A/0.jpg)](https://www.youtube.com/watch?v=fiShX2pTz9A)
 
@@ -51,7 +52,7 @@ En esta versión básica, tampoco hace falta que tenga sonido
 
 ### Directorios y preparación
 
-La práctica deberá estar dentro del **directorio P3** del** proyecto 2019-2020-CSAAI-Practicas**, y alojada en tu cuenta de **github**, como las prácticas anteriores
+La **práctica** deberá estar dentro del **directorio P3** del **proyecto 2019-2020-CSAAI-Practicas**, y alojada en tu cuenta de **github**, como las prácticas anteriores
 
 Todas las **pruebas** y experimentos que hagas durante **esta sesión** guárdalos en el **directorio P3/L7**. Súbelos también a github. Son una prueba de que has estado trabajando
 
