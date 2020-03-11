@@ -49,13 +49,13 @@ En esta versión básica, tampoco hace falta que tenga sonido
 * **Añadir un cronómetro** de la duración del juego: Al sacar se pone en marcha. Con cada tanto anotado se para
 * ¿Se te ocurren otras mejoras? ¡Adelante! ¡Usa tu **creatividad** para añadir nuevas funcionalidades a tu juego retro!
 
+### Directorios y preparación
+
+La práctica deberá estar dentro del **directorio P3** del** proyecto 2019-2020-CSAAI-Practicas**, y alojada en tu cuenta de **github**, como las prácticas anteriores
+
+Todas las **pruebas** y experimentos que hagas durante **esta sesión** guárdalos en el **directorio P3/L7**. Súbelos también a github. Son una prueba de que has estado trabajando
+
 ## Actividades guiadas
-
-### Preparar práctica 3
-
-* Créate en el github un repositorio con este nombre:  **2018-19-CSAAI-Pong**
-* **¡Importante!**. Al crear el repo inicialízalo con un **README**
-* Cambia las **propiedades** del repo para que sea accesible como un **página web**
 
 ### Puesta en marcha del canvas
 
