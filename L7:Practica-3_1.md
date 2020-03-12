@@ -705,7 +705,11 @@ Al **ejecutarlo** veremos esto. En la parte inferior está el **botón de Paso**
 
 **Aprieta** varias veces el **botón de paso**, para ver **cómo avanza** la bola, manualmente. En esta **animación** se muestra su funcionamiento:
 
-TODO
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-10.gif)
+
+**¡¡La bola se mueve!!** 🙂
+
+* Para **experimentar**: Cambia el valor de **incremento** de la posición, por ejemplo a 10. Prueba también con un valor negativo: **-2**. Añade **otro botón**. Uno hará que se incremente su posición x. El otro que se decremente, por lo que podrás mover manualmente la bola hacia adelante y atrás 
 
 ## Actividades guiadas
 
