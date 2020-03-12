@@ -302,6 +302,8 @@ Al dibujar la red esto ya se va parenciendo mucho al Pong!  🙂
 
 ### Dibujando el tanteo
 
+Cada vez que un jugador **gane** un punto, se apuntará en su **marcador** en la parte superior de su campo. Esto lo dibujaremos usando el [método fillText()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fillText). Se pasan como **argumentos** el **texto **a escribir y las coordenadas de la pantalla donde colocar su **esquina superior izquierda**
+
 TODO
 
 ## Actividades guiadas
