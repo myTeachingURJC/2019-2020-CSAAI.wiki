@@ -122,7 +122,18 @@ Lo probamos desde el **navegador** (ya que en Atom no veremos la consola). Verem
 
 Aprovechamos para aprender una cosa nueva de Javascript. Es posible definir **cadenas de texto** con **variables** en su interior: se denominan [Plantillas de cadenas de texto](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/template_strings). El texto se incluye entre el símbolo de **comillas invertidas** (`) y las variables o expresiones a incrustar se colocan entre **llaves** {} precedidas por el **símbolo $**
 
+En la **consola de javascript** del navegador podemos hacer pruebas. Escribimos esto:
 
+```js
+x = 1
+`x=${x}, x incrementada:${x+1}`
+```
+
+Veremos que aparece la cadena:
+
+```
+"x=1, x incrementada:2"
+```
 
 TODO
 
