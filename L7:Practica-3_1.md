@@ -533,6 +533,8 @@ Al ejecutarlo veremos que la **imagen permanece estática**. No hay movimiento d
 
 Sin embargo, si abrimos la consola veremos cómo el mensaje "Frame!" que se está imprimiendo en la función de animación. **¡Ya lo tenemos todo listo para empezar a mover objetos!**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-07.gif)
+
 TODO
 
 ## Actividades guiadas
