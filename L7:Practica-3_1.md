@@ -378,10 +378,14 @@ El proceso para hacer **animaciones**, y que se aprecie cómo los objetos se mue
 
 * **Actualizar** las posiciones de los objetos. Cada objeto móvil tendrá unas coordenadas que van evolucionando con el tiempo. Hay que calcular sus nuevas posiciones
 * **Borrar** el canvas
-* Pintar en el canvas todos los objetos visibles
-* Repetir
+* **Pintar** en el canvas todos los objetos visibles
+* **Repetir**
 
 Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 60Hz). Es decir, que se dispone de unos **17ms** para realizar los **cálculos** y pintar el **nuevo frame**
+
+### Bucle principal de la animación
+
+
 
 TODO
 
