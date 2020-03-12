@@ -140,7 +140,7 @@ Dado que cada elemento tendrá su propio estilo, el dibujo de cada uno de ellos 
 Para poder **dibujar** en el canvas, tenemos que obtener su **contexto 2D**. Esto lo hacemos con esta instrucción:
 
 ```js
-const ctx = display.getContext("2d");
+const ctx = canvas.getContext("2d");
 ```
 
 ### Dibujando la bola
