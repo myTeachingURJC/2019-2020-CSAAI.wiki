@@ -826,7 +826,7 @@ El **resto del código** es **igual** que en el fichero pong-08.js
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-12.gif)
 
-
+### Rebote de la bola en la pared derecha
 
 TODO
 
