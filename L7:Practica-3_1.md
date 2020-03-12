@@ -28,9 +28,6 @@
   * [Movimiento automático](#movimiento-autom%C3%A1tico)  
   * [Botón de saque: Control de la velocidad](#bot%C3%B3n-de-saque-control-de-velocidad)  
   * [Rebote de la bola en la pared derecha](#rebote-de-la-bola-en-la-pared-derecha)  
-* TODO
-* [Actividades NO guiadas](#actividades-no-guiadas)
-* TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -996,9 +993,9 @@ sacar.onclick = () => {
 }
 ```
 
-## Actividades no guiadas
+## Ejercicios
 
-En la próxima clase de prácticas seguiremos avanzando, de forma tutorizada. Organizaremos mejor el código y aprenderemos a usar las teclas. Te propongo los siguientes **ejercicios** para que **experimentes** por tu cuenta
+En la próxima clase de prácticas seguiremos avanzando, de forma tutorizada. **Organizaremos** mejor el código y aprenderemos a **usar las teclas**. Te propongo los siguientes **ejercicios** para que **experimentes** por tu cuenta
 
 * **Modifica** la última versión del pong para que la bola **rebote** también en la **pared izquierda**, de forma que quede todo el rato rebotando entre ambas paredes
 * **Amplia** la versión anterior para que la bola se mueve también con velocidad en el eje de la y. Ahora la bola seguirá una trayectoria diagonal. Haz que rebote en las paredes superiores e inferiores. La bola quedará atrapada en el recinto
