@@ -827,19 +827,183 @@ El **resto del código** es **igual** que en el fichero pong-08.js
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-12.gif)
 
+* Para **experimentar**: Implementa un **botón adicional de reset** que haga que la bola vuelta a su **posición inicial** con **velocidad 0**. El **botón de saque** simplemente debe asignar la velocidad inicial de la bola
+
 ### Rebote de la bola en la pared derecha
 
-TODO
+Antes de programar el juego, vamos a **jugar** con la bola. Vamos a hacer que **rebote** en la **pared derecha**. Sabemos que la bola ha llegado a esa posición si su coordenada x es **mayor o igual** a la **anchura del canvas**: cavan.width. En caso de detectar que ha llegado al límite, cambiamos de signo la velocidad: Queremos que se mueva con la **misma velocidad** pero en **sentido contrario**. Sólo hay que **multiplicar bola_vx** por **-1**. Esta condición la metemos en la **función animacion()**
+
+```js
+//---- Bucle principal de la animación
+function animacion()
+{
+
+  //-- Actualizar las posiciones de los objetos móviles
+
+  //-- Comprobar si la bola ha alcanzado el límite derecho
+  //-- Si es así, se cambia de signo la velocidad, para
+  // que "rebote" y vaya en el sentido opuesto
+  if (bola_x >= canvas.width) {
+    //-- Hay colisión. Cambiar el signo de la bola
+    bola_vx = bola_vx * -1;
+  }
+
+  //-- Actualizar coordenada x de la bola, en funcion de
+  //-- su velocidad
+  bola_x += bola_vx;
+
+  //-- Borrar la pantalla
+  ctx.clearRect(0,0, canvas.width, canvas.height);
+
+  //-- Dibujar el nuevo frame
+  draw();
+}
+```
+El **resto del código** lo dejamos **igual**, aunque **aumentamos** la velocidad de la bola a **6** para que alcance antes la **pared derecha**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-13.gif)
+
+**¡¡Esto empieza a parecerse mucho al pong de verdad!!** 🙂
+
+Aquí te dejos los **ficheros completos**, de este último ejemplo que hemos visto:
+
+* Fichero **pong-10.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="pong.css">
+    <script src="pong-10.js" defer></script>
+    <title>PONG 10</title>
+  </head>
+  <body>
+    <h1>PONG!</h1>
+    <canvas id="canvas" width="600" height = "400"></canvas>
+    <br>
+    <button id="sacar">Saque!</button>
+  </body>
+</html>
+```
+
+* Fichero **pong-10.js**:
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Obtener el objeto canvas
+const canvas = document.getElementById("canvas");
+
+//-- Sus dimensiones las hemos fijado en el fichero
+//-- HTML. Las imprimimos en la consola
+console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
+
+//-- Obtener el contexto para pintar en el canvas
+const ctx = canvas.getContext("2d");
+
+//-- Variables para la bola
+let bola_x = 50;
+let bola_vx = 0;
+
+//-- Pintar todos los objetos en el canvas
+function draw() {
+
+  //----- Dibujar la Bola
+  ctx.beginPath();
+  ctx.fillStyle='white';
+
+  //-- x,y, anchura, altura
+  ctx.rect(bola_x, 200, 10, 10);
+  ctx.fill();
+
+  //------- Dibujar las raquetas
+  ctx.beginPath();
+  ctx.fillStyle='white';
+
+  //-- Raqueta izquierda
+  ctx.rect(50, 100, 10, 40);
+
+  //-- Raqueta derecha
+  ctx.rect(540, 300, 10, 40);
+
+  //-- Pintar!
+  ctx.fill();
+
+  //--------- Dibujar la red
+  ctx.beginPath();
+
+  //-- Estilo de la linea: discontinua
+  //-- Trazos de 10 pixeles, y 10 de separacion
+  ctx.setLineDash([10, 10]);
+  ctx.strokeStyle = 'white';
+  ctx.lineWidth = 2;
+  //-- Punto superior de la linea. Su coordenada x está en la mitad
+  //-- del canvas
+  ctx.moveTo(canvas.width/2, 0);
+
+  //-- Dibujar hasta el punto inferior
+  ctx.lineTo(canvas.width/2, canvas.height);
+  ctx.stroke();
+
+  //------ Dibujar el tanteo
+  ctx.font = "100px Arial";
+  ctx.fillStyle = "white";
+  ctx.fillText("0", 200, 80);
+  ctx.fillText("1", 340, 80);
+}
+
+//---- Bucle principal de la animación
+function animacion()
+{
+
+  //-- Actualizar las posiciones de los objetos móviles
+
+  //-- Comprobar si la bola ha alcanzado el límite derecho
+  //-- Si es así, se cambia de signo la velocidad, para
+  // que "rebote" y vaya en el sentido opuesto
+  if (bola_x >= canvas.width) {
+    //-- Hay colisión. Cambiar el signo de la bola
+    bola_vx = bola_vx * -1;
+  }
+
+  //-- Actualizar coordenada x de la bola, en funcion de
+  //-- su velocidad
+  bola_x += bola_vx;
+
+  //-- Borrar la pantalla
+  ctx.clearRect(0,0, canvas.width, canvas.height);
+
+  //-- Dibujar el nuevo frame
+  draw();
+}
+
+//-- Arrancar la animación
+setInterval(()=>{
+  animacion();
+},16);
+
+//-- Obtener el boton de saque
+const sacar = document.getElementById("sacar");
+
+//-- Botón de saque:
+//-- Dar a la bola una velocidad inicial
+//-- También restablecemos la posicion inicial
+sacar.onclick = () => {
+  bola_x = 50;
+  bola_vx = 6;
+  console.log("Saque!");
+}
+```
 
 ## Actividades no guiadas
 
-TODO
+En la próxima clase de prácticas seguiremos avanzando, de forma tutorizada. Organizaremos mejor el código y aprenderemos a usar las teclas. Te propongo los siguientes **ejercicios** para que **experimentes** por tu cuenta
 
-* Empieza con la práctica 3
-* Empieza haciendo un programa javascript que haga que **una bola rebote por el canvas**. Modela la bola para que sea un **objeto**, que luego reutilizarás en tu juego
-* Haz otro programa que permita **mover una raqueta** mediante las **teclas**. Modélalo también como un **objeto**, para luego reutilizarlo en tu juego como una de las raquetas
-* Tu juego tendrá al menos **tres objetos definidos**: la bola, la raqueta y el tablero. Piensa en sus propiedades y métodos. Al menos habrá 2 raquetas, por lo que tendrás que crearlas con la función constructora. Sólo hay 1 bola, pero es un mejor diseño si también la creas con otra función constructora
-* Combínalo todo para crear la primera versión del juego
+* **Modifica** la última versión del pong para que la bola **rebote** también en la **pared izquierda**, de forma que quede todo el rato rebotando entre ambas paredes
+* **Amplia** la versión anterior para que la bola se mueve también con velocidad en el eje de la y. Ahora la bola seguirá una trayectoria diagonal. Haz que rebote en las paredes superiores e inferiores. La bola quedará atrapada en el recinto
+* Las raquetas no se mueven todavía pero.... ¿podrías hacer que la bola rebose al entrar en contacto con alguna de ellas? Piensa cómo hacerlo
+* Investiga cómo podrías añadir un sonido que se reproduzca cada vez que haya un choque contra alguno de los objetos
 
 # Autor
 
