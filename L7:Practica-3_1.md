@@ -771,9 +771,7 @@ Al apretar el **botón de reset**, vuelve a su **posición original**, pero cont
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-11.gif)
 
-* Para **experimentar**: En este ejemplo hemos incrementando la variable **bola_x** en un unidad cada vez. Cambia este incremento a otros valores: 2, 3, 4... -1, -2.... ¿Qué ocurre?
-
-TODO
+* Para **experimentar**: En este ejemplo hemos incrementando la variable **bola_x** en un unidad cada vez. Cambia este incremento a otros valores: 2, 3, 4... -1, -2.... ¿Qué ocurre
 
 ### Botón de saque: control de velocidad
 
