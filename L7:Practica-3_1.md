@@ -182,6 +182,53 @@ Modifica también la **anchura** y la **altura** de la bola, así como su **posi
 
 ### Dibujando las raquetas
 
+Las **raquetas** son los elementos donde la bola **rebotará**. En el pong original son también **rectángulos**, de color **blanco**. Por ello las dibujaremos usando el **mismo patrón que la bola**: Lo comenzamos con el método **beginPath()**, el método **rect()** y finalmente llamando a **fill()** para que se dibujen
+
+Las dos raquetas tienen el **mismo tamaño**. Por ejemplo 10 de anchura y 40 de altura. Las situaremos a unos 50 píxeles del fondo, y a una altura cualquiera de momento: (50, 100) y (540,300)
+
+* Fichero: **pong-03.js**
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Obtener el objeto canvas
+const canvas = document.getElementById("canvas");
+
+//-- Sus dimensiones las hemos fijado en el fichero
+//-- HTML. Las imprimimos en la consola
+console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
+
+//-- Obtener el contexto para pintar en el canvas
+const ctx = canvas.getContext("2d");
+
+//----- Dibujar la Bola
+ctx.beginPath();
+ctx.fillStyle='white';
+
+//-- x,y, anchura, altura
+ctx.rect(100, 200, 10, 10);
+ctx.fill();
+
+//------- Dibujar las raquetas
+ctx.beginPath();
+ctx.fillStyle='white';
+
+//-- Raqueta izquierda
+ctx.rect(50, 100, 10, 40);
+
+//-- Raqueta derecha
+ctx.rect(550, 300, 10, 40);
+
+//-- Pintar!
+ctx.fill();
+```
+
+Y así es como nos aparecerá:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-03.png)
+
+Prueba a **cambiar el color** de las raquetas, para que sea diferente al de la bola. También juega con su **tamaño** y sus **posiciones**
+
 TODO
 
 ## Actividades guiadas
