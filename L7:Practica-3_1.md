@@ -359,11 +359,19 @@ ctx.lineTo(canvas.width/2, canvas.height);
 ctx.stroke();
 
 //------ Dibujar el tanteo
-ctx.font = "100px Courier";
+ctx.font = "100px Arial";
 ctx.fillStyle = "white";
 ctx.fillText("0", 200, 80);
 ctx.fillText("1", 340, 80);
 ```
+
+Esta es la **pinta** que tiene hasta ahora:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-05.png)
+
+Prueba a dibujar otros **textos** y a cambiar el **tipo de letra** y su **tamaño**. Fíjate que la coordenada que se usa para el texto es el punto inferior izquierdo. Practica cambiando la **posición del tanteo**, por ejemplo para que aparezca en la **parte inferior**
+
+## Haciendo animaciones
 
 TODO
 
