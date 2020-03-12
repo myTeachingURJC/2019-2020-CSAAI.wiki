@@ -22,6 +22,7 @@
   * [Dibujando la red](#dibujando-la-red)  
   * [Dibujando el tanteo](#dibujando-el-tanteo)  
 * [Haciendo animaciones](#haciendo-animaciones)  
+  * [Reorganizando el código](#reorganizando-el-c%C3%B3digo)
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
