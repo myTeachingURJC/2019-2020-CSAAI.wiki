@@ -436,6 +436,8 @@ function draw() {
   ctx.fillText("1", 340, 80);
 }
 ```
+### Bucle principal de la animación
+
 Las instrucciones del **bucle principal** de la animación la metemos en otra función, que llamaremos **animacion()**. Esta es la función que debe repetirse con una **frecuencia de 60Hz**
 
 ```js
@@ -519,7 +521,6 @@ setInterval(()=>{
 
 //-- OJO! Como no estamos actualizando las posiciones de
 //-- ningún objeto, no veremos nada moverse todavía
-
 ```
 
 
