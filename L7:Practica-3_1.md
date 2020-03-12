@@ -21,6 +21,7 @@
   * [Dibujando las raquetas](#dibujando-las-raquetas)  
   * [Dibujando la red](#dibujando-la-red)  
   * [Dibujando el tanteo](#dibujando-el-tanteo)  
+* [Haciendo animaciones](#haciendo-animaciones)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
