@@ -26,6 +26,7 @@
 * [Animando la bola](#animando-la-bola)  
   * [Animación manual](#animaci%C3%B3n-manual)  
   * [Movimiento automático](#movimiento-autom%C3%A1tico)  
+  * [Botón de saque: Control de la velocidad](#bot%C3%B3n-de-saque-control-de-velocidad)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
