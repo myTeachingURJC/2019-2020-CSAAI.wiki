@@ -695,7 +695,9 @@ paso.onclick = () => {
 }
 ```
 
+Al **ejecutarlo** veremos esto. En la parte inferior está el **botón de Paso**. Fíjate en la **posición inicial** de la bola
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-08.png)
 
 TODO
 
