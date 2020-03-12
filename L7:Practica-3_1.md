@@ -19,6 +19,7 @@
   * [Pintando elementos en el canvas](#pintando-elementos-en-el-canvas)  
   * [Dibujando la bola](#dibujando-la-bola)  
   * [Dibujando las raquetas](#dibujando-las-raquetas)  
+  * [Dibujando la red](#dibujando-la-red)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
