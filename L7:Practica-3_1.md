@@ -561,6 +561,7 @@ Comenzaremos con un **movimiento manual de la bola**. Cada vez que apretemos un 
   <body>
     <h1>PONG!</h1>
     <canvas id="canvas" width="600" height = "400"></canvas>
+    <br>
     <button id="paso">Paso</button>
   </body>
 </html>
