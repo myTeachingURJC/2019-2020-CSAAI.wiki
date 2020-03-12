@@ -132,6 +132,20 @@ Veremos que aparece la cadena:
 
 ## Pintando elementos en el canvas
 
+En el canvas tenemos **tres elementos móviles**: la **bola** y dos **raquetas**. Y dos estáticos: el **tanteo** y **la red**, que permanecen siempre en la misma posición
+
+Dado que cada elemento tendrá su propio estilo, el dibujo de cada uno de ellos lo comenzamos invocando al [método beginPath()](https://developer.mozilla.org/es/docs/Web/API/CanvasRenderingContext2D/beginPath)
+
+Para poder **dibujar** en el canvas, tenemos que obtener su **contexto 2D**. Esto lo hacemos con esta instrucción:
+
+```js
+const ctx = display.getContext("2d");
+```
+
+### Dibujando la bola
+
+
+
 TODO
 
 ## Actividades guiadas
