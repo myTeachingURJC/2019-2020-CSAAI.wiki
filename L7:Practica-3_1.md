@@ -135,53 +135,11 @@ Veremos que aparece la cadena:
 "x=1, x incrementada:2"
 ```
 
+## Pintando elementos en el canvas
+
 TODO
 
 ## Actividades guiadas
-
-
-
-En el [Ejemplo 1 de los apuntes de teoría](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-1-creando-el-canvas) vimo cómo poner un **canvas** en marcha. Aquí lo adaptaremos para el juego del **pong**. Este es el **HTML**
-
-```html
-<!DOCTYPE html>
-<html lang="es">
-  <head>
-    <meta charset="utf-8">
-    <title>PONG 01</title>
-    <link rel="stylesheet" href="pong-01.css">
-    <script src="pong-01.js"> </script>
-  </head>
-  <body onload="main();">
-   <p>Mi juego del pong...</p>
-   <canvas id="display"></canvas>
-  </body>
-</html>
-```
-
-En el **fichero de estilo** establecemos el **fondo negro** para el canvas
-
-```css
-#display {
-  background-color: black;
-}
-```
-En el **fichero javascript** establecemos las dimensiones del canvas: **600x400**
-
-```javascript
-function main()
-{
-  console.log("Pong: Main: Start!")
-
-  var canvas = document.getElementById('display')
-  canvas.width = 600;
-  canvas.height = 400;
-}
-```
-
-En el **navegador** vemos lo siguiente:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-01.png)
 
 ### Pintando elementos
 
