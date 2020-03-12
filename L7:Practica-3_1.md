@@ -711,6 +711,14 @@ Al **ejecutarlo** veremos esto. En la parte inferior está el **botón de Paso**
 
 * Para **experimentar**: Cambia el valor de **incremento** de la posición, por ejemplo a 10. Prueba también con un valor negativo: **-2**. Añade **otro botón**. Uno hará que se incremente su posición x. El otro que se decremente, por lo que podrás mover manualmente la bola hacia adelante y atrás 
 
+### Movimiento automático
+
+TODO
+
+### Botón de saque: control de velocidad
+
+TODO
+
 ## Actividades guiadas
 
 TODO
