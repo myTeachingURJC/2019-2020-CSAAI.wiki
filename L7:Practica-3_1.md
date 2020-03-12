@@ -18,6 +18,7 @@
 * [Configurando la pantalla gráfica: Canvas](#configurando-la-pantalla-gr%C3%A1fica-canvas)  
   * [Pintando elementos en el canvas](#pintando-elementos-en-el-canvas)  
   * [Dibujando la bola](#dibujando-la-bola)  
+  * [Dibujando las raquetas](#dibujando-las-raquetas)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
