@@ -545,6 +545,157 @@ Tal cual tenemos el código ahora, para que la bola **cambie su posición** lo q
 
 ### Animación manual
 
+Comenzaremos con un **movimiento manual de la bola**. Cada vez que apretemos un **botón**, la bola **avanzará** 5 pixeles. Primero añadimos el botón en el **fichero HTML**:
+
+* Fichero **pong-07.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="pong.css">
+    <script src="pong-07.js" defer></script>
+    <title>PONG 07</title>
+  </head>
+  <body>
+    <h1>PONG!</h1>
+    <canvas id="canvas" width="600" height = "400"></canvas>
+    <button id="paso">Paso</button>
+  </body>
+</html>
+```
+
+Lo hemos denominado como **Paso**, para indicar que cada vez que lo pulsemos, la bola avanza un paso hacia la derecha
+
+Sólo modificaremos la **coordenada x** de la bola, para que se mueva horizontalmente, hacia la derecha, cada vez que apretemos el botón. Definimos la **variable bola_x**, que contendrá su coordenada x. La inicializamos con el valor que estamos usando ahora: 50
+
+```js
+//-- Variables para la bola
+let bola_x = 50;
+```
+
+Dentro de la **función draw()** dibujamos el rectángulo de la bola usando la variable **bola_x** como primer argumento del método **rect()**:
+
+```
+ctx.rect(bola_x, 200, 10, 10);
+```
+
+Por último, hay que leer el **elemento botón** y añadir su **función de retrollamada**, que hará que **bola_x** se incremente en **5 píxeles** cada vez que se pulse:
+
+```js
+
+//-- Obtener el boton
+const paso = document.getElementById("paso");
+
+//-- Botón de dar un Paso: Cada vez que lo apretamos
+//-- la bola avanza 5 píxeles
+paso.onclick = () => {
+  //-- Incrementar la posicion x de la bola
+  bola_x += 5;
+  console.log("Paso!");
+}
+```
+
+Y así quedaría el **código completo**:
+
+* Fichero **pong-07.js**:
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Obtener el objeto canvas
+const canvas = document.getElementById("canvas");
+
+//-- Sus dimensiones las hemos fijado en el fichero
+//-- HTML. Las imprimimos en la consola
+console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
+
+//-- Obtener el contexto para pintar en el canvas
+const ctx = canvas.getContext("2d");
+
+//-- Variables para la bola
+let bola_x = 50;
+
+//-- Pintar todos los objetos en el canvas
+function draw() {
+
+  //----- Dibujar la Bola
+  ctx.beginPath();
+  ctx.fillStyle='white';
+
+  //-- x,y, anchura, altura
+  ctx.rect(bola_x, 200, 10, 10);
+  ctx.fill();
+
+  //------- Dibujar las raquetas
+  ctx.beginPath();
+  ctx.fillStyle='white';
+
+  //-- Raqueta izquierda
+  ctx.rect(50, 100, 10, 40);
+
+  //-- Raqueta derecha
+  ctx.rect(540, 300, 10, 40);
+
+  //-- Pintar!
+  ctx.fill();
+
+  //--------- Dibujar la red
+  ctx.beginPath();
+
+  //-- Estilo de la linea: discontinua
+  //-- Trazos de 10 pixeles, y 10 de separacion
+  ctx.setLineDash([10, 10]);
+  ctx.strokeStyle = 'white';
+  ctx.lineWidth = 2;
+  //-- Punto superior de la linea. Su coordenada x está en la mitad
+  //-- del canvas
+  ctx.moveTo(canvas.width/2, 0);
+
+  //-- Dibujar hasta el punto inferior
+  ctx.lineTo(canvas.width/2, canvas.height);
+  ctx.stroke();
+
+  //------ Dibujar el tanteo
+  ctx.font = "100px Arial";
+  ctx.fillStyle = "white";
+  ctx.fillText("0", 200, 80);
+  ctx.fillText("1", 340, 80);
+}
+
+//---- Bucle principal de la animación
+function animacion()
+{
+
+  //-- Actualizar las posiciones de los objetos móviles
+  //-- De momento no lo estamos haciendo
+
+  //-- Borrar la pantalla
+  ctx.clearRect(0,0, canvas.width, canvas.height);
+
+  //-- Dibujar el nuevo frame
+  draw();
+}
+
+//-- Arrancar la animación
+setInterval(()=>{
+  animacion();
+},16);
+
+//-- Obtener el boton de dar un "paso"
+const paso = document.getElementById("paso");
+
+//-- Botón de dar un Paso: Cada vez que lo apretamos
+//-- la bola avanza 5 píxeles
+paso.onclick = () => {
+  //-- Incrementar la posicion x de la bola
+  bola_x += 5;
+  console.log("Paso!");
+}
+```
+
+
 
 TODO
 
