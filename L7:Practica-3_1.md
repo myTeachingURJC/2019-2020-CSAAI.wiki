@@ -765,7 +765,13 @@ reset.onclick = () => {
   console.log("Reset!");
 }
 ```
+El resto del **código** es **igual** que la del **pong-07.js**. Al abrirlo en el navegador (o previsualizarlo desde el Atom) veremos cómo la bola empieza a **moverse** hacia la **derecha**
 
+Al apretar el **botón de reset**, vuelve a su **posición original**, pero continua moviéndose a la derecha. En esta **animación** lo vemos en funcionamiento:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-11.gif)
+
+* Para **experimentar**: En este ejemplo hemos incrementando la variable **bola_x** en un unidad cada vez. Cambia este incremento a otros valores: 2, 3, 4... -1, -2.... ¿Qué ocurre?
 
 TODO
 
