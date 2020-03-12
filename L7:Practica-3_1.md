@@ -179,6 +179,8 @@ Prueba a **jugar** con el estilo de relleno: cambia el **color**: "red", "yellow
 
 Modifica también la **anchura** y la **altura** de la bola, así como su **posición**. Observa que si el objeto lo sitúas en unas **coordenadas fuera del canvas** (por ejemplo 1000, 1000), no se dibuja nada, y tampoco obtendrás **ningún mensaje de error** 
 
+### Dibujando las raquetas
+
 TODO
 
 ## Actividades guiadas
