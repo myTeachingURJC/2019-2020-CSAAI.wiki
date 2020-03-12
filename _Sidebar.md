@@ -30,8 +30,8 @@
 [L5: P2-2. Mini-calc](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L5:Practica-2_2)  
 [L6: P2-3](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/%23-Sesi%C3%B3n-Laboratorio-6:-Pr%C3%A1ctica-2_3)   
 
-## Práctica 3: Videojuego retro: 
-[L7: Práctica 3-1]  
+## Práctica 3: Videojuego retro: Pong
+[L7: P3-1. Canvas y animación](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L7:Practica-3_1)  
 [L8: Práctica 3-2]  
 [L9: Práctica 3-3]  
 
