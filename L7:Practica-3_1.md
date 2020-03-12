@@ -772,9 +772,19 @@ Al apretar el **botón de reset**, vuelve a su **posición original**, pero cont
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-11.gif)
 
-* Para **experimentar**: En este ejemplo hemos incrementando la variable **bola_x** en un unidad cada vez. Cambia este incremento a otros valores: 2, 3, 4... -1, -2.... ¿Qué ocurre
+* Para **experimentar**: En este ejemplo hemos incrementando la variable **bola_x** en un unidad cada vez. Cambia este incremento a otros valores: 2, 3, 4...0, -1, -2.... ¿Qué ocurre?
 
 ### Botón de saque: control de velocidad
+
+Por los experimentos hechos en el apartado anterior, vemos que el **incremento** de la variable bola_x es precisamente la **velocidad** (Esa es la definición de velocidad, el incremento del espacio por unidad de tiempo). Definimos una **nueva variable**: **bola_vx**, que contiene la **velocidad de la bola** en el eje horizontal: el **número de píxeles** que avanza horizontalmente la bola en cada **frame**
+
+```js
+//-- Variables para la bola
+let bola_x = 50;
+let bola_vx = 1;
+```
+
+
 
 TODO
 
