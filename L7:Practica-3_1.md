@@ -171,12 +171,17 @@ ctx.rect(100, 200, 10, 10);
 ctx.fill();
 ```
 
+Esto es lo que veremos en la **previsualización** desde Atom
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-02.png)
+
+Prueba a **jugar** con el estilo de relleno: cambia el **color**: "red", "yellow", "#76ac47". Modifica también su **anchura** y su **altura**, así como su **posición**. Observa que si el objeto lo sitúas en unas *coordenadas fuera del canvas** (por ejemplo 1000, 1000), no se dibuja nada, y tampoco obtendrás **ningún mensaje de error**
 
 TODO
 
 ## Actividades guiadas
 
-### Pintando elementos
+### Pintando elementos2
 
 Empezamos **pintando** una de las **raquetas** del juego, de color **blanco**, situada en una **posición cualquiera**:
 
