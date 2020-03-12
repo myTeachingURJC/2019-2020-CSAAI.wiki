@@ -720,13 +720,6 @@ TODO
 
 TODO
 
-## Actividades guiadas
-
-TODO
-
-
-
-
 ## Actividades no guiadas
 
 TODO
