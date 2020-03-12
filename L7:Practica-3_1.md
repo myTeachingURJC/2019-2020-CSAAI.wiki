@@ -535,13 +535,15 @@ Sin embargo, si abrimos la consola veremos cómo el mensaje "Frame!" que se est�
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-07.gif)
 
+### Animando la bola
+
 TODO
 
 ## Actividades guiadas
 
 TODO
 
-### Animando la bola
+### Animando la bola-old
 
 **CUIDADO** Desde aquí hasta el final es todavía un borrador. No lo uses!  En breve pondré la versión estable
 
