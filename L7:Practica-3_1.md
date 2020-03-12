@@ -536,7 +536,14 @@ Sin embargo, si abrimos la consola veremos cómo el mensaje "Frame!" que se est�
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-07.gif)
 
-### Animando la bola
+## Animando la bola
+
+Vamos a **mover la bola**. Lo haremos **paso a paso**, para comprender bien todos los detalles, y aprender cómo ir organizando el código para que sea **más general** y **reutilizable**
+
+Tal cual tenemos el código ahora, para que la bola **cambie su posición** lo que tenemos que hacer es pintarla en una **posición genérica**, definida por **variables**. Al cambiar el valor de estas variables, la bola se moverá
+
+### Animación manual
+
 
 TODO
 
