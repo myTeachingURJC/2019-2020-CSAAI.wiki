@@ -236,9 +236,9 @@ La **red** es una **línea vertical** que parte el canvas en dos mitades iguales
 
 La **anchura de la línea** se establece con la [propiedad lineWidth](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/lineWidth)
 
-Para dibujar la línea primero tenemos que **situar el pincel** en el **punto superior central**, cuyas coordenadas serán (300, 0). La **anchura del canvas** la tenemos en la propiedad **canvas.width**, por lo que las coordenadas de este punto serán (canvas.width, 0). Usamos el [método moveTo()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/moveTo)
+Para dibujar la línea primero tenemos que **situar el pincel** en el **punto superior central**, cuyas coordenadas serán (300, 0). La **anchura del canvas** la tenemos en la propiedad **canvas.width**, por lo que las coordenadas de este punto serán (canvas.width/2, 0). Usamos el [método moveTo()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/moveTo)
 
-Las **coordenadas** del **punto medio inferior** son (canvas.width, canvas.height). La **línea** la dibujamos con el [método lineTo()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/lineTo)
+Las **coordenadas** del **punto medio inferior** son (canvas.width/2, canvas.height). La **línea** la dibujamos con el [método lineTo()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/lineTo)
 
 * Fichero: **pong-04.js**
 
@@ -292,6 +292,12 @@ ctx.moveTo(canvas.width/2, 0);
 ctx.lineTo(canvas.width/2, canvas.height);
 ctx.stroke();
 ```
+
+Al dibujar la red esto ya se va parenciendo mucho al Pong!  🙂
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-04.png)
+
+**Juego** con los argumentos pasados a **SetLineDash()**. Prueba por ejemplo con [10, 5] y luego con otros valores. Cambia también su **grosor**, cambiando el valor de **lineWidth**. Modifica su color. Cómo harías para que la línea fuese más corta, con una distancia menor a la altura del canvas?
 
 TODO
 
