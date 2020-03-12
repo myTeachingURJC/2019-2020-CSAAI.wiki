@@ -232,6 +232,67 @@ Prueba a **cambiar el color** de las raquetas, para que sea diferente al de la b
 
 ### Dibujando la red
 
+La **red** es una **línea vertical** que parte el canvas en dos mitades iguales. Se trata de una **línea discontinua**. Esto lo establecemos en sus propiedades, llamando al [método setLineDash()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/setLineDash). Como argumento pasamos un **array** con dos elementos: la **distancia** de los **trazos continuos** y la **separación** entre ellos. Usamos por ejemplo las mismas distancias [10, 10]
+
+La **anchura de la línea** se establece con la [propiedad lineWidth](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/lineWidth)
+
+Para dibujar la línea primero tenemos que **situar el pincel** en el **punto superior central**, cuyas coordenadas serán (300, 0). La **anchura del canvas** la tenemos en la propiedad **canvas.width**, por lo que las coordenadas de este punto serán (canvas.width, 0). Usamos el [método moveTo()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/moveTo)
+
+Las **coordenadas** del **punto medio inferior** son (canvas.width, canvas.height). La **línea** la dibujamos con el [método lineTo()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/lineTo)
+
+* Fichero: **pong-04.js**
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Obtener el objeto canvas
+const canvas = document.getElementById("canvas");
+
+//-- Sus dimensiones las hemos fijado en el fichero
+//-- HTML. Las imprimimos en la consola
+console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
+
+//-- Obtener el contexto para pintar en el canvas
+const ctx = canvas.getContext("2d");
+
+//----- Dibujar la Bola
+ctx.beginPath();
+ctx.fillStyle='white';
+
+//-- x,y, anchura, altura
+ctx.rect(100, 200, 10, 10);
+ctx.fill();
+
+//------- Dibujar las raquetas
+ctx.beginPath();
+ctx.fillStyle='white';
+
+//-- Raqueta izquierda
+ctx.rect(50, 100, 10, 40);
+
+//-- Raqueta derecha
+ctx.rect(540, 300, 10, 40);
+
+//-- Pintar!
+ctx.fill();
+
+//--------- Dibujar la red
+ctx.beginPath();
+
+//-- Estilo de la linea: discontinua
+//-- Trazos de 10 pixeles, y 10 de separacion
+ctx.setLineDash([10, 10]);
+ctx.strokeStyle = 'white';
+ctx.lineWidth = 2;
+//-- Punto superior de la linea. Su coordenada x está en la mitad
+//-- del canvas
+ctx.moveTo(canvas.width/2, 0);
+
+//-- Dibujar hasta el punto inferior
+ctx.lineTo(canvas.width/2, canvas.height);
+ctx.stroke();
+```
+
 TODO
 
 ## Actividades guiadas
