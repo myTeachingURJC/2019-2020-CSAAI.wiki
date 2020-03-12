@@ -17,7 +17,7 @@
   * [Directorios y preparación](#directorios-y-preparaci%C3%B3n)  
 * [Configurando la pantalla gráfica: Canvas](#configurando-la-pantalla-gr%C3%A1fica-canvas)  
   * [Pintando elementos en el canvas](#pintando-elementos-en-el-canvas)  
-* [Dibujando la bola](#dibujando-la-bola)  
+  * [Dibujando la bola](#dibujando-la-bola)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
