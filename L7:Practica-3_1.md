@@ -25,6 +25,7 @@
   * [Bucle principal de la animación](#bucle-principal-de-la-animaci%C3%B3n)  
 * [Animando la bola](#animando-la-bola)  
   * [Animación manual](#animaci%C3%B3n-manual)  
+  * [Movimiento automático](#movimiento-autom%C3%A1tico)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
