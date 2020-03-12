@@ -120,6 +120,8 @@ Lo probamos desde el **navegador** (ya que en Atom no veremos la consola). Verem
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-01.png)
 
+Aprovechamos para aprender una cosa nueva de Javascript. Es posible definir **cadenas de texto** con **variables** en su interior: se denominan [Plantillas de cadenas de texto](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/template_strings). El texto se incluye entre el símbolo de **comillas invertidas** (`) y las variables o expresiones a incrustar se colocan entre **llaves** {} precedidas por el **símbolo $**
+
 
 
 TODO
