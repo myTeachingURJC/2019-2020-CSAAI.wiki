@@ -175,7 +175,9 @@ Esto es lo que veremos en la **previsualización** desde Atom
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-02.png)
 
-Prueba a **jugar** con el estilo de relleno: cambia el **color**: "red", "yellow", "#76ac47". Modifica también su **anchura** y su **altura**, así como su **posición**. Observa que si el objeto lo sitúas en unas *coordenadas fuera del canvas** (por ejemplo 1000, 1000), no se dibuja nada, y tampoco obtendrás **ningún mensaje de error**
+Prueba a **jugar** con el estilo de relleno: cambia el **color**: "red", "yellow", "#76ac47". ¿Qué ocurre si metes un valor incorrecto?. Exacto! Que la bola **NO** se dibuja! Pero **no sale ningún mensaje de error** en el navegador (aunque sí podrás verlo en la consola). Una simple errata hace que tu programa deje de funcionar. Tenlo en cuanta al **depurarlo**. Si te deja de funciona, casi con toda seguridad que estás escribiendo alguna palabra incorrecta. Búscalo. Este proceso se llama depuración, y te puede llevar más tiempo encontrar los errores que escribir el propio programa. Por eso siempre debes escribir código poco a poco, probando. El **copy&paste** es muy **traicionero**.
+
+Modifica también la **anchura** y la **altura** de la bola, así como su **posición**. Observa que si el objeto lo sitúas en unas *coordenadas fuera del canvas** (por ejemplo 1000, 1000), no se dibuja nada, y tampoco obtendrás **ningún mensaje de error** 
 
 TODO
 
