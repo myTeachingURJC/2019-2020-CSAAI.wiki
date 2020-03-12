@@ -229,36 +229,13 @@ Y así es como nos aparecerá:
 
 Prueba a **cambiar el color** de las raquetas, para que sea diferente al de la bola. También juega con su **tamaño** y sus **posiciones**
 
+### Dibujando la red
+
 TODO
 
 ## Actividades guiadas
 
-### Pintando elementos2
-
-Empezamos **pintando** una de las **raquetas** del juego, de color **blanco**, situada en una **posición cualquiera**:
-
-```javascript
-function main()
-{
-  console.log("Pong: Main: Start!")
-
-  var canvas = document.getElementById('display')
-  canvas.width = 600;
-  canvas.height = 400;
-
-  var ctx = canvas.getContext("2d");
-
-  //-- Raquetas
-  ctx.fillStyle = 'white';
-  ctx.fillRect(50,100, 10, 40)
-}
-```
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-02.png)
-
-En la teoría vimos ejemplos de [cómo dibujar líneas en el canvas](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-5-tirando-l%C3%ADneas) y [cómo poner texto](#ejemplo-7-poniendo-textos). Usando rectángulos, líneas y texto... **¿Podrías dibujar los siguientes elementos?**: Raquetas, bola, red y puntuaciones
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L06-Practica-3-1/pong-03.png)
+TODO
 
 ### Animando la bola
 
