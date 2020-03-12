@@ -16,13 +16,7 @@
   * [Mejoras (opcionales)](#mejoras-opcionales)
   * [Directorios y preparación](#directorios-y-preparaci%C3%B3n)  
 * [Configurando la pantalla gráfica: Canvas](#configurando-la-pantalla-gr%C3%A1fica-canvas)  
-* [Actividades guiadas](#actividades-guiadas)
-  * [Preparar práctica 3](#preparar-pr%C3%A1ctica-3)
-  * [Puesta en marcha del canvas](#puesta-en-marcha-del-canvas)
-  * [Pintando elementos](#pintando-elementos)
-  * [Animando la bola](#animando-la-bola)
-  * [Movimimento con teclas](#movimiento-con-teclas)
-  * [Ejemplo: detectando pulsaciones y liberaciones de teclas](#ejemplo-detectando-pulsaciones-y-liberaciones-de-teclas)
+* TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
 * [Ejercicios](#ejercicios)
