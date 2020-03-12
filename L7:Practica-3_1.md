@@ -65,6 +65,63 @@ En [la sesión 6 de teoría](https://github.com/myTeachingURJC/2019-2020-CSAAI/w
 
 Comenzaremos **desde cero**, diseñando el juego y aprendiendo a la vez. Lo primero será definir el fichero HTML con la estructura y las dependencias. Tendremos un **fichero de estilo**, uno con el **javascript** y otro con el **HTML**
 
+Para las primeras pruebas, en el **fichero HTML** colocamos un **canvas** de dimensiones **600x400**, identificado como "canvas", y un título
+
+* Fichero **pong-01.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="pong.css">
+    <script src="pong-01.js" defer></script>
+    <title>PONG 01</title>
+  </head>
+  <body>
+    <h1>PONG!</h1>
+    <canvas id="canvas" width="600" height = "400"></canvas>
+  </body>
+</html>
+```
+
+En el fichero **pong.css** definimos el **estilo inicial**: fondo **azul claro** para el cuerpo, y el canvas queremos que sea **negro**, ya que el **juego original** del pong tenía **fondo negro**
+
+* Fichero **pong.css**:
+
+```css
+/* Fondo de la página */
+body {
+    background-color: lightblue;
+}
+
+/* Estilo para el canvas: Negro */
+#canvas {
+  background-color: black;
+}
+```
+
+El **código javascript** irá evolucionado. Empezamos por uno muy simple, situado en el **fichero pong-01.js**. Lo único que haremos será obtener el **elemento canvas** del **DOM** e imprimir en la consola sus dimensiones: Altura y anchura
+
+* **Fichero pong-01.js**:
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Obtener el objeto canvas
+const canvas = document.getElementById("canvas");
+
+//-- Sus dimensiones las hemos fijado en el fichero
+//-- HTML. Las imprimimos en la consola
+console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
+```
+
+Lo probamos desde el **navegador** (ya que en Atom no veremos la consola). Veremos el **canvas negro** y las **dimensiones** en la consola:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-01.png)
+
+
+
 TODO
 
 ## Actividades guiadas
