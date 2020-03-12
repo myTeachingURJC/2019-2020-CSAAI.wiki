@@ -699,6 +699,12 @@ Al **ejecutarlo** veremos esto. En la parte inferior está el **botón de Paso**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-08.png)
 
+**Pulsa** ahora el **botón de paso**. Verás que la bola se mueve un poquito hacia la **derecha**. También verás en la consola que ha aparecido el mensaje "Paso!"
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-09.png)
+
+**Aprieta** varias veces el **botón de paso**, para ver **cómo avanza** la bola, manualmente. En esta **animación** se muestra su funcionamiento:
+
 TODO
 
 ## Actividades guiadas
