@@ -302,7 +302,68 @@ Al dibujar la red esto ya se va parenciendo mucho al Pong!  🙂
 
 ### Dibujando el tanteo
 
-Cada vez que un jugador **gane** un punto, se apuntará en su **marcador** en la parte superior de su campo. Esto lo dibujaremos usando el [método fillText()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fillText). Se pasan como **argumentos** el **texto** a escribir y las coordenadas de la pantalla donde colocar su **esquina superior izquierda**
+Cada vez que un jugador **gane** un punto, se apuntará en su **marcador** en la parte superior de su campo. Esto lo dibujaremos usando el [método fillText()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fillText). Se pasan como **argumentos** el **texto** a escribir y las coordenadas de la pantalla donde colocar su **esquina inferior izquierda**
+
+El **tipo de letra** y su **tamaño** se establecen con la [propiedad font](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/font). Por ejemplo asignándole este valor: "100px Courier"
+
+* Fichero: **pong-05.js**
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Obtener el objeto canvas
+const canvas = document.getElementById("canvas");
+
+//-- Sus dimensiones las hemos fijado en el fichero
+//-- HTML. Las imprimimos en la consola
+console.log(`canvas: Anchura: ${canvas.width}, Altura: ${canvas.height}`);
+
+//-- Obtener el contexto para pintar en el canvas
+const ctx = canvas.getContext("2d");
+
+//----- Dibujar la Bola
+ctx.beginPath();
+ctx.fillStyle='white';
+
+//-- x,y, anchura, altura
+ctx.rect(100, 200, 10, 10);
+ctx.fill();
+
+//------- Dibujar las raquetas
+ctx.beginPath();
+ctx.fillStyle='white';
+
+//-- Raqueta izquierda
+ctx.rect(50, 100, 10, 40);
+
+//-- Raqueta derecha
+ctx.rect(540, 300, 10, 40);
+
+//-- Pintar!
+ctx.fill();
+
+//--------- Dibujar la red
+ctx.beginPath();
+
+//-- Estilo de la linea: discontinua
+//-- Trazos de 10 pixeles, y 10 de separacion
+ctx.setLineDash([10, 10]);
+ctx.strokeStyle = 'white';
+ctx.lineWidth = 2;
+//-- Punto superior de la linea. Su coordenada x está en la mitad
+//-- del canvas
+ctx.moveTo(canvas.width/2, 0);
+
+//-- Dibujar hasta el punto inferior
+ctx.lineTo(canvas.width/2, canvas.height);
+ctx.stroke();
+
+//------ Dibujar el tanteo
+ctx.font = "100px Courier";
+ctx.fillStyle = "white";
+ctx.fillText("0", 200, 80);
+ctx.fillText("1", 340, 80);
+```
 
 TODO
 
