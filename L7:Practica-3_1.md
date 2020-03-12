@@ -778,11 +778,53 @@ Al apretar el **botón de reset**, vuelve a su **posición original**, pero cont
 
 Por los experimentos hechos en el apartado anterior, vemos que el **incremento** de la variable bola_x es precisamente la **velocidad** (Esa es la definición de velocidad, el incremento del espacio por unidad de tiempo). Definimos una **nueva variable**: **bola_vx**, que contiene la **velocidad de la bola** en el eje horizontal: el **número de píxeles** que avanza horizontalmente la bola en cada **frame**
 
+Vamos a implementar el **botón de saque**: la bola tiene que estar **inicialmente parada**, es decir, con **velocidad 0**. Es el **valor inicial** que damos a la variable **bola_vx**
+
 ```js
 //-- Variables para la bola
 let bola_x = 50;
-let bola_vx = 1;
+let bola_vx = 0;
 ```
+En el **HTML** reconvertimos el **botón de reset** a un nuevo **botón de saque**:
+
+* Fichero **pong-09.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="pong.css">
+    <script src="pong-09.js" defer></script>
+    <title>PONG 09</title>
+  </head>
+  <body>
+    <h1>PONG!</h1>
+    <canvas id="canvas" width="600" height = "400"></canvas>
+    <br>
+    <button id="sacar">Saque!</button>
+  </body>
+</html>
+```
+Al apretar el **botón de saque**, asignamos la **nueva velocidad** a la bola. Que pasará de **0** (parada) a **3** (por ejemplo). Aprovechamos para inicializar la posición inicial, para que funcione también como un **reset**
+
+```js
+//-- Obtener el boton de saque
+const sacar = document.getElementById("sacar");
+
+//-- Botón de saque:
+//-- Dar a la bola una velocidad inicial
+//-- También restablecemos la posicion inicial
+sacar.onclick = () => {
+  bola_x = 50;
+  bola_vx = 3;
+  console.log("Saque!");
+}
+```
+
+El **resto del código** es **igual** que en el fichero pong-08.js
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-12.gif)
 
 
 
