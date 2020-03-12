@@ -470,6 +470,9 @@ function animacion()
 
   //-- Dibujar el nuevo frame
   draw();
+
+  //-- Mostrar actividad en la consola
+  console.log("Frame!");
 }
 ```
 
@@ -524,6 +527,11 @@ setInterval(()=>{
 //-- ningún objeto, no veremos nada moverse todavía
 ```
 
+Al ejecutarlo veremos que la **imagen permanece estática**. No hay movimiento de ningún objeto, todavía. Es porque **lo estamos pintando todo en las mismas posiciones**. No estamos actualizando ninguna posición todavía
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L07/pong-06.png)
+
+Sin embargo, si abrimos la consola veremos cómo el mensaje "Frame!" que se está imprimiendo en la función de animación. **¡Ya lo tenemos todo listo para empezar a mover objetos!**
 
 TODO
 
