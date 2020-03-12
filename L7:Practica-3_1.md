@@ -714,6 +714,59 @@ Al **ejecutarlo** veremos esto. En la parte inferior está el **botón de Paso**
 
 ### Movimiento automático
 
+Para hacer que la **bola** se mueva **automáticamente** sólo hay que incrementar la variable **bola_x** dentro de la función de **animación()**:
+
+```js
+//---- Bucle principal de la animación
+function animacion()
+{
+
+  //-- Actualizar las posiciones de los objetos móviles
+  //-- Actualizar coordenada x de la bola
+  bola_x += 1;
+
+  //-- Borrar la pantalla
+  ctx.clearRect(0,0, canvas.width, canvas.height);
+
+  //-- Dibujar el nuevo frame
+  draw();
+}
+```
+El botón de Paso ya no tiene sentido, así que lo reconvertimos a **botón de reset**, para inicializar la posición de la bola a su **posición original**: x=50
+
+* Fichero **pong-08.html**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="pong.css">
+    <script src="pong-08.js" defer></script>
+    <title>PONG 08</title>
+  </head>
+  <body>
+    <h1>PONG!</h1>
+    <canvas id="canvas" width="600" height = "400"></canvas>
+    <br>
+    <button id="reset">Reset</button>
+  </body>
+</html>
+```
+
+La nueva función de **retrollamada** del **botón de reset** es esta:
+
+```js
+//-- Botón de Reset:
+//-- la bola vuelve a su posición inicial
+reset.onclick = () => {
+  //-- Establecer posicion inicial de la bola
+  bola_x = 50;
+  console.log("Reset!");
+}
+```
+
+
 TODO
 
 ### Botón de saque: control de velocidad
