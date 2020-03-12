@@ -312,6 +312,8 @@ TODO
 
 ### Animando la bola
 
+**CUIDADO** Desde aquí hasta el final es todavía un borrador. No lo uses!  En breve pondré la versión estable
+
 Haremos un ejemplo para **animar la bola**, siguiendo el ejemplo que vimos de la [animación de un cubo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#ejemplo-9-movimiento-horizontal-de-un-rect%C3%A1ngulo), pero en nuestro **canvas**
 
 En el **fichero html** colocamos un **botón** para **sacar**
