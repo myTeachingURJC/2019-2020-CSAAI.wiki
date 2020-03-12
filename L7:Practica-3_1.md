@@ -383,8 +383,91 @@ El proceso para hacer **animaciones**, y que se aprecie cómo los objetos se mue
 
 Este proceso se debe realizar al menos **60 veces** por segundo (frecuencia de 60Hz). Es decir, que se dispone de unos **17ms** para realizar los **cálculos** y pintar el **nuevo frame**
 
-### Bucle principal de la animación
+### Reorganizando el código
 
+La **acción de pintar** los objetos en el **canvas** se debe repetir, por lo que todas las instrucciones de pintar en el canvas las metermos dentro una **función**, que llamaremos **draw()**
+
+```js
+//-- Pintar todos los objetos en el canvas
+function draw() {
+
+  //----- Dibujar la Bola
+  ctx.beginPath();
+  ctx.fillStyle='white';
+
+  //-- x,y, anchura, altura
+  ctx.rect(50, 200, 10, 10);
+  ctx.fill();
+
+  //------- Dibujar las raquetas
+  ctx.beginPath();
+  ctx.fillStyle='white';
+
+  //-- Raqueta izquierda
+  ctx.rect(50, 100, 10, 40);
+
+  //-- Raqueta derecha
+  ctx.rect(540, 300, 10, 40);
+
+  //-- Pintar!
+  ctx.fill();
+
+  //--------- Dibujar la red
+  ctx.beginPath();
+
+  //-- Estilo de la linea: discontinua
+  //-- Trazos de 10 pixeles, y 10 de separacion
+  ctx.setLineDash([10, 10]);
+  ctx.strokeStyle = 'white';
+  ctx.lineWidth = 2;
+  //-- Punto superior de la linea. Su coordenada x está en la mitad
+  //-- del canvas
+  ctx.moveTo(canvas.width/2, 0);
+
+  //-- Dibujar hasta el punto inferior
+  ctx.lineTo(canvas.width/2, canvas.height);
+  ctx.stroke();
+
+  //------ Dibujar el tanteo
+  ctx.font = "100px Arial";
+  ctx.fillStyle = "white";
+  ctx.fillText("0", 200, 80);
+  ctx.fillText("1", 340, 80);
+}
+```
+Las instrucciones del **bucle principal** de la animación la metemos en otra función, que llamaremos **animacion()**. Esta es la función que debe repetirse con una **frecuencia de 60Hz**
+
+```js
+//---- Bucle principal de la animación
+function animacion()
+{
+  //-- Borrar el canvas
+  ctx.clearRect(0,0, canvas.width, canvas.height);
+
+  //-- Dibujar el nuevo frame
+  draw();
+}
+```
+
+Para **borrar** el canvas se utiliza el [método clearRect()](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/clearRect). Como **argumentos** le pasamos la **esquina superior izquierda** de nuestro canvas (0,0) así como su **altura** y su **anchura**. Queremos **borrarlo completamente**
+
+Una vez borrado, llamamos a la función **draw()** para dibujar el nuevo escenario
+
+```js
+//---- Bucle principal de la animación
+function animacion()
+{
+
+  //-- Actualizar las posiciones de los objetos móviles
+  //-- De moento no lo estamos haciendo
+
+  //-- Borrar la pantalla
+  ctx.clearRect(0,0, canvas.width, canvas.height);
+
+  //-- Dibujar el nuevo frame
+  draw();
+}
+```
 
 
 TODO
