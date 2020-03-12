@@ -299,6 +299,8 @@ Al dibujar la red esto ya se va parenciendo mucho al Pong!  🙂
 
 **Juego** con los argumentos pasados a **SetLineDash()**. Prueba por ejemplo con [10, 5] y luego con otros valores. Cambia también su **grosor**, cambiando el valor de **lineWidth**. Modifica su color. Cómo harías para que la línea fuese más corta, con una distancia menor a la altura del canvas?
 
+### Dibujando el tanteo
+
 TODO
 
 ## Actividades guiadas
