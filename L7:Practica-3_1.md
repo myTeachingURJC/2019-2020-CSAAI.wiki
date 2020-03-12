@@ -24,6 +24,7 @@
 * [Haciendo animaciones](#haciendo-animaciones)  
   * [Reorganizando el código](#reorganizando-el-c%C3%B3digo)
   * [Bucle principal de la animación](#bucle-principal-de-la-animaci%C3%B3n)  
+* [Animando la bola](#animando-la-bola)  
 * TODO
 * [Actividades NO guiadas](#actividades-no-guiadas)
 * TODO
