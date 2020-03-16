@@ -57,11 +57,16 @@ La **forma de onda** que veríamos sería exactamente la misma que la original, 
 
 ¿Y qué ocurre cuando el **sonido** pasa de un **medio** a **otro**? ¿se modifica la frecuencia? 
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-04.png)
+
+* La **frecuencia es un invariante**: el medio **NO** la cambia. Sólo depende de la **fuente**. Cualquier onda al pasar de un medio a otro **NO cambia** su frecuencia
+
+Por tanto, al pasar por los diferentes medios, **cambiará su velocidad** de propagación, y su **atenuación**, pero al final, en el medio 3, mediremos exactamente **el mismo tono original**, con la **misma frecuencia f**, pero más atenuado
+
 
 TODO
 
-* La frecuencia es un invariante: el medio NO la cambia. Sólo depende de la **fuente**. Cualquier onda al pasar de un medio a otro NO cambia su frecuencia (pero sí su longitud de onda)
+
 * **Distorsión**: Atenuaciones diferentes de las frecuencias. Cambio de la forma de la onda
 
 ## Audio electrónico
