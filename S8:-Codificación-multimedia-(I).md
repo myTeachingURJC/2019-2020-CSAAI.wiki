@@ -29,7 +29,7 @@
 
 Con esta sesión empezamos con el **último bloque** de la asignatura: la parte **Multimedia**. La información que está disponible en esta wiki es una **guía para el profesor**. Los contenidos se desarrollan más a fondo en las **clases presenciales**
 
-En esa sesión se muestra una **panorámica general** del mundo multimedia, usando el **audio** como ejemplo, pero que también es aplicable al vídeo: Desde el fenómeno físico hasta la parte digital, haciendo hincapié en los fundamentos y en las tecnologías existentes
+En esa sesión se muestra una **panorámica general** del mundo **multimedia**, usando el **audio** como ejemplo, pero que también es aplicable al **vídeo**: Desde el **fenómeno físico** hasta la **parte digital**, haciendo hincapié en los **fundamentos** y en las **tecnologías existentes**
 
 ## Audio físico
 
