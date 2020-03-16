@@ -35,10 +35,9 @@ Las **señales acústicas** son **ondas de presión** que se propagan por el air
 
 Cuando hablamos, nuestras **cuerdas vocales** se ponen a **vibrar**. Golpean a las **moléculas de aire** y estas a su vez a otras, por lo que el sonido se va **propagando**
 
-(* Dibujo *)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-01.png)
 
 
-* **Señales acústicas**: ondas de presión
 * **Atenuación**
 * La frecuencia es un invariante: el medio NO la cambia. Sólo depende de la **fuente**. Cualquier onda al pasar de un medio a otro NO cambia su frecuencia (pero sí su longitud de onda)
 * **Distorsión**: Atenuaciones diferentes de las frecuencias. Cambio de la forma de la onda
