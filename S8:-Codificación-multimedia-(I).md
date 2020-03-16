@@ -96,6 +96,12 @@ No parece una opción muy seria
 
 La solución es crear una **señal análoga** a la físca, pero en otro medio. Una señal que tenga la **misma forma de onda**, pero que represente otra magnitud que no sea la presión. ¿Qué tal **voltaje**?
 
+Eso es precisamente lo que hace un **micrófono**: Es un **transductor piezo-electrico**. Convierte la señal de presión a voltaje. Aparece un **voltaje** que tiene una **forma análoga** a la forma de onda de la señal de **presión** del sonido recibido
+
+(TODO)
+
+Las vibraciones de las moléculas se transmite a los electrones. ¡Los electrones vibran de manera análoga a como lo hacen las moléculas de aire?
+
 * Señal eléctrica "análoga" a la acústica: **Señal analógica**
 * Micrófono: transductor (piezo-eléctrico). Convierte la presión en voltaje
 * Señal acústica --> Señal eléctrica (voltaje) --> Señal eléctrica (corriente) --> ¡Los electrones vibran igual que las moléculas del aire!
