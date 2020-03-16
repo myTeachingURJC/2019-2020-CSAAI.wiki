@@ -70,6 +70,11 @@ Por ello, dado un tono puro de frecuencia f, su forma **no cambia nunca**, aunqu
 
 ### Distorsión
 
+Seguimos con el ejemplo de la **señal acústica** producida al **hablar**. Cuando lo hacemos, no emitimos tonos puros, sino señales con **formas más complejas**. ¿Y qué ocurre en estos casos? ¿La **forma de la onda** recibida en un punto más lejano es igual a la **forma original**, aunque atenuada?
+
+
+Estas formas, en realidad, las podemos descomponer como **combinaciones lineales de tonos**
+
 TODO
 
 
