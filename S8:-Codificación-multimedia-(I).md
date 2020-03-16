@@ -98,6 +98,8 @@ La solución es crear una **señal análoga** a la físca, pero en otro medio. U
 
 Eso es precisamente lo que hace un **micrófono**: Es un **transductor piezo-electrico**. Convierte la señal de presión a voltaje. Aparece un **voltaje** que tiene una **forma análoga** a la forma de onda de la señal de **presión** del sonido recibido
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-10.png)
+
 (TODO)
 
 Las vibraciones de las moléculas se transmite a los electrones. ¡Los electrones vibran de manera análoga a como lo hacen las moléculas de aire?
