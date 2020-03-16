@@ -63,6 +63,11 @@ La **forma de onda** que veríamos sería exactamente la misma que la original, 
 
 Por tanto, al pasar por los diferentes medios, **cambiará su velocidad** de propagación, y su **atenuación**, pero al final, en el medio 3, mediremos exactamente **el mismo tono original**, con la **misma frecuencia f**, pero más atenuado
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-05.png)
+
+Por ello, dado un tono puro de frecuencia f, su forma **no cambia nunca**, aunque sí su **tamaño**, ya que se va atenuando
+
+### Distorsión
 
 TODO
 
