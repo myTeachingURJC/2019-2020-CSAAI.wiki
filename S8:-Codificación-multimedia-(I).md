@@ -82,11 +82,7 @@ Desafortunadamente la respuest es **NO**. Aunque existe un caso en el que sí qu
 
 Cuando la **forma de la onda cambia**, decimos que hay **distorsión**. Y se produce porque las **atenuaciones son diferentes** para las frecuencias que componen la forma original. Unas frecuencias **se atenúan más** que otras, para la misma distancia
 
-
-TODO
-
-
-* **Distorsión**: Atenuaciones diferentes de las frecuencias. Cambio de la forma de la onda
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-08.png)
 
 ## Audio electrónico
 
