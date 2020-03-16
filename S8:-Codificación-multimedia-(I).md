@@ -31,6 +31,13 @@ En esa sesión se muestra una **panorámica general** del mundo **multimedia**, 
 
 ## Audio físico
 
+Las **señales acústicas** son **ondas de presión** que se propagan por el aire. Las moléculas del aire vibran perpendicularmente a la propagación de la onda
+
+Cuando hablamos, nuestras **cuerdas vocales** se ponen a **vibrar**. Golpean a las **moléculas de aire** y estas a su vez a otras, por lo que el sonido se va propagando
+
+(* Dibujo *)
+
+
 * **Señales acústicas**: ondas de presión
 * **Atenuación**
 * La frecuencia es un invariante: el medio NO la cambia. Sólo depende de la **fuente**. Cualquier onda al pasar de un medio a otro NO cambia su frecuencia (pero sí su longitud de onda)
