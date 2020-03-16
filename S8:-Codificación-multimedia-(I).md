@@ -102,13 +102,9 @@ Eso es precisamente lo que hace un **micrófono**: Es un **transductor piezo-ele
 
 Esta nueva señal que aparece en el cable, que es **análoga** a la señal de sonido, se denomina **señal analógica**. Y como es una señal que representa audio, se denomina **audio analógico**
 
-(TODO)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-11.png)
 
-Las vibraciones de las moléculas se transmite a los electrones. ¡Los electrones vibran de manera análoga a como lo hacen las moléculas de aire?
-
-* Señal eléctrica "análoga" a la acústica: **Señal analógica**
-* Micrófono: transductor (piezo-eléctrico). Convierte la presión en voltaje
-* Señal acústica --> Señal eléctrica (voltaje) --> Señal eléctrica (corriente) --> ¡Los electrones vibran igual que las moléculas del aire!
+La **señal acústica** se ha convertido en una **señal de voltaje**. Al colocar una **carga** y cerrar el circuito, se convierte la señal de voltaje en una **señal de corriente**. Lo que se consigue es que ... **¡¡Los electrones vibren de manera análoga a como lo hacen las moléculas del aire!!** ¡Hemos transmitido la vibración de las moléculas a los electrones! ¡¡Hemos copiado la señal acústica en señal eléctrica!!
 
 ## Electrónica analógica
 
