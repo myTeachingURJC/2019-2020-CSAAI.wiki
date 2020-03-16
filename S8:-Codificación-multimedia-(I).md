@@ -88,6 +88,7 @@ Fijaros en un efecto muy importante de esto. Si la **forma de onda transporta in
 
 ## Audio electrónico
 
+* Cómo podemos llevar una señal de audio físico a un sitio lejano? Cómo llevamos ese movimiento de las moléculas de aire a otro sitio?
 * Señal eléctrica "análoga" a la acústica: **Señal analógica**
 * Micrófono: transductor (piezo-eléctrico). Convierte la presión en voltaje
 * Señal acústica --> Señal eléctrica (voltaje) --> Señal eléctrica (corriente) --> ¡Los electrones vibran igual que las moléculas del aire!
