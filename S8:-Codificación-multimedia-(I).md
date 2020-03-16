@@ -108,8 +108,11 @@ La **señal acústica** se ha convertido en una **señal de voltaje**. Al coloca
 
 ## Electrónica analógica
 
-* Ingeniero electrónico: Domador de electrones. Queremos que los electrones hagan lo que nosotros queramos
-* El cientifico (físico) descubre las reglas de cómo se comportan los electrones. El ingeniero las usa para domar a los electrones
+¿Sabes en qué consiste la **electrónica**? En lograr que los **electrones** hagan lo que nosotros queremos. Un **ingeniero electrónico** es en realidad ... **¡Un domador de electrones!**
+
+Los **científicos** (físicos) descubren las "reglas" de cómo se comportan los electrones, y el **ingeniero** las usa para **domar los electrones**, y lograr que se mueven de la forma que el ingeniero nececita
+
+
 * Ej. Circuito de encender un LED
   * Misión del ingeniero: Encontrar el valor de R que optimiza el problema: muchos e- implica mucho consumo. Pocos e- significa poca intensidad de luz
 
