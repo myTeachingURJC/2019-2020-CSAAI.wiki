@@ -52,9 +52,14 @@ Si **medimos el movimiento** de las moléculas a diferentes **distancias**, sí 
 
 La **forma de onda** que veríamos sería exactamente la misma que la original, pero más pequeña. La frecuencia sería exactamente **f**, que es la de la fuente
 
+### Cambio de medio
+
+¿Y qué ocurre cuando el **sonido** pasa de un **medio** a **otro**? ¿se modifica la frecuencia? 
+
+(Dibujo)
+
 TODO
 
-* **Atenuación**
 * La frecuencia es un invariante: el medio NO la cambia. Sólo depende de la **fuente**. Cualquier onda al pasar de un medio a otro NO cambia su frecuencia (pero sí su longitud de onda)
 * **Distorsión**: Atenuaciones diferentes de las frecuencias. Cambio de la forma de la onda
 
