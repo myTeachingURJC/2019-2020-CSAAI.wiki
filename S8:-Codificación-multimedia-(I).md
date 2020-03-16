@@ -84,6 +84,8 @@ Cuando la **forma de la onda cambia**, decimos que hay **distorsión**. Y se pro
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-08.png)
 
+Fijaros en un efecto muy importante de esto. Si la **forma de onda transporta información**, nos interesa que esta forma no cambie. O lo que es lo mismo, **si la forma cambia**, **perdemos información**
+
 ## Audio electrónico
 
 * Señal eléctrica "análoga" a la acústica: **Señal analógica**
