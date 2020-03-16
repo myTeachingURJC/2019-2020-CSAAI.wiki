@@ -13,6 +13,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Audio físico](#audio-f%C3%ADsico)
   * [Atenuación](#atenuaci%C3%B3n)  
+  * [Cambio de medio](#cambio-de-medio)  
 * [Audio electrónico](#audio-electr%C3%B3nico)
 * [Electrónica analógica](#electr%C3%B3nica-anal%C3%B3gica)
 * [Niveles](#niveles)
