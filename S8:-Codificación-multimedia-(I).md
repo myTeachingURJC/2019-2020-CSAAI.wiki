@@ -88,7 +88,14 @@ Fijaros en un efecto muy importante de esto. Si la **forma de onda transporta in
 
 ## Audio electrónico
 
-* Cómo podemos llevar una señal de audio físico a un sitio lejano? Cómo llevamos ese movimiento de las moléculas de aire a otro sitio?
+¿Cómo podemos llevar una señal de **audio físico** a un sitio lejano? ¿Cómo llevamos ese movimiento de las moléculas de aire a otro sitio? Una solución podría ser poner un **altavoz ENORME**, que transmita a las moléculas muchísima energía 😂😂😂 
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-09.png)
+
+No parece una opción muy seria
+
+La solución es crear una **señal análoga** a la físca, pero en otro medio. Una señal que tenga la **misma forma de onda**, pero que represente otra magnitud que no sea la presión. ¿Qué tal **voltaje**?
+
 * Señal eléctrica "análoga" a la acústica: **Señal analógica**
 * Micrófono: transductor (piezo-eléctrico). Convierte la presión en voltaje
 * Señal acústica --> Señal eléctrica (voltaje) --> Señal eléctrica (corriente) --> ¡Los electrones vibran igual que las moléculas del aire!
