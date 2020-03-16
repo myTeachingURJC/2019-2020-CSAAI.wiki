@@ -74,8 +74,10 @@ Seguimos con el ejemplo de la **señal acústica** producida al **hablar**. Cuan
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-06.png)
 
+Estas formas, en realidad, las podemos descomponer como **combinaciones lineales de tonos**. Sabemos que cada tono **mantiene su forma**, sólo sufre atenuación. Para calcular la forma final podeos basarnos en los **tonos indiviuales**, que conocemos sus propiedades y luego sumarlos para **recomponer la señal final**. La nueva forma obtenida, ¿es igual a la original pero atenuada?
 
-Estas formas, en realidad, las podemos descomponer como **combinaciones lineales de tonos**
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-07.png)
+
 
 TODO
 
