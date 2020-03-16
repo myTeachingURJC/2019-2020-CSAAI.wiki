@@ -41,6 +41,12 @@ Si medimos lo que se mueve una **molécula** (su vibración) con respecto al **t
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-02.png)
 
+### Atenuación
+
+Una **propiedad** muy importante del sonido es que **la frecuencia sólo depende de la fuente**. Esto significa que si emitimos un **tono puro** de **frecuencia f**, esta frecuencia se propagará tal cual. No aparecerán nuevas componentes de frecuencia, ni esta frecuencia se verá alterada por ningún fenómeno naturales.
+
+Si **medimos el movimiento** de las moléculas a diferentes **distancias**, sí apreciaremos una **atenuación**: la forma de la onda se va haciendo cada vez **más pequeña**, pero la **frecuencia permanece inalterable**: NO CAMBIA
+
 TODO
 
 * **Atenuación**
