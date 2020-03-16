@@ -78,6 +78,10 @@ Estas formas, en realidad, las podemos descomponer como **combinaciones lineales
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-07.png)
 
+Desafortunadamente la respuest es **NO**. Aunque existe un caso en el que sí que se cumple: **¿Cómo conseguimos que la forma de la onda original se mantenga?** Esto ocurre si los **tonos** que componen la onda sufren **la misma atenucación** al propargarse
+
+Cuando la **forma de la onda cambia**, decimos que hay **distorsión**. Y se produce porque las **atenuaciones son diferentes** para las frecuencias que componen la forma original. Unas frecuencias **se atenúan más** que otras, para la misma distancia
+
 
 TODO
 
