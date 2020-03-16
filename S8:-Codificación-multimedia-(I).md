@@ -33,7 +33,7 @@ En esa sesión se muestra una **panorámica general** del mundo **multimedia**, 
 
 Las **señales acústicas** son **ondas de presión** que se propagan por el aire. Las moléculas del aire vibran perpendicularmente a la propagación de la onda
 
-Cuando hablamos, nuestras **cuerdas vocales** se ponen a **vibrar**. Golpean a las **moléculas de aire** y estas a su vez a otras, por lo que el sonido se va propagando
+Cuando hablamos, nuestras **cuerdas vocales** se ponen a **vibrar**. Golpean a las **moléculas de aire** y estas a su vez a otras, por lo que el sonido se va **propagando**
 
 (* Dibujo *)
 
