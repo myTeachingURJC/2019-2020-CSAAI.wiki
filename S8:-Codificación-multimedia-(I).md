@@ -37,7 +37,7 @@ Cuando hablamos, nuestras **cuerdas vocales** se ponen a **vibrar**. Golpean a l
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-01.png)
 
-Si medimos lo que se mueve una molécula (su vibración) con respecto al tiempo, obtenemos una gráfica que nos determina la forma de la onda
+Si medimos lo que se mueve una **molécula** (su vibración) con respecto al **tiempo**, obtenemos una gráfica que tiene una determinada **forma**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-02.png)
 
