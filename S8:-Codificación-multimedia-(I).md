@@ -100,6 +100,8 @@ Eso es precisamente lo que hace un **micrófono**: Es un **transductor piezo-ele
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-10.png)
 
+Esta nueva señal que aparece en el cable, que es **análoga** a la señal de sonido, se denomina **señal analógica**. Y como es una señal que representa audio, se denomina **audio analógico**
+
 (TODO)
 
 Las vibraciones de las moléculas se transmite a los electrones. ¡Los electrones vibran de manera análoga a como lo hacen las moléculas de aire?
