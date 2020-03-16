@@ -45,7 +45,11 @@ Si medimos lo que se mueve una **molécula** (su vibración) con respecto al **t
 
 Una **propiedad** muy importante del sonido es que **la frecuencia sólo depende de la fuente**. Esto significa que si emitimos un **tono puro** de **frecuencia f**, esta frecuencia se propagará tal cual. No aparecerán nuevas componentes de frecuencia, ni esta frecuencia se verá alterada por **ningún fenómeno natural**
 
-Si **medimos el movimiento** de las moléculas a diferentes **distancias**, sí apreciaremos una **atenuación**: la forma de la onda se va haciendo cada vez **más pequeña**, pero la **frecuencia permanece inalterable**: NO CAMBIA
+Si **medimos el movimiento** de las moléculas a diferentes **distancias**, sí apreciaremos una **atenuación**: la **forma de la onda** se va haciendo cada vez **más pequeña**, pero la **frecuencia permanece inalterable**: NO CAMBIA
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-03.png)
+
+La **forma de onda** que veríamos sería exactamente la misma que la original, pero más pequeña. La frecuencia sería exactamente **f**, que es la de la fuente
 
 TODO
 
