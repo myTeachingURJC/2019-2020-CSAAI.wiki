@@ -25,6 +25,61 @@ Todas las **teclas** que se aprietan en la ventana del navegador se pueden detec
 
 Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suleta. Así, para que se ejecute un **función de retrollamada** al apretarse una tecla cambiamos el manejador **window.onkeydown**
 
+### Ejemplo 1: Detectando una tecla
+
+En este ejemplo se **cambia el color del fondo** de la página cada vez que se aprieta la **tecla ESPACIO**. El color se modifica al cambiar la activación de la **clase color** 
+
+* Fichero **teclas-01.html:**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Teclas 01</title>
+    <script src="teclas-01.js" defer></script>
+    <link rel="stylesheet" href="teclas-01.css">
+  </head>
+  <body>
+    <p>Pulsa la tecla ESPACIO</p>
+  </body>
+</html>
+```
+
+* Fichero **teclas-01.css**:
+
+```css
+/*
+   Clase color. Cambiar el color
+   del fondo
+*/
+.color {
+  background: lightblue;
+}
+```
+
+* Fichero **teclas-01.js**:
+
+```js
+console.log("Ejecutando JS...");
+
+//-- Acceder al cuerpo del documento HTML
+//-- Es el primer elemento, porque sólo hay un cuerpo
+body = document.getElementsByTagName('body')[0]
+
+//-- Funcion de retrollamada de tecla pulsada
+window.onkeydown = (e) => {
+  
+  //-- Comprobar si la tecla es un espacio
+  if (e.key == ' ') {
+
+    //-- Cambiar la activación de la clase color
+    body.classList.toggle("color");
+  }
+}
+```
+
+
 TODO
 
 ## Ejercicios
