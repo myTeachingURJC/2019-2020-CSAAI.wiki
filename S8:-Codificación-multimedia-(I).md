@@ -235,15 +235,11 @@ En **ciencia** y en **ingeniería** dividimos el conocimiento por **niveles**. E
 
 # El rincón Friki
 
-Componentes web que usan la API **WebSerial**, en los que estoy trabajando
+Nuevo componente para controlar circuitos digitales: un switch
 
-* [Panel con un LED](https://fpgawars.github.io/LOVE-FPGA/Web-panels/01-One-LED/panel.html). Conexión directa a la FPGA (Alhambra II) ([Panel-test.ice](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/01-One-LED/Panel-test.ice))
-* [Panel con un Ojo pequeño](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-EYE/panel.html)
+Este panel no necesita conexión harware, es para probar
 
-Estos paneles son de prueba, no necesitan conexión hardware:
-
-* [Ojo y botón](https://fpgawars.github.io/LOVE-FPGA/Web-components/Eye/eye.html)
-* [Dos leds](https://fpgawars.github.io/LOVE-FPGA/Web-components/Led/led.html)  
+* [Panel con LED y Switch](https://fpgawars.github.io/LOVE-FPGA/Web-components/Switch/switch.html)
 
 # Autor
 
