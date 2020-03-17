@@ -17,6 +17,7 @@
   * [Distorsión](#distorsi%C3%B3n)  
 * [Audio electrónico](#audio-electr%C3%B3nico)
 * [Electrónica analógica](#electr%C3%B3nica-anal%C3%B3gica)
+  * [Señales analógicas e información](#se%C3%B1ales-anal%C3%B3gicas-e-informaci%C3%B3n)  
 * [Niveles](#niveles)
 * [Audio digital](#audio-digital)
 * [Electrónica digital](#electr%C3%B3nica-digital)
