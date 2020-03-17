@@ -112,13 +112,15 @@ La **señal acústica** se ha convertido en una **señal de voltaje**. Al coloca
 
 Los **científicos** (físicos) descubren las "reglas" de cómo se comportan los electrones, y el **ingeniero** las usa para **domar los electrones**, y lograr que se mueven de la forma que el ingeniero nececita
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-12.png)
-
 Como ejemplo para ilustrar estas ideas vamos a usar un **circuito** muy sencillo: **encender** un **diodo LED**. Si conectamos un LED directamente a una fuente de alimentación (a una pila), se cierra el circuito y empieza a circular una **cantidad ENORME** de corriente. Tanta que al cabo de pocos segundos el LED se destruye
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-12.png)
 
 ¿Cómo lograr que el LED se encienda sin que se rompa? Hay que **domar los electrones**, para hacer que circulen menos. Esto lo logramos colocando una **resistencia en serie**. Este proceso de regular la corriente se denomina **polarizar** un LED
 
-En este caso, la misión del i**ngeniero domador** es encontrar el **valor óptimo** de la **resistencia** que optimiza la solución. Si colocamos una resistencia pequeña, el LED luce más, pero también consume más. Si colocamos una resistencia mayor, el LED luce menos, y además consume menos
+En este caso, la misión del **ingeniero domador** es encontrar el **valor óptimo** de la **resistencia** que optimiza la solución. Si colocamos una resistencia pequeña, el LED luce más, pero también consume más. Si colocamos una resistencia mayor, el LED luce menos, y además consume menos
+
+Gracias a la **electrónica analógica** tenemos una capacidad enorme para **captar**, **manipular**, **almacenar**, **transportar** y **reconstruir** la señal de **Audio**. Ahora sí que podemos llevar el audio a lugares lejanos sin tener que usar un altavoz enorme 😂
 
 (Dibujo electrónica analógica)
 
