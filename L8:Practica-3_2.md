@@ -19,6 +19,14 @@
 
 TODO
 
+## Manejando las teclas
+
+Todas las **teclas** que se aprietan en la ventana del navegador se pueden detectar desde nuestros programas en javascript accediendo al objeto **window**
+
+Hay dos eventos relacionados con las teclas: **keydown**, cuando se aprieta la tecla y **keyup** cuando se suleta. Así, para que se ejecute un **función de retrollamada** al apretarse una tecla cambiamos el manejador **window.onkeydown**
+
+TODO
+
 ## Ejercicios
 
 En la próxima clase de prácticas seguiremos avanzando, de forma tutorizada. **Organizaremos** mejor el código y aprenderemos a **usar las teclas**. Te propongo los siguientes **ejercicios** para que **experimentes** por tu cuenta
