@@ -12,7 +12,7 @@
 [S5: Javascript II](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S5:-Javascript-II)   
 [S6: HTML. Audio y vídeo](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S6:-HTML:-audio-y-v%C3%ADdeo)  
 [S7: Protocolo HTTP](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S7:-Protocolo-HTTP)  
-[S8: Codificación Multimedia]  
+[S8: Codificación Multimedia](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia-(I))  
 [S9: Codificación Multimedia (II)]  
 [S10: Comunicac. Multimedia (I)]  
 [S11: Comunicac. Multimedia (II)]  
