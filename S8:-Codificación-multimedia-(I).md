@@ -164,7 +164,7 @@ Y estos **cambios** en la forma de la onda **son inevitables**. Los dos más imp
 * **El ruido**: Los electrones no son entes estáticos, sino que vibran. Y esta vibración cambia con la temperatura. Los electrones que transportan la señal analógica vibran por esta señal, pero le suman su **propia vibración**: La señal analógica ya no es exactamente igual, sino que incorpora este ruido
 * **Amplificación del ruido**: El ruido se combina con la señal analógica y forma parte de ella. Ya no los podemos separar. Por tanto, al amplificarla, también se amplifica este ruido
 
-La pregunta entonces es... **¿Existe una forma mejor de transportar y almacenar las señales que nos garantice que no se van degradando?**. !SI¡ ¡EL AUDIO DIGITAL! 🙂
+La pregunta entonces es... **¿Existe una forma mejor de transportar y almacenar las señales que nos garantice que no se van degradando?**. ¡SI! ¡EL AUDIO DIGITAL! 🙂
 
 ## Niveles
 
