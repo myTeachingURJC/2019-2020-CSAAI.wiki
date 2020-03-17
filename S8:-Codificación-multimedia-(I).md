@@ -190,7 +190,9 @@ En **ciencia** y en **ingeniería** dividimos el conocimiento por **niveles**. E
 * Problema de los sistemas analógicos. Información asociada a la forma de la onda. Se degrada
 * Conversión a números
 * Garantizado por las matemáticas: Teorema de Nyquist
-* (Dibujo)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/digital-01.png)
+
 * Señal digital: Números. Estamos en el reino de los números. ¡Matemáticas!
 * No hay degradación por copia
 * Información en números
