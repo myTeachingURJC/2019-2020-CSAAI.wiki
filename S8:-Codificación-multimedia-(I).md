@@ -168,6 +168,8 @@ La pregunta entonces es... **¿Existe una forma mejor de transportar y almacenar
 
 ## Niveles
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/niveles-01.png)
+
 * En ciencia/Ingeniería dividimos los problemas en niveles
 * Átomos
 * Materiales. Uniendo átomos se obtienen materiales. Física del estado sólido (Ej. Si. Cristales de Silicio)
