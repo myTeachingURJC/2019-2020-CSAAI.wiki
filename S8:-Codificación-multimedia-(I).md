@@ -142,6 +142,15 @@ La señal analógica se puede **almacenar** en sisteas de **almacenamiento magn�
 
 La señal analógica se **transmite** hacia un **lugar lejano**, usando un **medio de transmisión**, que pueden ser **ondas electromagnéticas** que se propagan por el vacío o señales eléctricas por un cable. Para hacer esto la señal analógica hay que modificarla y transformarla
 
+* **Recepción**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-14.png)
+
+La señal se **recibe** en la otra parte del mundo, a través de un **receptor**. Lo que se obtiene es una señal igual a la enviada, aunque puede estar más atenuada o amplificada
+
+* **Reconstrucción**:
+
+Finalmente, la señal se convierte nuevamente a una **señal acústica** a través de un **altavoz**. Los electrones que vibran de forma análoga a las moléculas de aire siguiendo la forma de la onda original, pasan por un **electroimán** que genera un campo magnético que hace a su vez **vibrar una membrana** que **golpea** las **moleculas de aire**, transmitiéndoles el **patrón original de movimiento**, y por tanto nuestro oído humano escucha el mismo sonido (o al menos, algo muy parecido)
 
 TODO
 
