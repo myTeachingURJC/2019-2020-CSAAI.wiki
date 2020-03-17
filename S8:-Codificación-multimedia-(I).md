@@ -155,7 +155,14 @@ Finalmente, la señal se convierte nuevamente a una **señal acústica** a trav�
 
 ### Señales analógicas e información
 
+La **información** que contienen estas señales analógicas es el **patrón de movimiento** de las moléculas de aire que representa un sonido que nosotros entendemos: una palabra, una frase, etc... Es decir, que **la información está ligada a la forma de la onda**
 
+¿Y qué ocurre si esta forma de la onda cambia? Pues que perdemos información o perdemos calidad. Una palabra dejaremos de entenderla si su forma de onda cambia mucho
+
+Y estos **cambios** en la forma de la onda **son inevitables**. Los dos más importantes son:
+* **La distorsión**: las diferentes frecuencias de la señal sufren diferentes atenuaciones. Este efecto se va acumulando
+* **El ruido**: Los electrones no son entes estáticos, sino que vibran. Y esta vibración cambia con la temperatura. Los electrones que transportan la señal analógica vibran por esta señal, pero le suman su **propia vibración**: La señal analógica ya no es exactamente igual, sino que incorpora este ruido
+* **Amplificación del ruido**: El ruido se combina con la señal analógica y forma parte de ella. Ya no los podemos separar. Por tanto, al amplificarla, también se amplifica este ruido
 
 TODO
 
