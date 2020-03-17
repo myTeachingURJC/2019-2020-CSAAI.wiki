@@ -82,9 +82,9 @@ window.onkeydown = (e) => {
 ```
 Observa cómo para acceder al **cuerpo** estamos usando el método **getElementsByTagName()**. Devuelve un array con **todos los elementos del DOM** cuya etiqueta es el nombre pasado como argumento. También lo podríamos haber hecho como hasta ahora: identificando el cuerpo y llamando a getElementsById()
 
-En esta **animación** se muestra en funcionamiento
+En esta **animación** se muestra en funcionamiento. Al apretar la tecla ESPACIO cambia de color el fondo, entre blanco y azul claro
 
-
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-01.gif)
 
 TODO
 
