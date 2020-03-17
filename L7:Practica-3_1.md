@@ -999,7 +999,7 @@ En la próxima clase de prácticas seguiremos avanzando, de forma tutorizada. **
 
 * **Modifica** la última versión del pong para que la bola **rebote** también en la **pared izquierda**, de forma que quede todo el rato rebotando entre ambas paredes
 * **Amplia** la versión anterior para que la bola se mueve también con velocidad en el eje de la y. Ahora la bola seguirá una trayectoria diagonal. Haz que rebote en las paredes superiores e inferiores. La bola quedará atrapada en el recinto
-* Las raquetas no se mueven todavía pero.... ¿podrías hacer que la bola rebose al entrar en contacto con alguna de ellas? Piensa cómo hacerlo
+* Las raquetas no se mueven todavía pero.... ¿podrías hacer que la bola rebote al entrar en contacto con alguna de ellas? Piensa cómo hacerlo
 * Investiga cómo podrías añadir un sonido que se reproduzca cada vez que haya un choque contra alguno de los objetos
 
 # Autor
