@@ -168,9 +168,13 @@ La pregunta entonces es... **¿Existe una forma mejor de transportar y almacenar
 
 ## Niveles
 
+Antes de abordar el Audio digital, vamos a hacer un viaje por los diferentes **niveles** de la tecnología actual: **Del átomo al software**
+
+En **ciencia** y en **ingeniería** dividimos el conocimiento por **niveles**. El modelo es como el que ya conocéis de las **capas de red**. En cada capa se introduce una **abstracción**, y permite abordar nuevos problemas sin tener que conocer los detalles de los **niveles inferiores**
+
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/niveles-01.png)
 
-* En ciencia/Ingeniería dividimos los problemas en niveles
+
 * Átomos
 * Materiales. Uniendo átomos se obtienen materiales. Física del estado sólido (Ej. Si. Cristales de Silicio)
   * Cristales de Si: No conductores. e- están fijados. No se pueden mover. No hay corriente. No se pueden domar
