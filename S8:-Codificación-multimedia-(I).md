@@ -122,7 +122,28 @@ En este caso, la misión del **ingeniero domador** es encontrar el **valor ópti
 
 Gracias a la **electrónica analógica** tenemos una capacidad enorme para **captar**, **manipular**, **almacenar**, **transportar** y **reconstruir** la señal de **Audio**. Ahora sí que podemos llevar el audio a lugares lejanos sin tener que usar un altavoz enorme 😂
 
-(Dibujo electrónica analógica)
+Esta figura resume el **proceso de transmisión**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S08/audio-13.png)
+
+* **Captura**:
+
+Al **hablar** se genera la **señal acústica** (física) que tiene una **forma de onda** determinada. El **micrófono** la convierte a una señal de **electrónica analógica**, de manera que aparece una **señal eléctrica** "análoga" a la acústica: tiene su misma forma, pero ahora son los electrones los que **vibran** en vez de las moléculas. O dicho de otra forma, los electrones vibran de **manera análoga** a las moléculas del aire
+
+* **Manipulación**:
+
+La señal analógica se puede **modificar**. Por ejemplo para **amplificarla**. La salidas de los micrófonos es una señal electrónica muy pequeña. Hay que amplificarla para poder tratarse en los sistemas siguientes
+
+* **Almacenamiento**:
+
+La señal analógica se puede **almacenar** en sisteas de **almacenamiento magnéticos**: Se convierte a una **señal magnética**, que es análoga a la eléctrica. Y también se puede **leer**: es el paso inverso. Convertir la señal magnética otra vez en señal eléctrica
+
+* **Transmisión**:
+
+La señal analógica se **transmite** hacia un **lugar lejano**, usando un **medio de transmisión**, que pueden ser **ondas electromagnéticas** que se propagan por el vacío o señales eléctricas por un cable. Para hacer esto la señal analógica hay que modificarla y transformarla
+
+
+TODO
 
 ## Niveles
 
