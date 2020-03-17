@@ -152,6 +152,10 @@ La señal se **recibe** en la otra parte del mundo, a través de un **receptor**
 
 Finalmente, la señal se convierte nuevamente a una **señal acústica** a través de un **altavoz**. Los electrones que vibran de forma análoga a las moléculas de aire siguiendo la forma de la onda original, pasan por un **electroimán** que genera un campo magnético que hace a su vez **vibrar una membrana** que **golpea** las **moleculas de aire**, transmitiéndoles el **patrón original de movimiento**, y por tanto nuestro oído humano escucha el mismo sonido (o al menos, algo muy parecido)
 
+### Señales analógicas e información
+
+
+
 TODO
 
 ## Niveles
