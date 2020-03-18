@@ -99,6 +99,41 @@ En este **ejemplo** se muestra en un párrafo la información de la tecla pulsad
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-02.gif)
 
+* Fichero **teclas-02.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Teclas 2</title>
+    <script src="teclas-02.js" defer></script>
+  </head>
+  <body>
+    <p>Pulsa una tecla</p>
+    <p id="display"></p>
+  </body>
+</html>
+```
+
+* Fichero: **teclas-02.js**
+
+```js
+console.log("Ejecutando JS...");
+
+const display = document.getElementById("display");
+
+//-- Tecla pulsada: Mostrar su información
+window.onkeydown = (e)=> {
+  display.innerHTML = `Tecla: ${e.key}. Código: ${e.keyCode}`
+}
+
+//-- Tecla liberada: Borrar el párrafo
+window.onkeyup = (e) => {
+  display.innerHTML = ""
+}
+```
+
 TODO
 
 ## Ejercicios
