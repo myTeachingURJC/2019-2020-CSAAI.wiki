@@ -133,6 +133,11 @@ window.onkeyup = (e) => {
   display.innerHTML = ""
 }
 ```
+### Pong: Haciendo el saque con la tecla ESPACIO
+
+Partimos de la **última versión** del PONG que teníamos en la sesión anterior. Sustituiremos el **botón de saque** por la **tecla ESPACIO**. Al apretarla, la bola comenzará a moverse. Así es como nos queda:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/pong-01.gif)
 
 TODO
 
