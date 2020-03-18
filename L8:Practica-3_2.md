@@ -90,6 +90,8 @@ En esta **animación** se muestra en funcionamiento. Al apretar la tecla ESPACIO
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-01.gif)
 
+### Ejemplo 2: Detectando pulsaciones y liberaciones de teclas
+
 TODO
 
 ## Ejercicios
