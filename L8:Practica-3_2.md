@@ -296,7 +296,67 @@ Vamos a implementar el **movimiento de la raqueta izquierda**. Usaremos por ejem
 
 En esta **animación** se muestra el resultado final y después comentamos el código 
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/pong-02.gif)
 
+**No se detectan** todavía los **impactos** entre la raqueta y la bola, por eso la bola atraviesa la raqueta
+
+Para implementar la raqueta, seguimos el mismo procedimiento que la bola. Necesitamos crear **variables** para contener sus **coordenadas x,y** y otra para su **velocidad**. La raqueta al menos tendrá **tres velocidades**: hacia arriba (negativa), hacia abajo (positiva) y cero (parada) 
+
+```js
+//-- Variables para la raqueta izquierda
+let raqI_x = 50;
+let raqI_y = 100;
+let raqI_v = 0;  //-- Velocidad
+```
+
+Dentro de la **función draw()**, ahora ya no dibujamos la raqueta en una posición constante, sino en la determianda por sus **variables de coordenada**: raqI_x y raqI_y
+
+```js
+//...
+//-- Raqueta izquierda
+  ctx.rect(raqI_x, raqI_y, 10, 40);
+//...
+```
+
+En la **función aminacion()** actualizamos la posición de la raqueta en función de su **velocidad**. Si la velociad es cero, su coordenada y No variará
+
+```js
+//-- Actualizar la raqueta con la velocidad actual
+  raqI_y += raqI_v;
+```
+
+En la función de retrollamada **onkeydown()** implementamos el movimiento con las teclas "a" y "q". Para que la raqueta se mueva sólo hay que darle su **velocidad**. Si es positiva irá hacia abajo y si es negativa hacia arriba
+
+```js
+//-- Retrollamada de las teclas
+window.onkeydown = (e) => {
+
+  switch (e.key) {
+    case "a":
+      raqI_v = 3;
+      break;
+    case "q":
+      raqI_v = -3;
+      break;
+    case " ":
+      bola_x = 50;
+      bola_vx = 6;
+    default:
+  }
+}
+```
+
+Y por último, cuando alguna de sus teclas, 'a' o 'q' se **deje de pulsar**, habrá que hacer que la raqueta se **pare**, dándole la **velocidad cero**. Eso lo implementamos en la función de retrollamada **window.onkeyup**
+
+```js
+//-- Retrollamada de la liberacion de teclas
+window.onkeyup = (e) => {
+  if (e.key == "a" || e.key == "q"){
+    //-- Quitar velocidad de la raqueta
+    raqI_v = 0;
+  }
+}
+```
 
 TODO
 * Reproducción de sonido en el saque
