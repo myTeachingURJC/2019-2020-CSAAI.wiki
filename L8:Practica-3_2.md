@@ -93,6 +93,12 @@ En esta **animación** se muestra en funcionamiento. Al apretar la tecla ESPACIO
 
 ### Ejemplo 2: Detectando pulsaciones y liberaciones de teclas
 
+Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a través de las propiedades **e.key** y **e.KeyCode**. Además de detectar cuándo se ha **pulsado una tecla**, también podemos detectar cuándo se **ha liberado**. Esto nos será muy útil para un mejor control de las raqueas del pong
+
+En este **ejemplo** se muestra en un párrafo la información de la tecla pulsada: su nombre y su código, y se elimina en cuanto se libera. Este es su **funcionamiento**:
+
+
+
 TODO
 
 ## Ejercicios
