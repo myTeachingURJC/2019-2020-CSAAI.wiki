@@ -97,7 +97,7 @@ Las **teclas** tienen asignado un **nombre** y un **código**, accesibles a trav
 
 En este **ejemplo** se muestra en un párrafo la información de la tecla pulsada: su nombre y su código, y se elimina en cuanto se libera. Este es su **funcionamiento**:
 
-
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/teclas-02.gif)
 
 TODO
 
