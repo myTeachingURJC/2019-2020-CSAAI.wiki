@@ -289,6 +289,7 @@ window.onkeydown = (e) => {
 }
 ```
 
+## Movimiento de la raqueta con las teclas
 
 
 TODO
