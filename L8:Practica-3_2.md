@@ -82,7 +82,9 @@ window.onkeydown = (e) => {
 ```
 Observa cómo para acceder al **cuerpo** estamos usando el método **getElementsByTagName()**. Devuelve un array con **todos los elementos del DOM** cuya etiqueta es el nombre pasado como argumento. También lo podríamos haber hecho como hasta ahora: identificando el cuerpo y llamando a getElementsById()
 
-Fíjate también en el método **classList.toggle("color")** aplicado sobre body. La primera vez que se llama, añade el **elemento body** a la **clase css "color"**, por lo que el navegador le aplica las propiedades de esa clase: pone el **fondo azul**. La siguiente vez que se llame hace lo contrario: saca a body de la clase color, y el navegador aplica el estilo por defecto, que es sin color de fondo
+La tecla pulsada se detecta comprobando el valor de la propiedad **e.key**. Si es igual a un espacio ' ' entonces cambiamos el color
+
+Fíjate en el método **classList.toggle("color")** aplicado sobre body. La primera vez que se llama, añade el **elemento body** a la **clase css "color"**, por lo que el navegador le aplica las propiedades de esa clase: pone el **fondo azul**. La siguiente vez que se llame hace lo contrario: saca a body de la clase color, y el navegador aplica el estilo por defecto, que es sin color de fondo
 
 En esta **animación** se muestra en funcionamiento. Al apretar la tecla ESPACIO cambia de color el fondo, entre blanco y azul claro
 
