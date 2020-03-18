@@ -292,10 +292,14 @@ window.onkeydown = (e) => {
 
 ## Movimiento de la raqueta con las teclas
 
+Vamos a implementar el **movimiento de la raqueta izquierda**. Usaremos por ejemplo las **teclas 'q'** para ir hacia **arriba** y **'a'** para **bajar**. Cuando no hay ninguna tecla pulsada, la raqueta estará **parada**
+
+En esta **animación** se muestra el resultado final y después comentamos el código 
+
+
 
 TODO
 * Reproducción de sonido en el saque
-* Movimiento de la raqueta izquierda con las teclas
 * Reorganizando el código: bola y raqueta a objetos
 * Rebote en la raqueta: frontón!
 * Más sonidos
