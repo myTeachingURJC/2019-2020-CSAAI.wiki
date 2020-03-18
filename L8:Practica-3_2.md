@@ -11,6 +11,7 @@
 
 * [Manejando las teclas](#manejando-las-teclas)  
   * [Ejemplo 1: Detectando una tecla](#ejemplo-1-detectando-una-tecla)  
+  * [Ejemplo 2: Detectando pulsaciones y liberaciones de teclas](#ejemplo-2-detectando-pulsaciones-y-liberaciones-de-teclas)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
