@@ -141,6 +141,13 @@ Partimos de la **última versión** del PONG que teníamos en la sesión anterio
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/pong-01.gif)
 
 TODO
+* Reproducción de sonido en el saque
+* Movimiento de la raqueta izquierda con las teclas
+* Reorganizando el código: bola y raqueta a objetos
+* Rebote en la raqueta: frontón!
+* Más sonidos
+* Raqueta a clases
+
 
 ## Ejercicios
 
