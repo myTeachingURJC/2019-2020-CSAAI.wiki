@@ -1344,6 +1344,8 @@ window.onkeyup = (e) => {
   }
 }
 ```
+### La clase Raqueta
+
 
 
 TODO
