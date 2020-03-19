@@ -794,6 +794,7 @@ window.onkeyup = (e) => {
 
 ### Separar en funciones específicas para cada objeto
 
+Además de las propiedades, cada objeto realiza acciones. Estas acciones las codificamos explícitamente en funciones de ese objeto. Así, en la bola, se pueden realizar las siguientes acciones: Dibujar la bola, actualizar su posición, inicializarla...
 
 TODO
 
