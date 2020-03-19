@@ -1345,9 +1345,10 @@ window.onkeyup = (e) => {
   }
 }
 ```
+
 ### La clase Raqueta
 
-
+Lo mismo que hemos hecho con la bola, lo hacemos con la **raqueta**: lo agrupamos todo en la **clase Raqueta**, y creamos **objetos de tipo raqueta**. Esto nos permitirá crear fácilmente las **dos raquetas**, izquierda y derecha
 
 TODO
 
