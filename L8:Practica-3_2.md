@@ -557,7 +557,9 @@ Lo que hemos hecho hasta ahora es un **borrador de código**, que nos ha permiti
 
 Vamos a ir **reorganizando** el código, paso a paso
 
-### Agrupar propiedades y funciones de cada objeto
+### Agrupar las propiedades de cada objeto
+
+Lo primero es **localizar los objetos principales** de nuestro código. En el caso de pong es muy fácil. Hay dos objetos muy claros: la **bola** y las **raquetas**
 
 
 
