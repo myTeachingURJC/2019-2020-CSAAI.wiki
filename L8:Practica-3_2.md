@@ -1174,6 +1174,8 @@ Desde el **fichero HTML** cargamos primero el fichero que define la **clase Bola
 
 Y el **programa principal** del pong nos queda ahora así:
 
+* Fichero **pong-16.js**:
+
 ```js
 console.log("Ejecutando JS...");
 
