@@ -364,33 +364,14 @@ Cuando la **bola** alcance **la raqueta**, deberá **cambiar de signo** su veloc
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/pong-03.gif)
 
-Para **implementar el rebote** hay que añadir la **condición de colisión** entre la bola y la raqueta en la función de **animacion()**. La condición se evalúa de manera independiente para el eje horizontal y para el vertical. Se podría enunciar así: si hay **colisión  en el eje horizontal** (x) Y también en el **eje vertical** (y), entonces que rebote la bola
-
-A su vez, en el **eje horizontal** habrá colisión si la bola se encuentra **dentro de la raqueta**. Como tiene una anchura de **10 píxeles**, esta condición la enunciamos así: la **posición x** de la **bola** está en el intervalo **[raqI_x, raq_x +10]**, donde raqI_x es la posición x de la raqueta
-
-Para el **eje vertical**, hay que comprobar que la coordenada y de la bola (bola_y) esté en el intervalo [raqI_y, raqI_y +40], ya que la raqueta tiene 40 píxeles de altura
-
-La primera versión de la **condición de colisión** sería esta:
-
-```js
-//-- Comprobar si hay colisión con la raqueta izquierda
-  if (bola_x >= raqI_x && bola_x <=(raqI_x+10) &&
-      bola_y >= raqI_y && bola_y <=(raqI_y+40)) {
-
-    //-- En ese caso que rebote la bola
-    bola_vx = bola_vx * -1;
-  }
-```
-
-
-
+Para **implementar el rebote** hay que añadir la **condición de colisión** entre la bola y la raqueta en la función de **animacion()**. La condición se evalúa de manera independiente para el eje horizontal y para el vertical: 
 
 TODO
-
+* Reproducción de sonido en el saque
 * Reorganizando el código: bola y raqueta a objetos
+* Rebote en la raqueta: frontón!
 * Más sonidos
 * Raqueta a clases
-* Reproducción de sonido en el saque
 
 
 ## Ejercicios
