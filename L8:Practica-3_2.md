@@ -365,7 +365,9 @@ Cuando la **bola** alcance **la raqueta**, deberá **cambiar de signo** su veloc
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L08/pong-03.gif)
 
-Para **implementar el rebote** hay que añadir la **condición de colisión** entre la bola y la raqueta en la función de **animacion()**. La condición se evalúa de manera independiente para el eje horizontal y para el vertical: 
+Para **implementar el rebote** hay que añadir la **condición de colisión** entre la bola y la raqueta en la función de **animacion()**. La condición se evalúa de manera independiente para el eje horizontal y para el vertical
+
+En el **eje horizontal** (x) comprobamos si la **componente x** de la bola (bola_x) está **dentro de la raqueta**, es decir, si **bola_x** pertenece al intervalo **[raqI_x, raqI_x + 10]**, ya que la anchura de la raqueta es de 10 píxeles
 
 TODO
 * Reproducción de sonido en el saque
