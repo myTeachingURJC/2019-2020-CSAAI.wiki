@@ -32,7 +32,7 @@
 
 ## Práctica 3: Videojuego retro: Pong
 [L7: P3-1. Canvas y animación](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L7:Practica-3_1)  
-[L8: Práctica 3-2]  
+[L8: Práctica 3-2](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L8:Practica-3_2)  
 [L9: Práctica 3-3]  
 
 ## Práctica 4: Vídeo
