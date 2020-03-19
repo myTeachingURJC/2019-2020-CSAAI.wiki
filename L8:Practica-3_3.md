@@ -24,17 +24,7 @@ TODO
 
 ## Ejercicios
 
-Ya tienes todos los elementos para hacer una primera **versión mínima** del pong. 
-
-* Comienza haciendo un **frontón**. Así podrás jugar por tu cuenta más fácilmente y probar los elementos de la física: coliciones, velocidades, etc...
-
-* **Transmite la velocidad de la raqueta a la bola**. Ahora mismo, cuando la bola golpea en la raqueta, cambia de signo su velocidad en el eje horizontal, pero la velocidad vertical no se ve afectada. Prueba a modificar la velocidad vertical según la velocidad a la que se mueve la raqueta. Si está parada, no se trasmite velocidad. Pero si se mueve, transmítele esa velocidad a la bola. Juega con eso
-
-* **Añade el movimiento y la colisión de la raqueta derecha**
-
-* **Añade la cuenta del tanteo**: Si la bola llega al extremo izquierdo, punto para el jugador derecho. Si la bola llega al extremo derecho, punto para el jugador izquierdo
-
-¡A por ello!
+TODO
 
 # Autor
 
