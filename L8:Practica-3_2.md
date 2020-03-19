@@ -369,6 +369,18 @@ Para **implementar el rebote** hay que añadir la **condición de colisión** en
 
 En el **eje horizontal** (x) comprobamos si la **componente x** de la bola (bola_x) está **dentro de la raqueta**, es decir, si **bola_x** pertenece al intervalo **[raqI_x, raqI_x + 10]**, ya que la anchura de la raqueta es de 10 píxeles
 
+Y lo mismo para el **eje vertical**: comprobamos que la **componente y** de la bola (bola_y) pertenezca al intervalo **[raqI_y, raqI_y + 40]**, ya que la **altura** de la raqueta es de 40 píxeles
+
+Este es el código a añadir en la función de **animación**:
+
+```js
+//-- Comprobar si hay colisión con la raqueta izquierda
+  if (bola_x >= raqI_x && bola_x <=(raqI_x+10) &&
+      bola_y >= raqI_y && bola_y <=(raqI_y+40)) {
+    bola_vx = bola_vx * -1;
+  }
+```
+
 TODO
 * Reproducción de sonido en el saque
 * Reorganizando el código: bola y raqueta a objetos
