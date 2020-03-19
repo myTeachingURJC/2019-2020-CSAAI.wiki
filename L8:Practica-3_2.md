@@ -5,7 +5,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 19 de Marzo de 2020
 * **Objetivos de la sesión**:
-  * 
+  * Lectura de eventos del teclado
+  * Movimiento de la raqueta Izquierda
+  * Reorganización del código
   
 ## Contenido
 
