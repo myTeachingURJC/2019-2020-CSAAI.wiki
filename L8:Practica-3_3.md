@@ -12,7 +12,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Añadiendo sonidos](#a%C3%B1adiendo-sonidos)  
   * [Ejemplo: Botones sonoros](#ejemplo-botones-sonoros) 
-  * []() 
+  * [Sonidos de rebote en el Pong](#sonidos-de-rebote-en-el-pong)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
