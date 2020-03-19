@@ -11,7 +11,8 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Añadiendo sonidos](#a%C3%B1adiendo-sonidos)  
-  * [Ejemplo: Botones sonoros](#ejemplo-botones-sonoros)  
+  * [Ejemplo: Botones sonoros](#ejemplo-botones-sonoros) 
+  * []() 
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
@@ -86,6 +87,8 @@ Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuv
 Lo podemos probar directamente desde el **previsualizador del Atom**. Los sonidos se escucharán también
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/sonidos-01.png)
+
+## Sonidos de rebote en el pong
 
 TODO
 
