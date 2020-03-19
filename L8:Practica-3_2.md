@@ -25,7 +25,7 @@
 
 ## Introducción
 
-TODO
+Partiremos de la última versión del pong de la sesión anterior, aunque seguramente tú ya tendrás una más actualizada. Añadiremos el **movimiento de la raqueta izquierda** con las teclas, el **rebote de la bola** y luego haremos una **primera reorganización del código**
 
 ## Manejando las teclas
 
