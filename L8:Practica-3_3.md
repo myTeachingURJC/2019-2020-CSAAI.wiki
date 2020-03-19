@@ -25,8 +25,10 @@ Partiremos de la última versión del pong de la sesión anterior. Añadiremos *
 
 Para reproducir sonidos utilizamos el **elemento Audio**. Haremos primero un ejemplo "hola mundo" sencillo y luego incluiremos sonidos en nuestro pong
 
-TODO
+### Ejemplo: Botones sonoros
 
+
+TODO
 
 ## Ejercicios
 
