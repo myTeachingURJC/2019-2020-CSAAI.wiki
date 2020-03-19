@@ -1079,6 +1079,67 @@ window.onkeyup = (e) => {
 
 Ya lo tenemos listo para poder **reutilizar** la **bola** en otros proyectos, y terminar de organizarlo. Precisamete los **objetos** se usan para **aglutinar** tanto las **propiedades** como **las acciones**. Estas últimas reciben el nombre de **métodos**. La funcionalidad es la misma, pero ahora todo está metido dentro del objeto bola, en vez de estar en funciones y variables separadas. Y ese objeto bola nos lo podemos llevar fácilmente a otros proyectos, o crear arrays bolas, para tener muchas bolas moviéndose a la vez
 
+Todo eso lo definimos con que llamamos una **Clase**. Es una **plantilla** que indica **las propiedades** y los **métodos** que tendrán los objetos de esa clase
+
+Esta clase se puede declarar dentro del mismo fichero, pero para mostrar más claramente cómo esta **nueva organización** nos permite **reutilizar los objetos**, la vamos a crear en un **fichero separado**:
+
+* Fichero: **bola.js**
+
+```js
+class Bola {
+  constructor(ctx) {
+    //-- Guardar el contexto de dibujo
+    this.ctx = ctx;
+
+    //-- Constante: Tamaño de la bola
+    this.size = 5;
+
+    //-- Contante: Posicion inicial de la bola
+    this.x_ini = 100;
+    this.y_ini = 200;
+
+    //-- Posicion generica de la bola
+    this.x = 0;
+    this.y = 0;
+
+    //-- Velocidad inicial de la bola
+    this.vx_ini = 6;
+    this.vy_ini = 3;
+
+    //-- Velocidad genérica de la bola
+    //-- Inicialmente a cero
+    this.vx = 0;
+    this.vy = 0;
+
+    //-- Inicializar
+    this.init();
+  }
+
+  draw() {
+    //----- Dibujar la Bola
+    this.ctx.beginPath();
+    this.ctx.fillStyle='white';
+
+    //-- x,y, anchura, altura
+    this.ctx.rect(this.x, this.y, this.size, this.size);
+    this.ctx.fill();
+  }
+
+  init() {
+    //-- Inicializa la bola: A su posicion inicial
+    this.x = this.x_ini;
+    this.y = this.y_ini;
+  }
+
+  update() {
+    this.x += this.vx;
+    this.y += this.vy;
+  }
+}
+```
+
+El método **constructor()** es uno especial de las clases, que se ejecuta cada vez que se **crea** un **objeto nuevo**. La palabra reservada **this** significa: este objeto. Así, **this.x**, significa: "La propiedad x de ESTE objeto". Se usa cuando estamos definiendo los objetos
+
 
 
 
