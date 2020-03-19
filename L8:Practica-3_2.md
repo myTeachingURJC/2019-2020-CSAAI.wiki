@@ -1352,6 +1352,104 @@ window.onkeyup = (e) => {
 
 Lo mismo que hemos hecho con la bola, lo hacemos con la **raqueta**: lo agrupamos todo en la **clase Raqueta**, y creamos **objetos de tipo raqueta**. Esto nos permitirá crear fácilmente las **dos raquetas**, izquierda y derecha
 
+* Fichero **raqueta.js**:
+
+```js
+//-- Objeto raqueta
+class Raqueta
+{
+  constructor(ctx) {
+
+    //-- Guardar el contexto
+    this.ctx = ctx;
+
+    //-- Constante: Tamaño de la raqueta
+    this.width = 10;
+    this.height = 40;
+
+    //-- Constante: Posicion inicial
+    this.x_ini = 50;
+    this.y_ini = 100;
+
+    //-- Constante: Velocidad
+    this.v_ini = 3;
+
+    //-- Velocidad (variable)
+    this.v = 0;
+
+    //-- Inicializar la raqueta a su posicion inicial
+    this.init();
+  }
+
+  //-- Inicializar la raqueta a su posicion original
+  init()
+  {
+    this.x = this.x_ini;
+    this.y = this.y_ini;
+  }
+
+  //-- Actualizar la posición de la raqueta
+  update()
+  {
+    this.y += this.v;
+  }
+
+  //-- Dibujar la raqueta
+  draw()
+  {
+    //------- Dibujar las raquetas
+    this.ctx.beginPath();
+    this.ctx.fillStyle='white';
+
+    //-- Raqueta izquierda
+    this.ctx.rect(this.x, this.y, this.width, this.height);
+
+    //-- Pintar!
+    this.ctx.fill();
+  }
+}
+```
+
+En nuestro **programa principal** creamos las **dos raquetas**. Como por defecto se inicializan a los mismos valores, modificamos las propiedades de la **raqueta derecha** para colocarla en la parte derecha del canvas:
+
+```js
+//-- Crear las raquetas
+const raqI = new Raqueta(ctx);
+const raqD = new Raqueta(ctx);
+
+//-- Cambiar las coordenadas de la raqueta derecha
+raqD.x_ini = 540;
+raqD.y_ini = 300;
+raqD.init();
+```
+
+En el **fichero HTML** incluimos el nuevo fichero raquetas.js:
+
+* Fichero **pong-17.html**
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="pong.css">
+    <script src="bola.js"></script>
+    <script src="raqueta.js"></script>
+    <script src="pong-17.js" defer></script>
+    <title>PONG 17</title>
+  </head>
+  <body>
+    <h1>PONG!</h1>
+    <canvas id="canvas" width="600" height = "400"></canvas>
+    <p>Pulsa ESPACIO para sacar</p>
+    <p>Teclas q y a: Mover raqueta izquierda</p>
+  </body>
+</html>
+```
+
+
+
+
 TODO
 
 
