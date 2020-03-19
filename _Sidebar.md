@@ -25,7 +25,7 @@
 [L2: P1-2. Atom y HTML](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L2:Practica-1_2)  
 [L3: P1-3. Atom y CSS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L3:Practica-1_3)   
 
-## Práctica 2: 
+## Práctica 2: Calculadora
 [L4: P2-1. Atom y JS](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L4:Practica-2_1)  
 [L5: P2-2. Mini-calc](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L5:Practica-2_2)  
 [L6: P2-3](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/%23-Sesi%C3%B3n-Laboratorio-6:-Pr%C3%A1ctica-2_3)   
