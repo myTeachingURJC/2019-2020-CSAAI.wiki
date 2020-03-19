@@ -572,12 +572,19 @@ TODO
 
 ## Ejercicios
 
-En la próxima clase de prácticas seguiremos avanzando, de forma tutorizada. **Organizaremos** mejor el código y aprenderemos a **usar las teclas**. Te propongo los siguientes **ejercicios** para que **experimentes** por tu cuenta
+Ya tienes todos los elementos para hacer una primera versión mínima del pong. 
 
-* **Modifica** la última versión del pong para que la bola **rebote** también en la **pared izquierda**, de forma que quede todo el rato rebotando entre ambas paredes
-* **Amplia** la versión anterior para que la bola se mueve también con velocidad en el eje de la y. Ahora la bola seguirá una trayectoria diagonal. Haz que rebote en las paredes superiores e inferiores. La bola quedará atrapada en el recinto
-* Las raquetas no se mueven todavía pero.... ¿podrías hacer que la bola rebote al entrar en contacto con alguna de ellas? Piensa cómo hacerlo
-* Investiga cómo podrías añadir un sonido que se reproduzca cada vez que haya un choque contra alguno de los objetos
+* Comienza haciendo un **frontón**. Así podrás jugar por tu cuenta más fácilmente y probar los elementos de la física: coliciones, velocidades, etc...
+
+* **Transmite la velocidad de la raqueta a la bola**. Ahora mismo, cuando la bola golpea en la raqueta, cambia de signo su velocidad en el eje horizontal, pero la velocidad vertical no se ve afectada. Prueba a modificar la velocidad vertical según la velocidad a la que se mueve la raqueta. Si está parada, no se trasmite velocidad. Pero si se mueve, transmítele esa velocidad a la bola. Juega con eso
+
+* **Añade el movimiento y la colisión de la raqueta derecha**
+
+* **Añade la cuenta del tanteo**: Si la bola llega al extremo izquierdo, punto para el jugador derecho. Si la bola llega al extremo derecho, punto para el jugador izquierdo
+
+
+
+¡A por ello!
 
 # Autor
 
