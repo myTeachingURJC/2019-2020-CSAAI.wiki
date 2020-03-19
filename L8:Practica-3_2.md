@@ -563,11 +563,7 @@ Vamos a ir **reorganizando** el código, paso a paso
 
 TODO
 
-* Reorganizando el código: bola y raqueta a objetos
-* Raqueta a clases
-* Reproducción de sonido en el saque
-* Más sonidos
-
+* clases
 
 
 ## Ejercicios
