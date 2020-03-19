@@ -615,6 +615,8 @@ const raqI = {
 
 El resto del código lo **modificamos** para usar los **nuevo objetos**. La funcionalidad seguirá siendo la misma que teníamos antes, pero ahora está todo más **centralizado** y **organizado**. Así, por ejemplo, si queremos cambiar las dimensiones de la raqueta, sólo hay que modificar las constantes width y height del objeto raqI  (raqI.width y raqI.height)
 
+* Fichero **pong-14.js**:
+
 ```js
 console.log("Ejecutando JS...");
 
