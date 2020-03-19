@@ -19,6 +19,10 @@
 
 Partiremos de la última versión del pong de la sesión anterior. Añadiremos **sonido** y una **máquina de estados** muy simple para controlar la **evolución del juego**
 
+## Añadiendo sonidos
+
+Para reproducir sonidos utilizamos el **elemento Audio**. Haremos primero un ejemplo "hola mundo" sencillo y luego incluiremos sonidos en nuestro pong
+
 TODO
 
 
