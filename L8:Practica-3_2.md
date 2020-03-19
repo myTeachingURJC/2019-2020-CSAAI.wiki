@@ -19,6 +19,7 @@
 * [Rebote de la bola en la raqueta](#rebote-de-la-bola-en-la-raqueta)  
 * [Organizando el código](#organizando-el-c%C3%B3digo)  
   * [Agrupar propiedades y funciones de cada objeto](#agrupar-propiedades-y-funciones-de-cada-objeto)  
+  * [Agrupar las propiedades de cada objeto](#agrupar-las-propiedades-de-cada-objeto)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
