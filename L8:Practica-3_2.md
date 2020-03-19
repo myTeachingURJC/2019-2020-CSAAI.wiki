@@ -1074,6 +1074,13 @@ window.onkeyup = (e) => {
 }
 ```
 
+### La clase Bola
+
+Ya lo tenemos listo para poder **reutilizar** la **bola** en otros proyectos, y terminar de organizarlo. Precisamete los **objetos** se usan para **aglutina**r tanto las **propiedades** como **las acciones**. Estas últimas reciben el nombre de **métodos**. La funcionalidad es la misma, pero ahora todo está metido dentro del objeto bola, en vez de estar en funciones y variables separadas. Y ese objeto bola nos lo podemos llevar fácilmente a otros proyectos, o crear arrays bolas, para tener muchas bolas moviéndose a la vez
+
+
+
+
 
 TODO
 
