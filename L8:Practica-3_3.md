@@ -28,6 +28,12 @@ Para reproducir sonidos utilizamos el **elemento Audio**. Haremos primero un eje
 
 ### Ejemplo: Botones sonoros
 
+Para probar haremos un programa con **dos botones**. Al pulsarlos, cada uno emitirá un **sonido** obtenido de un **fichero de audio** (mp3)
+
+Los **ficheros de audio **son los siguientes. Descárgarlo y colócalos en el mismo directorio donde esté el fichero html y el javascript
+
+* 
+
 
 TODO
 
