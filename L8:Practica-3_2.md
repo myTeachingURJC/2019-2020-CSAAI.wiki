@@ -572,7 +572,7 @@ TODO
 
 ## Ejercicios
 
-Ya tienes todos los elementos para hacer una primera versión mínima del pong. 
+Ya tienes todos los elementos para hacer una primera **versión mínima** del pong. 
 
 * Comienza haciendo un **frontón**. Así podrás jugar por tu cuenta más fácilmente y probar los elementos de la física: coliciones, velocidades, etc...
 
@@ -581,8 +581,6 @@ Ya tienes todos los elementos para hacer una primera versión mínima del pong.
 * **Añade el movimiento y la colisión de la raqueta derecha**
 
 * **Añade la cuenta del tanteo**: Si la bola llega al extremo izquierdo, punto para el jugador derecho. Si la bola llega al extremo derecho, punto para el jugador izquierdo
-
-
 
 ¡A por ello!
 
