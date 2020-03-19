@@ -543,6 +543,22 @@ window.onkeyup = (e) => {
 </html>
 ```
 
+## Organizando el código
+
+Lo que hemos hecho hasta ahora es un **borrador de código**, que nos ha permitido aprender y comprender mejor el problema que estamos solucionando. Pero... es un código un **mal organizado** y **poco reutilizable**. Una buena forma de saber si nuestro código **se puede mejorar**, es hacernos algunas **preguntas**:
+
+* **¿Cómo podría añadir una raqueta nueva?**. Tal y como está código ahora, básicamente habría que hacer un copy&paste de diferentes partes, y cambiar la variable raqI (raqueta izquierda) por raqD (raqueta derecha). Si tenemos que hacer copy & paste, significa que se puede **generalizar**. Lo ideal sería poder ampliarlo fácilmente, sin hacer este copy & paste
+
+* **¿Cómo podría añadir una segunda bola en movimiento?**. Lo mismo. Tal y como está ahora habría que hacer copy&paste. Esto se puede generalizar
+
+* **¿Cómo podría reutilizar la bola en otro juego?**. Habría que navegador por el código sacando partes de la bola de aquí y de allá, e integrarlas en el nuevo juego. Lo ideal sería poder usar la bola en otro juego, muy fácilmente
+
+Vamos a ir **reorganizando** el código, paso a paso
+
+### Agrupar propiedades y funciones de cada objeto
+
+
+
 TODO
 
 * Reorganizando el código: bola y raqueta a objetos
