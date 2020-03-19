@@ -560,7 +560,7 @@ Vamos a ir **reorganizando** el código, paso a paso
 
 ### Agrupar las propiedades de cada objeto
 
-Lo primero es **localizar los objetos principales** de nuestro código. En el caso de pong es muy fácil. Hay dos objetos muy claros: la **bola** y las **raquetas**
+Lo primero es **localizar los objetos principales** de nuestro código. En el caso del pong es muy fácil. Hay dos objetos muy claros: la **bola** y las **raquetas**
 
 
 
