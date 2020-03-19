@@ -11,6 +11,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Añadiendo sonidos](#a%C3%B1adiendo-sonidos)  
+  * [Ejemplo: Botones sonoros](#ejemplo-botones-sonoros)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
