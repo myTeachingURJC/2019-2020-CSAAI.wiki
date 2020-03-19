@@ -14,6 +14,7 @@
   * [Ejemplo 2: Detectando pulsaciones y liberaciones de teclas](#ejemplo-2-detectando-pulsaciones-y-liberaciones-de-teclas)  
   * [Pong: haciendo el saque con la tecla ESPACIO](#pong-haciendo-el-saque-con-la-tecla-espacio)  
 * [Movimiento de la raqueta con las teclas](#movimiento-de-la-raqueta-con-las-teclas)  
+* [Rebote de la bola en la raqueta](#rebote-de-la-bola-en-la-raqueta)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
