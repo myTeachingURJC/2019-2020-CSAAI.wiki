@@ -22,7 +22,6 @@
   * [Separar en funciones específicas para cada objeto](#separar-en-funciones-espec%C3%ADficas-para-cada-objeto) 
   * [La clase Bola](#la-clase-bola)  
   * [La clase Raqueta](#la-clase-raqueta)  
-* TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
