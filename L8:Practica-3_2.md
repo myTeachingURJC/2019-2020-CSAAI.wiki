@@ -791,6 +791,8 @@ window.onkeyup = (e) => {
 }
 ```
 
+### Separar en funciones específicas para cada objeto
+
 
 TODO
 
