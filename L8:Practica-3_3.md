@@ -17,7 +17,7 @@
 
 ## Introducción
 
-Partiremos de la última versión del pong de la sesión anterior. Añadiremos sonido y una máquina de estados muy simple para controlar la evolución del juego
+Partiremos de la última versión del pong de la sesión anterior. Añadiremos **sonido** y una **máquina de estados** muy simple para controlar la **evolución del juego**
 
 TODO
 
