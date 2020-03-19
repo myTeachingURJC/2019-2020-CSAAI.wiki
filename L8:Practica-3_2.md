@@ -358,6 +358,12 @@ window.onkeyup = (e) => {
 }
 ```
 
+## Rebote de la bola en la raqueta
+
+Cuando la **bola** alcance **la raqueta**, deberá **cambiar de signo** su velocidad de forma que saldrá disparada en la **direción opuesta**. Una vez implementado este comportamiento, **¡ya podemos jugar al frontón!**. Aunque de momento sólo en una dimensión
+
+
+
 TODO
 * Reproducción de sonido en el saque
 * Reorganizando el código: bola y raqueta a objetos
