@@ -287,6 +287,12 @@ window.onkeyup = (e) => {
 }
 ```
 
+Puedes **probar** el ejemplo desde este **enlace**, para escucharlo: [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P3/L9/pong-18.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P3/L9/pong-18.html)
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/pong-01.png)
+
+## Añadiendo estados al juego
+
 TODO
 
 ## Ejercicios
