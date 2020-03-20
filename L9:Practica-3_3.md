@@ -735,7 +735,7 @@ stop.onclick = () => {
 
 ## La función window.requestAnimationFrame
 
-Para aprender a hacer las animaciones hemos usado SetInterval, que ya la conocíamos. Sin embargo, es mejor utilizar la **función window.requestAnimationFrame()**, que es más moderna. Está especializada en animaciones y por tanto está mucho más optimizada 
+Para aprender a hacer las **animaciones** hemos usado SetInterval, que ya la conocíamos. Sin embargo, es mejor utilizar la **función window.requestAnimationFrame()**, que es más moderna. Está especializada en animaciones y por tanto está mucho **más optimizada** 
 
 Hay que llamarla al **final** de frame de pintado. En nuestro código, la pondremos al final de la función **animacion()**
 
@@ -748,7 +748,7 @@ function animacion()
 }
 ```
 
-Ella sola se encarga de generar el **bucle de animación** invocando a la propia funciónb animacion(). Observa que no hace falta indicar nada. Ella se encargará de generar los 60fps necesarios
+Ella sola se encarga de generar el **bucle de animación** invocando a la propia funciónb animacion(). Observa que no hace falta indicar nada. Ella se encargará de generar los **60fps** necesarios
 
 Para arrancar sólo hay que llamar a la función animación() desde nuestro **programa principal**
 
