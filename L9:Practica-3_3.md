@@ -308,6 +308,14 @@ Esto lo controlamos mediante una **variable de estado**, que nos indica en qué 
 
 Además del **botón de Start**, se añade otro de Terminación, para salir del juego en cualquier momento, y volver al **estado inicial**
 
+En esta **animación** se muestra un ejemplo de uso
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/pong-03.gif)
+
+Desde este enlace se puede probar: [https://obijuan.github.io/2019-2020-CSAAI-Practicas/P3/L9/pong-19.html](https://obijuan.github.io/2019-2020-CSAAI-Practicas/P3/L9/pong-19.html)
+
+La **tecla de saque** se ha cambiado por la **s**. En cualquier momento, si se aprieta **Stop** se vuelve al **estado inicial**, y la partida acaba
+
 En el programa principal añadimos un **objeto** para **definir** los tres estados, y una **variable de estado**, inicializada a **ESTADO.INIT**
 
 ```js
@@ -355,9 +363,6 @@ En la misma función de **draw()**, la **bola** sólo se dibujará si estamos en
     bola.draw();
   }
 ```
-En esta **animación** se muestra el prototipo del juego, con **estados**
-
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/pong-03.gif)
 
 TODO
 
