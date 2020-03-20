@@ -731,13 +731,13 @@ stop.onclick = () => {
 }
 ```
 
-
+## ssss
 
 TODO
 
 ## Ejercicios
 
-TODO
+* Continúa con tu pong. Esta es la última semana que estaremos con el juego
 
 # Autor
 
