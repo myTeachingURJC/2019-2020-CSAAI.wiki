@@ -308,6 +308,22 @@ Esto lo controlamos mediante una **variable de estado**, que nos indica en qué 
 
 Además del **botón de Start**, se añade otro de Terminación, para salir del juego en cualquier momento, y volver al **estado inicial**
 
+En el programa principal añadimos un **objeto** para **definir** los tres estados, y una **variable de estado**, inicializada a **ESTADO.INIT**
+
+```js
+//-- Estados del juego
+const ESTADO = {
+  INIT: 0,
+  SAQUE: 1,
+  JUGANDO: 2,
+}
+
+//-- Variable de estado
+//-- Arrancamos desde el estado inicial
+let estado = ESTADO.INIT;
+```
+
+
 TODO
 
 ## Ejercicios
