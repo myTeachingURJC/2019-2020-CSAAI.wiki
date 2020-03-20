@@ -355,6 +355,8 @@ En la misma función de **draw()**, la **bola** sólo se dibujará si estamos en
     bola.draw();
   }
 ```
+En esta **animación** se muestra el prototipo del juego, con **estados**
+
 
 
 TODO
