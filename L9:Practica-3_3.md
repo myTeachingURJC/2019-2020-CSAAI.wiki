@@ -304,6 +304,11 @@ Esto lo controlamos mediante una **variable de estado**, que nos indica en qué 
 
 * **JUGANDO**. Hay un tanto en curso. La bola está en movimiento. Las raquetas se pueden mover con las teclas, pero la tecla de Espacio no debe funcionar. Si se aprieta se ignora. Cuando finaliza el tanto se vuelve al estado de SAQUE
 
+Toda esta información se resume en este **diagrama de estados**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/pong-02.png)
+
+Además del **botón de Start**, se añade otro de Terminación, para salir del juego en cualquier momento, y volver al **estado inicial**
 
 TODO
 
