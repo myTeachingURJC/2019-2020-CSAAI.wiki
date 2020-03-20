@@ -322,6 +322,39 @@ const ESTADO = {
 //-- Arrancamos desde el estado inicial
 let estado = ESTADO.INIT;
 ```
+En diferentes puntos de nuestro programa principal **comprobamos el estado** en el que está el juego, y activaremos unas acciones o desactivaremos otras
+
+Así, en la **función draw()**, se debe sacar un mensaje de "Pulsa Start!" sólo si estamos en el **estado inicial**. Añadimos este código:
+
+```js
+  //-- Dibujar el texto de comenzar
+  if (estado == ESTADO.INIT) {
+    ctx.font = "40px Arial";
+    ctx.fillStyle = "green";
+    ctx.fillText("Pulsa Start!", 30, 350);
+  }
+```
+
+Si el juego está en el **estado de SAQUE**, se escribirá otro mensaje:
+
+```js
+  //-- Dibujar el texto de sacar
+  if (estado == ESTADO.SAQUE) {
+    ctx.font = "40px Arial";
+    ctx.fillStyle = "yellow";
+    ctx.fillText("Saca!", 30, 350);
+  }
+```
+
+En la misma función de **draw()**, la **bola** sólo se dibujará si estamos en el estado **JUGANDO**:
+
+```js
+  //----- Dibujar la Bola
+  //-- Solo en el estado de jugando
+  if (estado == ESTADO.JUGANDO) {
+    bola.draw();
+  }
+```
 
 
 TODO
