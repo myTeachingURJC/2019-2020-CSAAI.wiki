@@ -357,7 +357,7 @@ En la misma función de **draw()**, la **bola** sólo se dibujará si estamos en
 ```
 En esta **animación** se muestra el prototipo del juego, con **estados**
 
-
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L09/pong-03.gif)
 
 TODO
 
