@@ -5,7 +5,9 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 26 de Marzo de 2020
 * **Objetivos de la sesión**:
-  * 
+  * Meter efectos sonoros al juego
+  * Añadir estados
+  * función window.requestAnimationFrame()
   
 ## Contenido
 
