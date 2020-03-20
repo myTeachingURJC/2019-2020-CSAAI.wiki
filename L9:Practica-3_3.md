@@ -16,7 +16,7 @@
   * [Ejemplo: Botones sonoros](#ejemplo-botones-sonoros) 
   * [Sonidos de rebote en el Pong](#sonidos-de-rebote-en-el-pong)  
 * [Añadiendo estados al juego](#a%C3%B1adiendo-estados-al-juego)  
-* TODO
+* [La función requestAnimationFrame](#la-funci%C3%B3n-windowrequestanimationframe)
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
 * [Licencia](#licencia)
