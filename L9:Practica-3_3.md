@@ -733,9 +733,24 @@ stop.onclick = () => {
 }
 ```
 
-## ssss
+## La función window.requestAnimationFrame
 
-TODO
+Para aprender a hacer las animaciones hemos usado SetInterval, que ya la conocíamos. Sin embargo, es mejor utilizar la **función window.requestAnimationFrame()**, que es más moderna. Está especializada en animaciones y por tanto está mucho más optimizada 
+
+Hay que llamarla al **final** de frame de pintado. En nuestro código, la pondremos al final de la función **animacion()**
+
+```js
+function animacion()
+{
+  //....
+
+  window.requestAnimationFrame(animacion);
+}
+```
+
+Ella sola se encarga de generar el **bucle de animación** invocando a la propia funciónb animacion(). Observa que no hace falta indicar nada. Ella se encargará de generar los 60fps necesarios
+
+Para arrancar sólo hay que llamar a la función animación() desde nuestro **programa principal**
 
 ## Ejercicios
 
@@ -749,6 +764,7 @@ TODO
 
 # Creditos
 
+* Muchas gracias a **Carlos Venegas** por revisar el código del Pong y por indicarme que usemos la nueva función **window.requestAnimationFrame()** para las animaciones, en lugar de SetInterval
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
 # Licencia
