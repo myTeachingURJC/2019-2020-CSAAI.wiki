@@ -294,6 +294,17 @@ Puedes **probar** el ejemplo desde este **enlace**, para escucharlo: [https://ob
 
 ## Añadiendo estados al juego
 
+Por último, tenemos que dotar al juego de **estados**. Un estado será el de JUGANDO. Mientras esté la bola en juego, si apretamos ESPACIO, la bola no volverá a su situación original, sino que seguirá moviéndose. Una vez que el tanto ha terminado, es cuando podemos volver a sacar
+
+Esto lo controlamos mediante una **variable de estado**, que nos indica en qué estado se encuentra el juego. Como ejemplo, utilizaremos **tres estados**:
+
+* **INIT**: Estado inicial. En este estado aparece en la pantlla el mensaje "Pulsa Start". Al apretar el botón de start, el juego comenzará. Mientras el juego esté en este estado inicial, las raquetas NO se pueden mover con las teclas. Ni tampoco se debe visualizar la bola
+
+* **SAQUE**. Estado de saque. El juego ha comenzado, pero se está esperando a que el jugador saque. Para ello deberá apretar la tecla espacio. Las raquetas sí se pueden mover con las teclas, pero no hay bola todavía. En cuanto se aprieta el botón de Espacio, se pasa al siguiente estado: JUGANDO
+
+* **JUGANDO**. Hay un tanto en curso. La bola está en movimiento. Las raquetas se pueden mover con las teclas, pero la tecla de Espacio no debe funcionar. Si se aprieta se ignora. Cuando finaliza el tanto se vuelve al estado de SAQUE
+
+
 TODO
 
 ## Ejercicios
