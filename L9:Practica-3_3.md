@@ -13,6 +13,7 @@
 * [Añadiendo sonidos](#a%C3%B1adiendo-sonidos)  
   * [Ejemplo: Botones sonoros](#ejemplo-botones-sonoros) 
   * [Sonidos de rebote en el Pong](#sonidos-de-rebote-en-el-pong)  
+* [Añadiendo estados al juego](#a%C3%B1adiendo-estados-al-juego)  
 * TODO
 * [Ejercicios](#ejercicios)
 * [Autores](#autores)
