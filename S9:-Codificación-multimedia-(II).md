@@ -45,7 +45,7 @@ Hay tres **etapas**:
 
 El **audio digital** se obtiene a partir de la **digitalización** de la señal analógica eléctrica, usando un **conversor analógico/digital**. El proceso tiene dos fases: **Muestreo** y **cuantificación**
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-02.png)
 
 #### Muestreo
 
