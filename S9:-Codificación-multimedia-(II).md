@@ -58,6 +58,12 @@ En este proceso de discretización, **NO SE PIERDE CALIDAD**. El [segundo teorem
 
 Así, una señal de audio de **1Khz**, hay muestrearla al menos a la frecuencia de **2Khz**, para garantizar su total reconstrucción
 
+¿Qué significa total reconstrucción? Que la señal analógica reconstruida a partir de las muestras es **INDISTINGUIBLE** de la original
+
+#### Ejercicio
+
+Se tiene una **señal de audio** de ancho de banda de **8Khz** que se **muestrea** a las frecuencias de 20Khz y a 40Khz. ¿Cual de las dos señales digitales tendrá más calidad? ¿La de 20Khz o la de 40Khz? (suponiendo que no hay cuantificación)
+
 ### Cuantificación 
 
 A la **salida** del conversor analógico digital se obtienen **números en binarios**, con un **número fijo de bits**. Esto hace que la **precisión** para medir el voltaje de cada muestra sea **finita** y que sólo se dispongan de **N niveles** para representar ese voltaje. Así, si representamos cada muestra con 8 bits, tendremos 256 niveles diferentes de voltaje
