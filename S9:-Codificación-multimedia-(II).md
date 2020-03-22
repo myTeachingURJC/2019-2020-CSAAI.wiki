@@ -43,13 +43,11 @@ Hay tres **etapas**:
 
 ### Conversión Analógico-Digital
 
-
-
 El **audio digital** se obtiene a partir de la **digitalización** de la señal analógica eléctrica, usando un **conversor analógico/digital**. El proceso tiene dos fases: **Muestreo** y **cuantificación**
 
+(Dibujo)
 
-
-### Muestreo
+#### Muestreo
 
 Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante ciertos instantes de tiempo, permaneciendo el resto a 0v. Lo que se obtiene es una **señal eléctrica** con picos muy estrellos, que se representa mediante puntos sobre líneas verticales. Se trata de una señal discreta. Cada punto es una muestra. La frecuencia a la que se obtienen las muestras se denomina **frecuencia de muestreo** y se mide en **muestras/segundos**
 
