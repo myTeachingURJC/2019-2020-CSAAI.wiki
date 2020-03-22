@@ -21,10 +21,177 @@
 
 ## Introducción
 
-TODO
+En esta sesión veremos de manera general el proceso de **codificación** del audio y el vídeo a **números**. El paso del mundo analógico al digital. Esos números hay tratarlos antes de inyectarlos en una **red digital** para su **transmisión**
 
+## Captura de audio
 
+Partimos del **esquema general** que vimos en la clase pasada. Esta es la película
 
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-01.png)
+
+El **audio digital** se obtiene a partir de la **digitalización** de la señal analógica eléctrica, usando un **conversor analógico/digital**. El proceso tiene dos fases: **Muestreo** y **cuantificación**
+
+### Muestreo
+
+Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante ciertos instantes de tiempo, permaneciendo el resto a 0v. Lo que se obtiene es una **señal eléctrica** con picos muy estrellos, que se representa mediante puntos sobre líneas verticales. Se trata de una señal discreta. Cada punto es una muestra. La frecuencia a la que se obtienen las muestras se denomina **frecuencia de muestreo** y se mide en **muestras/segundos**
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-02.png)
+
+### Cuantificación 
+
+A la **salida** del conversor analógico digital se obtienen **números en binarios**, con un **número fijo de bits**. Esto hace que la **precisión** para medir el voltaje de cada muestra sea **finita** y que sólo se dispongan de **N niveles** para representar ese voltaje. Así, si representamos cada muestra con 8 bits, tendremos 256 niveles diferentes de voltaje
+
+Si el **voltaje** de una muestra recae entre **dos niveles**, se aproxima al más cercano
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-03.png)
+
+Debido a ello, al realizar la conversión a digital se está introduciendo un **error**. Y por ello, la señal analógica reconstruida, **NO** será exactamente igual a la original
+
+A la salida del **conversor A/D** tenemos un **chorro de bits**, el **bitrate**, que se mide en **bits por segundo**(bits/s ó bps)
+
+### Ejemplo
+
+Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un conversor A/D de **8 bits**. ¿Cual es el bitrate del audio digital? 
+
+Se están tomando 1000 muestras por segundo, y como cada muestra es de 8 bits, se tendrá un **bitrate de 8000 bits por segundo** (8Kbps)
+
+### PCM
+
+El primer formato de **audio digital** fue el [PCM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_impulsos_codificados): Modulación por impulsos codificados
+
+* Aplicación: telefonía
+* Frecuencia de muestreo: 8000 muestras por segundo
+* 8 bits por muestra (256 niveles)
+* Bitrate de 64Kbps
+* Paso de cuantización variable. En la **voz humana** hay más cantidad de amplitues pequeñas que grandes. Se usan más bits para las amplitudes pequeñas
+  * [Ley A](https://es.wikipedia.org/wiki/Ley_A) (Europa)
+  * [Ley Mu](https://es.wikipedia.org/wiki/Ley_Mu) (USA)
+
+### LPCM
+
+* Cuantificación Lineal
+* Primer formato elegido para la distribución multimedia
+  * **CDs**: Muestreo a 44.1K con 16 bits por muestra
+  * **DVDs**: Muestreo a 192K con 24 bits por muestra  
+
+## Códecs
+
+* **Misión fundamental**: Comprimir. Usar menos bits para representar la misma señal digital, o lograrlo con las menor degradación posible
+
+### Ejemplo conceptual:
+
+Para captar la idea de códec, imaginemos que tenemos una **señal digital**, con las siguientes muestras de **6 bits:** 50, 10, 15, 20. En total tenemos 4 x 6 = 24 bits. Analizando el grupo de muestras, vemos que son múltiplos de 5 por lo que podemos sacar el 5 como factor común, obteniendo:  5 * [10, 2, 3, 4]. Como son números más pequeños, los podemos representar con 4 bits (en vez de 6). Así, ese nuevo grupo es de 5 * 4 = 20 bits.  Hemos pasado de un grupo de 24 bits a otro de 20 bits
+
+¿Qué precio pagamos? --> Mayor recursos de procesado. Compromiso entre compresión - recursos de procesado
+
+### Códecs de audio más comunes
+
+* **PCM**. Sin compresión. Binario natural
+* [AMR](https://es.wikipedia.org/wiki/Compresi%C3%B3n_multi-tasa_adaptativa). Usado en Telefonía (GSM).  Frames de 20ms con 160 muestras a 8Khz (8 bits). Baja calidad
+* [SPEEX](https://es.wikipedia.org/wiki/Speex).  Códec libre, para voz. Frames de 20ms con 160 muestras a 8Khz (8 bits) (Obsoleto--> Opus)
+* [Opus](https://es.wikipedia.org/wiki/Opus_(c%C3%B3dec)). Códec Libre. Formato contenedos del Ogg. Las notas de voz de WhatsApp usan Opus
+* [AAC](https://es.wikipedia.org/wiki/Advanced_Audio_Coding). Sucesor del MP3. Alta calidad. Servicios de streaming 
+
+## Encapsulado de Audio
+
+* Las muestras de audio se agrupan en frames, que contienen un fragmento de audio de longitud fija
+* Los frames son cortos para evitar latencia
+* Información que aparece en los frames:
+  * Tipo de Frame
+  * Indicador de calidad
+  * CRC
+  * Muestras
+
+## Vídeo
+
+Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento básico** de las **señales de Vídeo**
+
+### Luz
+
+* Luz: Ondas electromagnéticas
+* Propiedades: reflexión, refracción
+* Composición luz blanca. Prisma de newton. [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton)
+* [RGB](https://es.wikipedia.org/wiki/RGB). Colores primarios: Rojo-verde-azul. ¡¡Concepto biológico!!
+* Construcción aditiva de colores
+
+### Vídeo analógico
+
+* Dibujo transformación, transporte y almacenamiento de vídeo
+* Información asociada a la onda
+* Los 3 canales en paralelo
+
+### Vídeo digital
+
+* Idem, pero con números. Adición de conversores A/D
+
+### Captura de vídeo
+
+* La magia está en el [transductor CCD](https://es.wikipedia.org/wiki/Dispositivo_de_carga_acoplada)
+* Sensor con células fotoeléctricas, cada una capta la intensidad de un color
+* Muestreo en tiempo y en espacio
+* ¡Muchísima información!
+
+### Compresión de vídeo
+
+* Hay muchísima información:
+  * Una señal PAL de televisión requeriría un bitrate de 216Mbps
+  * Un DVD sólo podría almacenar 21 segundos de señal PAL
+* Usamos Códecs: Codifcador + decodificador
+* Hay mucha redundancia, tanto temporal como espacial. El objetivo de los codecs es eliminar esta redundancia (sacar factor común)
+* Tipos de compresión:
+  * Compresión sin pérdidas: Compresión reversible con el que se obtiene la imagen original. Factores de compresión de un orden de maginitud: 1M --> 100K
+  * Compresión con pérdidas: La señal codificada NO es identica a la original. Mayor ratio de compresión a coste de pérdida en la calidad de la imagen
+
+### Encapsulado de vídeo
+
+* El vídeo se encapsula en frames (PDU)
+* En estos frames encontramos información como:
+  * Inicio y fin de la imagen
+  * Referencia temporal
+  * Formato del vídeo: tamaño pantalla
+  * Tipo de fotograma
+  * Vídeo codificado
+  * ....
+
+### Códecs de vídeo más comunes
+
+* [MPEG2](https://es.wikipedia.org/wiki/MPEG-2) (1996). Se usa en TDT
+* [H.263](https://es.wikipedia.org/wiki/H.263) (1995). Muy fácil de codificar. Móviles
+* [H.264/MPEG-4](https://es.wikipedia.org/wiki/H.264/MPEG-4_AVC) (2001). Alta calidad. Alta compresión
+* [Spark Sorenson](https://en.wikipedia.org/wiki/Sorenson_Media#Sorenson_Spark). Codec usado en Flash (FLV)
+* [Theora](https://es.wikipedia.org/wiki/Theora): Libre. Calidad un poco inferior a MPEG4
+* [VP8](https://es.wikipedia.org/wiki/VP8). De google, pero libre. Calidad algo inferior a H264
+
+#### FourCC
+
+* [FourCC](https://es.wikipedia.org/wiki/FourCC): DIVX, XVID, H264, DX50...
+* Cadena de 4 caracteres que identifica a un CODEC
+* [En este enlace se listan todos los identificadores](https://www.fourcc.org/codecs.php)
+
+### Contenedores Multimedia
+
+* Permiten encapsular y organizar flujos de media
+* Multiplexación: vídeo, audio, subtitulos
+* Organización: Divisiones o capítulos. Menús
+* Identificación: Información precisa sobre los CODECs y parámetros
+* Indexación. Permite hacer saltos (SEEK)
+* Incorporación de meta-información: autor, título, etc....
+* [Contenedores](https://es.wikipedia.org/wiki/Formato_contenedor) más comunes:
+  * [AVI](https://es.wikipedia.org/wiki/AVI) (1992). Microsoft
+  * [MP4](https://es.wikipedia.org/wiki/MPEG-4_Parte_14)
+  * [VOB](https://es.wikipedia.org/wiki/VOB). CDs y DVDs
+  * [3GP](https://es.wikipedia.org/wiki/3GP). Móviles
+  * [FLV](https://es.wikipedia.org/wiki/Flash_Video). Contenedores de Adobe
+  * [MKV](https://es.wikipedia.org/wiki/Matroska). Matroska. Libre
+  * [WebM](https://es.wikipedia.org/wiki/WebM). Libre. Extensión de Matroska. Diseñado para streaming
+
+## Descargas
+
+* [Diapositivas sobre codificación multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S08-codif-mult-I/download/T07-codificacion_multimedia.pdf)
+
+# El rincón friki
+
+* VGA en la FPGA
 
 
 
