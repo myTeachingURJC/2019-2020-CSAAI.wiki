@@ -26,7 +26,7 @@ En esta sesión veremos de manera general el proceso de **codificación** del au
 
 ## Captura de audio
 
-Partimos del **esquema general** que vimos en la clase pasada. Esta es la película
+Partimos del **esquema general** que vimos en la clase pasada. Este es nuestro escenario. Si pulsáis en el botón derecho del ratón y le dais a **Ver imagen** la podréis ver con **mayor resolución**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-01.png)
 
