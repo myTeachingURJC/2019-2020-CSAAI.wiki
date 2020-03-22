@@ -11,6 +11,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Audio](#audio)
 * [Capura de Audio](#captura-de-audio)  
 * TODO
 * [Descargas](#descargas)
@@ -32,11 +33,11 @@ Partimos del **esquema general** que vimos en la clase pasada. Este es nuestro e
 
 En esta sesión nos vamos a centrar en lo que ocurre desde que se **recibe la señal analógica** de audio hasta que **inyectamos** la señal digital en **Internet**, para transmitirla a otra parte del mundo
 
-![](![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-01.png))
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-01.png)
 
 Hay tres **etapas**:
 
-* **Conversión A/D**: La señal analógica se transforma a números, que se llaman **muestras**. Hay degradación de la señal
+* **Conversión A/D**: Esta es la fase de la captura. La señal analógica se transforma a números, que se llaman **muestras**. Hay degradación de la señal. 
 * **Codificación**: Se reduce la cantidad de muestras, para que haya menor cantidad de datos que transmitir. Puede haber también degradación o pérdida de calidad
 * **Encapsulado**: Las muestras se paquetizan para poderse enviar por Internet
 
