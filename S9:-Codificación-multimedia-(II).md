@@ -60,7 +60,7 @@ A la **salida** del conversor analógico digital se obtienen **números en binar
 
 Si el **voltaje** de una muestra recae entre **dos niveles**, se aproxima al más cercano
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-03.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-04.png)
 
 Debido a ello, al realizar la conversión a digital se está introduciendo un **error**. Y por ello, la señal analógica reconstruida, **NO** será exactamente igual a la original
 
