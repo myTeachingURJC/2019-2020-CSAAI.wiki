@@ -12,7 +12,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Audio](#audio)
-* [Capura de Audio](#captura-de-audio)  
+  * [Conversión analógico-digital](#conversi%C3%B3n-anal%C3%B3gico-digital)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
