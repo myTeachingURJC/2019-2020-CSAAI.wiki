@@ -50,9 +50,13 @@ El **audio digital** se obtiene a partir de la **digitalización** de la señal 
 
 #### Muestreo
 
-Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante ciertos instantes de tiempo, permaneciendo el resto a 0v. Lo que se obtiene es una **señal eléctrica** con picos muy estrellos, que se representa mediante puntos sobre líneas verticales. Se trata de una señal discreta. Cada punto es una muestra. La frecuencia a la que se obtienen las muestras se denomina **frecuencia de muestreo** y se mide en **muestras/segundos**
+Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante ciertos instantes de tiempo, permaneciendo el resto a **0v**. Lo que se obtiene es una **señal eléctrica** con picos muy estrellos, que se representa mediante puntos sobre líneas verticales. Se trata de una **señal discreta**. Cada punto es una **muestra**. La frecuencia a la que se obtienen las muestras se denomina **frecuencia de muestreo** (o periodo de muestreo) y se mide en **muestras/segundos** 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-03.png)
+
+En este proceso de discretización, **NO SE PIERDE CALIDAD**. El [segundo teorema de Nyquist](https://es.wikipedia.org/wiki/Teorema_de_muestreo_de_Nyquist-Shannon) nos **garantiza** que la señal se podrá **reconstruir TOTALMENTE** siempre y cuando la **frecuencia de muestreo** sea al menos del **doble** de su ancho de banda
+
+Así, una señal de audio de **1Khz**, hay muestrearla al menos a la frecuencia de **2Khz**, para garantizar su total reconstrucción
 
 ### Cuantificación 
 
