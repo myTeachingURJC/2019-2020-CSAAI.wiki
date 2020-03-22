@@ -22,7 +22,7 @@
 
 ## Introducción
 
-En esta sesión veremos de manera general el proceso de **codificación** del audio y el vídeo a **números**. El paso del mundo analógico al digital. Esos números hay tratarlos antes de inyectarlos en una **red digital** para su **transmisión**
+En esta sesión veremos de manera general el proceso de **codificación** del audio y el vídeo a **números**. El paso del mundo analógico al digital. Esos números hay tratarlos antes de inyectarlos en una **red digital** para su **transmisión**. Veremos qué es lo que ocurre desde la **señal física** hasta su **entrada en Internet**
 
 ## Captura de audio
 
