@@ -13,6 +13,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Audio](#audio)
   * [Conversión analógico-digital](#conversi%C3%B3n-anal%C3%B3gico-digital)  
+    * [Muestreo](#muestreo)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
