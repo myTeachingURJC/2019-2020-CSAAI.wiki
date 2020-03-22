@@ -24,13 +24,29 @@
 
 En esta sesión veremos de manera general el proceso de **codificación** del audio y el vídeo a **números**. El paso del mundo analógico al digital. Esos números hay tratarlos antes de inyectarlos en una **red digital** para su **transmisión**. Veremos qué es lo que ocurre desde la **señal física** hasta su **entrada en Internet**
 
-## Captura de audio
+## Audio
 
 Partimos del **esquema general** que vimos en la clase pasada. Este es nuestro escenario. Si pulsáis en el botón derecho del ratón y le dais a **Ver imagen** la podréis ver con **mayor resolución**
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S09-codif-mult-II/audio-01.png)
 
+En esta sesión nos vamos a centrar en lo que ocurre desde que se **recibe la señal analógica** de audio hasta que **inyectamos** la señal digital en **Internet**, para transmitirla a otra parte del mundo
+
+![](![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-01.png))
+
+Hay tres **etapas**:
+
+* **Conversión A/D**: La señal analógica se transforma a números, que se llaman **muestras**. Hay degradación de la señal
+* **Codificación**: Se reduce la cantidad de muestras, para que haya menor cantidad de datos que transmitir. Puede haber también degradación o pérdida de calidad
+* **Encapsulado**: Las muestras se paquetizan para poderse enviar por Internet
+
+### Conversión Analógico-Digital
+
+
+
 El **audio digital** se obtiene a partir de la **digitalización** de la señal analógica eléctrica, usando un **conversor analógico/digital**. El proceso tiene dos fases: **Muestreo** y **cuantificación**
+
+
 
 ### Muestreo
 
