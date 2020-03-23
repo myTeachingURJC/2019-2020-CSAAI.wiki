@@ -127,7 +127,7 @@ Así que el códec saca por su salda **5 números de 4 bits**: En total **20 bit
 
 Por contra, el **precio a pagar** es un **aumento de la complejidad**. Ahora, tanto el **codificador** del emisor, como el **decodifcador** del receptor tiene que realizar las **operacione** de **dividir** entre 5 y **multiplicar** entre 5 respectivamente
 
-Conseguimos **recudir** el tamaño a costa de necesitar **más recursos** de procesamiento
+Conseguimos **redudir** el tamaño a costa de necesitar **más recursos** de procesamiento
 
 #### Códecs de audio más comunes
 
@@ -169,9 +169,16 @@ Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-02.png)
 
-Esta propiedad es la que le sirvión a **Newton** para demostrar que **la luz blanca** está formada por componentes más fundamentales, que percibimos como **colores**. Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica))
+Esta propiedad es la que le sirvió a **Newton** para demostrar que **la luz blanca** está formada por componentes más fundamentales, que percibimos como **colores**. Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica))
 
-* Composición luz blanca. Prisma de newton. [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-03.png)
+
+y logró **reconstruir luz blanca** a partir de estas **componentes fundamentales**. Otro experimento que nos permite reconstruir el color blanco, es el [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton). Si hacemos girar un disco con los colores del arco iris, veremos cómo aparece el **color blanco**.
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-04.png)
+
+### Colores primarios: Rojo-Verde-Azul
+
 * [RGB](https://es.wikipedia.org/wiki/RGB). Colores primarios: Rojo-verde-azul. ¡¡Concepto biológico!!
 * Construcción aditiva de colores
 
