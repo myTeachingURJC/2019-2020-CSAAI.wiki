@@ -110,17 +110,21 @@ Del **conversor A/D** salen las **muestras en bruto**, con una cierta velocidad 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-05.png)
 
-Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. Para entender conceptualmente sus prinicipios de funcionamiento haremos el siguiente ejemplo:
+Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. Para entender conceptualmente sus **prinicipios de funcionamiento** haremos el siguiente ejemplo:
 
+!(https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-06.png)
 
+Imaginemos una **señal digital** que sale de un conversor A/D. Se utilizan 6 bits para las muestras, por lo que se pueden representar números entre 0 - 63.  En un momento determinado llega un grupo de **4 muestras** que son **múltiplos de 5**. Como cada muestra son 6 bits, tenemos un grupo de 6x4 = 24 bits
 
-### Ejemplo conceptual:
+El códec detecta que son múltiplos de 5 y los divide entre 5, obteniendo los números 10, 2, 3 y 4, que ahora al ser más pequeños, se pueden representar mediante 4 bits (0 - 15). Además hay que añadir el número 5 para que el receptor realice la operación versa: multiplicar por 5 para obtener la señal digital original.
 
-Para captar la idea de códec, imaginemos que tenemos una **señal digital**, con las siguientes muestras de **6 bits:** 50, 10, 15, 20. En total tenemos 4 x 6 = 24 bits. Analizando el grupo de muestras, vemos que son múltiplos de 5 por lo que podemos sacar el 5 como factor común, obteniendo:  5 * [10, 2, 3, 4]. Como son números más pequeños, los podemos representar con 4 bits (en vez de 6). Así, ese nuevo grupo es de 5 * 4 = 20 bits.  Hemos pasado de un grupo de 24 bits a otro de 20 bits
+Así que el códec saca por su salda **5 números de 4 bits**: En total **20 bits**. Ha **comprimido** 24 bits en 20 bits, **sin pérdida de calidad** de la señal digital
 
-¿Qué precio pagamos? --> Mayor recursos de procesado. Compromiso entre compresión - recursos de procesado
+Por contra, el **precio a pagar** es un **aumento de la complejidad**. Ahora, tanto el **codificador** del emisor, como el **decodifcador** del receptor tiene que realizar las **operacione** de **dividir** entre 5 y **multiplicar** entre 5 respectivamente
 
-### Códecs de audio más comunes
+Conseguimos **recudir** el tamaño a costa de necesitar **más recursos** de procesamiento
+
+#### Códecs de audio más comunes
 
 * **PCM**. Sin compresión. Binario natural
 * [AMR](https://es.wikipedia.org/wiki/Compresi%C3%B3n_multi-tasa_adaptativa). Usado en Telefonía (GSM).  Frames de 20ms con 160 muestras a 8Khz (8 bits). Baja calidad
@@ -128,7 +132,7 @@ Para captar la idea de códec, imaginemos que tenemos una **señal digital**, co
 * [Opus](https://es.wikipedia.org/wiki/Opus_(c%C3%B3dec)). Códec Libre. Formato contenedos del Ogg. Las notas de voz de WhatsApp usan Opus
 * [AAC](https://es.wikipedia.org/wiki/Advanced_Audio_Coding). Sucesor del MP3. Alta calidad. Servicios de streaming 
 
-## Encapsulado de Audio
+### Encapsulado del Audio
 
 * Las muestras de audio se agrupan en frames, que contienen un fragmento de audio de longitud fija
 * Los frames son cortos para evitar latencia
