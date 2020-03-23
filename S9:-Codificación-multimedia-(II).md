@@ -204,6 +204,9 @@ Igual que pasaba con el audio, la **información de la intensidad de luz** del p
 
 ### Vídeo digital
 
+
+
+
 * Idem, pero con números. Adición de conversores A/D
 
 ### Captura de vídeo
