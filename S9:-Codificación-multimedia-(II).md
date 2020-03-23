@@ -110,7 +110,7 @@ Del **conversor A/D** salen las **muestras en bruto**, con una cierta velocidad 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-05.png)
 
-Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. Para entender conceptualmente sus **prinicipios de funcionamiento** haremos el siguiente ejemplo:
+Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. Para entender conceptualmente sus **prinicipios de funcionamiento** haremos el siguiente **ejemplo**:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-06.png)
 
