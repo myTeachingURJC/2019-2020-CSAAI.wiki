@@ -169,7 +169,7 @@ Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en 
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-02.png)
 
-Esta propiedad es la que le sirvión a **Newton** para demostrar que la luz blanca está formada por componentes más fundamentales, que percibimos como colores. Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica))
+Esta propiedad es la que le sirvión a **Newton** para demostrar que **la luz blanca** está formada por componentes más fundamentales, que percibimos como **colores**. Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica))
 
 * Composición luz blanca. Prisma de newton. [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton)
 * [RGB](https://es.wikipedia.org/wiki/RGB). Colores primarios: Rojo-verde-azul. ¡¡Concepto biológico!!
