@@ -21,6 +21,7 @@
   * [Encapsulado del audio](#encapsulado-del-audio)  
 * [Vídeo](#v%C3%ADdeo)
   * [Luz](#luz)  
+    * [Propiedades: Reflexión y refracción](#propiedades-reflexi%C3%B3n-y-refracci%C3%B3n)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
