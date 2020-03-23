@@ -83,9 +83,9 @@ Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un con
 
 Se están tomando 1000 muestras por segundo, y como cada muestra es de 8 bits, se tendrá un **bitrate de 8000 bits por segundo** (8Kbps)
 
-### PCM
+### Formatos PCM y LPCM
 
-El primer formato de **audio digital** fue el [PCM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_impulsos_codificados): Modulación por impulsos codificados
+El primer formato de **audio digital** fue el [PCM](https://es.wikipedia.org/wiki/Modulaci%C3%B3n_por_impulsos_codificados): Modulación por impulsos codificados (MIC en español)
 
 * Aplicación: telefonía
 * Frecuencia de muestreo: 8000 muestras por segundo
@@ -95,7 +95,7 @@ El primer formato de **audio digital** fue el [PCM](https://es.wikipedia.org/wik
   * [Ley A](https://es.wikipedia.org/wiki/Ley_A) (Europa)
   * [Ley Mu](https://es.wikipedia.org/wiki/Ley_Mu) (USA)
 
-### LPCM
+El **primer formato** elegido por la **industria multimedia** fue una variante del PCM, el **LPCM**
 
 * Cuantificación Lineal
 * Primer formato elegido para la distribución multimedia
