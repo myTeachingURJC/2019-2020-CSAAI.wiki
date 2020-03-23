@@ -153,6 +153,8 @@ Y luego se envía por **internet** usando el **protocolo de nivel inferior** req
 
 Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento básico** de las **señales de Vídeo**
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-01.png)
+
 ### Luz
 
 * Luz: Ondas electromagnéticas
