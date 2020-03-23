@@ -136,13 +136,17 @@ Conseguimos **recudir** el tamaño a costa de necesitar **más recursos** de pro
 
 ### Encapsulado del Audio
 
-* Las muestras de audio se agrupan en frames, que contienen un fragmento de audio de longitud fija
-* Los frames son cortos para evitar latencia
-* Información que aparece en los frames:
-  * Tipo de Frame
-  * Indicador de calidad
-  * CRC
-  * Muestras
+Para poder enviar el audio por **internet** lo tenemos que **convertir en un paquete**: hay que dividir el chorro de bits en **frames**, que típicamente contienen un **fragmento** de audio de **longitud fija**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-07.png)
+
+Este paquete estará formado por las **propias muestras** y una **información adicional** en la **cabecera**:
+* Tipo de frame
+* Indicador de calidad
+* CRC
+* etc...
+
+Y luego se envía por **internet** usando el **protocolo de nivel inferior** requerido: UDP, TCP, HTTP, etc...
 
 ## Vídeo
 
