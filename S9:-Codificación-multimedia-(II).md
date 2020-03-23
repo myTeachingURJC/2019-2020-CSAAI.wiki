@@ -204,7 +204,7 @@ Igual que pasaba con el audio, la **información de la intensidad de luz** del p
 
 ### Vídeo digital
 
-Al igual que sucedía con el audio digital, el **vídeo digital** son NÚMEROS. Y por tanto se usan los mismos **circuitos digitales** para su manipulación, transporte, almacenamiento y transmisión por internet. Los circuitos digitales manejan números, y da igual de dónde procecen esos números, si representan señales de audio, de vídeo o datos
+Al igual que sucedía con el audio digital, el **vídeo digital** son **NÚMEROS**. Y por tanto se usan los mismos **circuitos digitales** para su manipulación, transporte, almacenamiento y transmisión por internet. Los **circuitos digitales** manejan números, y da igual de dónde procecen esos números, si representan señales de audio, de vídeo o datos
 
 El **esquema** de un **sistema digital de vídeo**, aplicado a un **único pixel**, es el siguiente:
 
