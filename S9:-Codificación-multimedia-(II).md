@@ -191,6 +191,8 @@ Por tanto, para **obtener imágenes de vídeo**, sólo hay que capturar estos **
 
 ### Vídeo analógico
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-06.png)
+
 * Dibujo transformación, transporte y almacenamiento de vídeo
 * Información asociada a la onda
 * Los 3 canales en paralelo
