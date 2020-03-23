@@ -158,7 +158,9 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 
 ### Luz
 
-* Luz: Ondas electromagnéticas
+La luz son **ondas electromagnéticas**. Como tales, tienen una **intesidad** (su amplitud) y una **frecuencia**, que al igual que con el sonido, sólo depende de la fuente y **NO** cambia al pasar de un medio a otro
+
+
 * Propiedades: reflexión, refracción
 * Composición luz blanca. Prisma de newton. [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton)
 * [RGB](https://es.wikipedia.org/wiki/RGB). Colores primarios: Rojo-verde-azul. ¡¡Concepto biológico!!
