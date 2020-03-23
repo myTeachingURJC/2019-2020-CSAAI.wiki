@@ -160,8 +160,16 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 
 La luz son **ondas electromagnéticas**. Como tales, tienen una **intesidad** (su amplitud) y una **frecuencia**, que al igual que con el sonido, sólo depende de la fuente y **NO** cambia al pasar de un medio a otro
 
+Esta frecuencia es una magnitud objetiva, que se puede **medir**. A bajas frecuencias tenemos las **ondas de radio** que al incidir sobre materiales metálicos, hacen que los electrones se muevan. A frecuencias más altas, tenemos las **microondas**, que hacen vibrar las moléculas (y por eso lo podemos usar para calentar). Si seguimos subiendo tenemos la **luz visible**, que la captan los **fotoreceptores** de los ojos de los animales
 
-* Propiedades: reflexión, refracción
+### Propiedades: reflexión y refracción
+
+Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en dos: una parte se refleja y otra parte entra en el medio. Em ambos casos, **la frecuencia NO varía**. Sin embargo, el **ángulo de la onda refractada** depende de la longitud de onda, que sí que **cambia con el medio**
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-02.png)
+
+Esta propiedad es la que le sirvión a **Newton** para demostrar que la luz blanca está formada por componentes más fundamentales, que percibimos como colores. Es el famoso experimento del [prisma](https://es.wikipedia.org/wiki/Prisma_(%C3%B3ptica))
+
 * Composición luz blanca. Prisma de newton. [Disco de Newton](https://es.wikipedia.org/wiki/Disco_de_Newton)
 * [RGB](https://es.wikipedia.org/wiki/RGB). Colores primarios: Rojo-verde-azul. ¡¡Concepto biológico!!
 * Construcción aditiva de colores
