@@ -193,14 +193,13 @@ Por tanto, para **obtener imágenes de vídeo**, sólo hay que capturar estos **
 
 La **intensidad de luz** de las componentes primarias, tendrán una **forma de onda**. Estas ondas inciden sobre la cámara y se convierten en **señales eléctricas análogas** a las físicas. Ahora los electrones se moverán siguiendo la intensidad de luz recibida
 
-Para poder transmitir las imágnes, hay que hacer ese proceso con las **3 intesidades** de los **colores primarios**: Rojo, verde y Azúl
+Para poder transmitir las imágnes, hay que hacer ese proceso con las **3 intesidades** de los **colores primarios**: Rojo, verde y Azúl. Esto será necesario realizarlo para **cada Pixel**. En el dibujo se muestra el esquema para un único pixel
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-06.png)
 
 Son señales analógicas **independientes**, cada una irá por su propio canal: el **canal de rojo**, del **verde** y del **azul**. En el dibujo sólo se muestra para la componente verde. Estas señales eléctricas se pueden **manipular**, **almacenar**, **transportar** y volver a convertir en **ondas electromagnéticas** para que las podamos ver
 
-* Información asociada a la onda
-* Los 3 canales en paralelo
+Igual que pasaba con el audio, la **información de la intensidad de luz** del pixel está asociada a la **forma de la onda**. La degradación de estas señales implica pérdida de información. Por ello pasamos al **mundo digital**
 
 ### Vídeo digital
 
