@@ -217,7 +217,11 @@ En la **recepción** el **canal de datos** se **demultiplexa** obteniéndose de 
 
 ## Transmisión de vídeo digital
 
-TODO
+El esquema de **transmisión del vídeo digital** es similar al del audio:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-08.png)
+
+Primero se **captura el vídeo**, y se pasa a **digital**. Es decir, se convierte a **números**. La información de **vídeo cruda** es enorme, por lo que los **CODECs** son indispensables para reducir su tamaño. Finalmente se encapsula en **frames** que van en los **paquetes** que se envían por Internet (PDUs)
 
 ### Captura de vídeo
 
