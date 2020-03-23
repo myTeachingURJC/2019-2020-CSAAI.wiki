@@ -57,9 +57,9 @@ Durante el **muestreo** se dejan pasar solo el **voltaje** de la señal durante 
 
 En este proceso de discretización, **NO SE PIERDE CALIDAD**. El [segundo teorema de Nyquist](https://es.wikipedia.org/wiki/Teorema_de_muestreo_de_Nyquist-Shannon) nos **garantiza** que la señal se podrá **reconstruir TOTALMENTE** siempre y cuando la **frecuencia de muestreo** sea al menos del **doble** de su ancho de banda
 
-Así, una señal de audio de **1Khz**, hay muestrearla al menos a la frecuencia de **2Khz**, para garantizar su total reconstrucción
+Así, una señal de audio de **1Khz**, hay que muestrearla al menos a la frecuencia de **2Khz**, para garantizar su reconstrucción total
 
-¿Qué significa total reconstrucción? Que la señal analógica reconstruida a partir de las muestras es **INDISTINGUIBLE** de la original
+¿Qué significa reconstrucción total? Que la señal analógica reconstruida a partir de las muestras es **INDISTINGUIBLE** de la original
 
 #### Ejercicio
 
