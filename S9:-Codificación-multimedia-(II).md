@@ -25,6 +25,7 @@
     * [Colores primarios: Rojo-Verde-Azul](#colores-primarios-rojo-verde-azul)  
   * [Vídeo analógico](#v%C3%ADdeo-anal%C3%B3gico)  
   * [Vídeo digital](#v%C3%ADdeo-digital)  
+* [Transmisión de vídeo digital](#transmisi%C3%B3n-de-v%C3%ADdeo-digital)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
