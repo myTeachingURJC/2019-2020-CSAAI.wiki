@@ -17,6 +17,7 @@
     * [Cuantificación](#cuantificaci%C3%B3n)  
   * [Formatos PCM y LPCM](#formatos-pcm-y-lpcm)  
   * [CODECs](#codecs)  
+   * [Codecs de audio más comunes](#c%C3%B3decs-de-audio-m%C3%A1s-comunes)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
