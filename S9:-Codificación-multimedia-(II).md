@@ -112,7 +112,7 @@ Del **conversor A/D** salen las **muestras en bruto**, con una cierta velocidad 
 
 Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. Para entender conceptualmente sus **prinicipios de funcionamiento** haremos el siguiente ejemplo:
 
-!(https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-06.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-06.png)
 
 Imaginemos una **señal digital** que sale de un conversor A/D. Se utilizan 6 bits para las muestras, por lo que se pueden representar números entre 0 - 63.  En un momento determinado llega un grupo de **4 muestras** que son **múltiplos de 5**. Como cada muestra son 6 bits, tenemos un grupo de 6x4 = 24 bits
 
