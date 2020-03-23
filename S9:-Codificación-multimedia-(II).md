@@ -269,6 +269,7 @@ TODO
 
 # Creditos
 
+* Imagen del Prisma de Newton. De Suidroot - Trabajo propio, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=3728535
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
 # Licencia
