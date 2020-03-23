@@ -214,7 +214,7 @@ Para cada pixel tenemos **tres señales analógicas** que se corresponden con la
 
 En la **recepción** el **canal de datos** se **demultiplexa** obteniéndose de nuevo los canales correspondientes a cada uno de los **colores primerios**. Se convierte a una señal analógica y se muestra en la **pantalla**
 
-## Transmisión de vídeo
+## Transmisión de vídeo digital
 
 TODO
 
