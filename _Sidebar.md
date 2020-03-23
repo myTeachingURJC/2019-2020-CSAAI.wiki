@@ -13,7 +13,7 @@
 [S6: HTML. Audio y vídeo](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S6:-HTML:-audio-y-v%C3%ADdeo)  
 [S7: Protocolo HTTP](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S7:-Protocolo-HTTP)  
 [S8: Codif. Multimedia I](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia-(I))  
-[S9: Codificación Multimedia (II)]  
+[S9: Codif. Multimedia (II)](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S9:-Codificaci%C3%B3n-multimedia-(II)#captura-de-v%C3%ADdeo)  
 [S10: Comunicac. Multimedia (I)]  
 [S11: Comunicac. Multimedia (II)]  
 [S12: Arquitecturas de red para Multimedia]  
