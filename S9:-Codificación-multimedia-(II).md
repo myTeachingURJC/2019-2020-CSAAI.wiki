@@ -16,6 +16,7 @@
     * [Muestreo](#muestreo)  
     * [Cuantificación](#cuantificaci%C3%B3n)  
   * [Formatos PCM y LPCM](#formatos-pcm-y-lpcm)  
+  * [CODECs](#c%C3%B3decs)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
