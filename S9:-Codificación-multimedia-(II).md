@@ -15,6 +15,7 @@
   * [Conversión analógico-digital](#conversi%C3%B3n-anal%C3%B3gico-digital)  
     * [Muestreo](#muestreo)  
     * [Cuantificación](#cuantificaci%C3%B3n)  
+  * [Formatos PCM y LPCM](#formatos-pcm-y-lpcm)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
