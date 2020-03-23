@@ -77,7 +77,7 @@ Debido a ello, al realizar la conversión a digital se está introduciendo un **
 
 A la salida del **conversor A/D** tenemos un **chorro de bits**, el **bitrate**, que se mide en **bits por segundo**(bits/s ó bps)
 
-### Ejemplo
+#### Ejemplo
 
 Una señal de audio se muestrea a una **frecuencia** de **1Khz** y se usa un conversor A/D de **8 bits**. ¿Cual es el bitrate del audio digital? 
 
