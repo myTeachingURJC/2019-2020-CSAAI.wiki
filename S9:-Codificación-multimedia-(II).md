@@ -106,7 +106,13 @@ El **primer formato** elegido por la **industria multimedia** fue una variante d
 
 ### CODECS
 
-* **Misión fundamental**: Comprimir. Usar menos bits para representar la misma señal digital, o lograrlo con las menor degradación posible
+Del **conversor A/D** salen las **muestras en bruto**, con una cierta velocidad (bps). La misión de los **codecs** es reducir la cantidad de bits. Producen un **chorro de bits** a su salida que es menor que el de la entrada, de forma que la **calidad de la señal** no se degrade o lo haga lo menos posible
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/audio-05.png)
+
+Se basan en las **propiedades de los números** y en la **redundancia** que existe en la propia señal. Para entender conceptualmente sus prinicipios de funcionamiento haremos el siguiente ejemplo:
+
+
 
 ### Ejemplo conceptual:
 
