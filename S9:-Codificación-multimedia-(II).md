@@ -165,7 +165,7 @@ Esta frecuencia es una magnitud objetiva, que se puede **medir**. A bajas frecue
 
 #### Propiedades: reflexión y refracción
 
-Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en dos: una parte se refleja y otra parte entra en el medio. Em ambos casos, **la frecuencia NO varía**. Sin embargo, el **ángulo de la onda refractada** depende de la longitud de onda, que sí que **cambia con el medio**
+Cuando una onda electromagnética pasa de un medio a otro, la onda se divide en dos: una parte se refleja y otra parte entra en el medio. En ambos casos, **la frecuencia NO varía**. Sin embargo, el **ángulo de la onda refractada** depende de la longitud de onda, que sí que **cambia con el medio**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-02.png)
 
