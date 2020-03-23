@@ -22,7 +22,7 @@
 * [Vídeo](#v%C3%ADdeo)
   * [Luz](#luz)  
     * [Propiedades: Reflexión y refracción](#propiedades-reflexi%C3%B3n-y-refracci%C3%B3n)  
-    * [Colores primerios: Rojo-Verde-Azul](#colores-primarios-rojo-verde-azul)  
+    * [Colores primarios: Rojo-Verde-Azul](#colores-primarios-rojo-verde-azul)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
