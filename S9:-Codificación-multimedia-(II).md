@@ -104,7 +104,7 @@ El **primer formato** elegido por la **industria multimedia** fue una variante d
   * **CDs**: Muestreo a 44.1K con 16 bits por muestra
   * **DVDs**: Muestreo a 192K con 24 bits por muestra  
 
-### Códecs
+### CODECS
 
 * **Misión fundamental**: Comprimir. Usar menos bits para representar la misma señal digital, o lograrlo con las menor degradación posible
 
