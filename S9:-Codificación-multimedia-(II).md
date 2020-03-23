@@ -178,7 +178,7 @@ y logró **reconstruir luz blanca** a partir de estas **componentes fundamentale
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-04.png)
 
-### Colores primarios: Rojo-Verde-Azul
+#### Colores primarios: Rojo-Verde-Azul
 
 * [RGB](https://es.wikipedia.org/wiki/RGB). Colores primarios: Rojo-verde-azul. ¡¡Concepto biológico!!
 * Construcción aditiva de colores
