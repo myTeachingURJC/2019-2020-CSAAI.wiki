@@ -180,8 +180,11 @@ y logró **reconstruir luz blanca** a partir de estas **componentes fundamentale
 
 #### Colores primarios: Rojo-Verde-Azul
 
-* [RGB](https://es.wikipedia.org/wiki/RGB). Colores primarios: Rojo-verde-azul. ¡¡Concepto biológico!!
-* Construcción aditiva de colores
+El ojo humano tiene **fotoreceptores** que son sensibles a ondas electromagnégicas de tres frecuencias: las correspondientes a rojo, verde y azul (En inglés [RBG](https://es.wikipedia.org/wiki/RGB)). A partir de la información recibida por estos receptores, nuestro cerebro crea los colores. Por tanto, los colores que "vemos" en realidad son interpretaciones de estos **tres colores primerios**
+
+Esta característica hace que usando **combinaciones** de estos **tres colores** podamos **representar** todos los demás colores, donde el **negro** es la ausencia de color y el **blanco** los tres con la misma intensidad
+
+Por tanto, para **obtener imágenes de vídeo**, sólo hay que capturar estos **tres colores primerios**
 
 ### Vídeo analógico
 
