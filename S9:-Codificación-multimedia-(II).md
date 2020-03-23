@@ -19,6 +19,7 @@
   * [CODECs](#codecs)  
    * [Codecs de audio más comunes](#c%C3%B3decs-de-audio-m%C3%A1s-comunes)  
   * [Encapsulado del audio](#encapsulado-del-audio)  
+* [Vídeo](#v%C3%ADdeo)
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
