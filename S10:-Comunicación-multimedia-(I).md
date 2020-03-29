@@ -21,9 +21,11 @@
 
 ## Introducción
 
-La información que está disponible en esta wiki es una **guía para el profesor**. Los contenidos se desarrollan más a fondo en las clases presenciales
+En las próximas sesiones vamos a trabajar con este **escenario**: Un **emisor** emite **paquetes multimedia** a través de internet hacia un **receptor**. Los datos multimedia pueden ser cualquiera, aunque en los ejemplos utilizaremos normalmente audio
 
-**Internet** es una red especializada en el **tráfico de datos**. El **problema a resolver** es el siguiente: ¿Cómo enviar **tráfico multimedia** en redes concebidas para datos?
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-01.png)
+
+Sin embargo, **internet** es una red especializada en el **tráfico de datos**. Entonces, el **problema a resolver** es el siguiente: ¿Cómo enviar **tráfico multimedia** en redes concebidas para datos? ¿Qué alternativas tenemos?
 
 ## Aplicaciones multimedia
 
