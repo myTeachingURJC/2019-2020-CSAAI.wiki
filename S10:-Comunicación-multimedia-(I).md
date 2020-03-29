@@ -16,6 +16,7 @@
   * [Tipos de aplicaciones multimedia](#tipos-de-aplicaciones-multimedia)  
 * [Internet](#internet)  
   * [Modelo best effort](#modelo-best-effort)  
+  * [Modelo de colas](#modelo-de-colas)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
