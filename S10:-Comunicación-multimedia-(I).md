@@ -76,9 +76,11 @@ Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
 ## Internet
 
+**Internet** es una **red** diseñada para **datos**, que se modela como un **modelo de colas**
+
 ### Modelo Best Effort
 
-Internet es una red de datos, que sigue el model "Best effort". Esto significa que se hace el mejor esfuerzo posible para entregar los paquetes, pero **NO*** se garantiza la calidad del servicio
+Internet es una red de datos, que sigue el model "Best effort". Esto significa que se hace **el mejor esfuerzo posible** para entregar los paquetes, pero **NO** se garantiza la **calidad del servicio**. Es decir, que el **ancho de banda varía**. Por ejemplo,  la velocidad de descarga de un fichero es relativa. A veces irá rápido, otras más lenta, aunque tengamos una conexión muy rápida con nuestro proveedor
 
 Si hay **mucho tráfico**, hay **congestión** y la **calidad baja**. No hay mecanismos de limitación del número de usuarios
 
