@@ -15,6 +15,7 @@
   * [Tráfico multimedia vs tráfico de datos](#tr%C3%A1fico-multimedia-vs-tr%C3%A1fico-de-datos)  
   * [Tipos de aplicaciones multimedia](#tipos-de-aplicaciones-multimedia)  
 * [Internet](#internet)  
+  * [Modelo best effort](#modelo-best-effort)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
