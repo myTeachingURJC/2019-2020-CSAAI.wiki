@@ -92,7 +92,12 @@ Internet se modela como una **red de colas**. Es importante entender esto para c
 
 ### Modelo de colas
 
-Internet se modela como una red de colas. Cada nodo intermedio funciona de la siguiente manera: Los paquetes que recibe los va metiendo en una cola. Si la cola está llena, los descarta (pérdidas). El tiempo desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. Este tiempo depende del estado de las colas. Los paquetes llegarán con retardos diferentes debido al tiempo de encolamiento, y también porque ir por rutas diferentes
+Internet se modela como una **red de colas**. Cada **nodo intermedio** funciona de la siguiente manera: 
+* Los paquetes que recibe los va metiendo en **una cola** de salida
+* Hay una cola por cada interfaz de salida
+* Si la cola está llena, los paquetes que llegan se descartan (y por tanto se pierden)
+
+El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. Este tiempo depende del estado de las colas. Los paquetes llegarán con retardos diferentes debido al tiempo de encolamiento, y también porque van por rutas diferentes
 
 ## Analizando los problemas
 
