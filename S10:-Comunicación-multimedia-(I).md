@@ -36,12 +36,18 @@ Las **aplicaciones multimedia** son **especiales**. Tienen unos requerimentos mu
 ### Tráfico multimedia vs tráfico de datos
 
 El **tráfico multimedia** está pensado para enviarse por **redes multimedia**, que tienen las siguientes características:
-* No se pueden congestionar. Típicamente realizan un control de la admisión. Si todos los recursos están ocupados no permiten acceder a más usuarios
-* Garantizan la calidad. Una vez que estás dentro, tienen garantizada una calidad mínima
+* **No se pueden congestionar**. Típicamente realizan un **control de la admisión**. Si todos los recursos están ocupados NO permiten acceder a más usuarios.
+* **Garantizan la calidad**. Una vez que estás dentro, tienen garantizada una **calidad mínima**
 
-**Internet** es una red especializada en el **tráfico de datos**, y como tal, **NO** tiene los mecanismos que requieren las **aplicaciones multimedia**: son redes que se pueden congestionar, no garantizan la calidad y no tienen control de admisión
+**Internet** es una red especializada en el **tráfico de datos**, y como tal, **NO** tiene los mecanismos que requieren las **aplicaciones multimedia**. En internet ocurre que: 
 
-El **enfoque** que se sigue es **adaptar las aplicaciones** incorporando todos los mecanismos posibles para minimizar el impacto de la red
+* **Se puede congestionar**. Implica que los datos llegarán, pero les llevará más tiempo
+* **No se garantiza la calidad**. El ancho de banda utilizable depende de cuánto tráfico haya. No está garantizado un mínimo de ancho de banda
+* **No tiene control de la admisión**. Cualquier aplicación puede enviar paquetes
+
+¿Cómo hacemos entonces para enviar **tráfico multimedia** por **Internet**? El **enfoque** que se sigue es trabajar a **nivel de aplicación**. Se **adaptan las aplicaciones** para incorporar los mecanismos posibles para minimizar el impacto de que internet sea una red de datos
+
+Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura de internet (aunque gradualmente se está haciendo)
 
 ### Tipos de aplicaciones multimedia
 
