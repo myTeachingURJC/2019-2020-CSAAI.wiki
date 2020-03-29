@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/Portada/Portada.png)
 
 # Sesión 10: Comunicación Multimedia (I)
 
