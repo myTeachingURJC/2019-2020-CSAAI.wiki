@@ -92,16 +92,22 @@ Internet se modela como una **red de colas**. Es importante entender esto para c
 
 ### Modelo de colas
 
-Internet se modela como una **red de colas**. Cada **nodo intermedio** funciona de la siguiente manera: 
-* Los **paquetes** que recibe los va metiendo en **una cola** de salida
+Internet se modela como una **red de colas**. Una cola es una **zona de almacenamiento temporal** donde se van **guardando** los **paquetes** que llegan, hasta que se puedan enviar al siguiente nodo. Cada nodo intermdio tiene una **cola** asociada a cada una de sus **interfaces de salida**. En un momento determinado, en un nodo intermdeio habrá **paquetes en espera** y **espacios libres** para recibir más paquetes
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-08.png)
+
+Pero puede ocurrir que un nodo reciba muchos paquetes y su **cola se llene**. En ese caso **no hay espacio** para almacer más. Por tanto, los paquetes que lleguen **NO** se almacenarán y se **descartarán** (se perderán). Esta es una de las razones por las que internet "pierde paquetes"
+
+Así, cada **nodo intermedio** funciona de la siguiente manera: 
+* Los **paquetes** que recibe los va metiendo en **la cola** de salida
 * Hay una **cola** por cada **interfaz** de salida
 * Si la cola está **llena**, los paquetes que llegan se **descartan** (y por tanto se pierden)
+
+En esta figura vemos el estado de **4 nodos** intermedios en un momento determinado. El **nodo 4** tiene su **cola llena**, por lo que **descartará** los paquetes que lleguen. El nodo 1 está conectado a dos nodos, por lo que tiene **dos colas de salid**a. Una de ellas está **vacía**, la otra tiene cuatro **paquetes esperando**
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-07.png)
 
 El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. Este tiempo depende del estado de las colas. Los paquetes llegarán con retardos diferentes debido al tiempo de encolamiento, y también porque van por rutas diferentes
-
-
 
 ## Analizando los problemas
 
