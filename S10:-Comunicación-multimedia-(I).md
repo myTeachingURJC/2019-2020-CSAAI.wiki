@@ -30,7 +30,7 @@ Sin embargo, **internet** es una red especializada en el **tráfico de datos**. 
 
 ## Aplicaciones multimedia
 
-Las aplicaciones multimedia son especiales. Tienen unos requerimentos muy distintos al del tráfico de datos
+Las **aplicaciones multimedia** son **especiales**. Tienen unos requerimentos muy distintos al del **tráfico de datos**
 
 ### Tráfico multimedia vs tráfico de datos
 
