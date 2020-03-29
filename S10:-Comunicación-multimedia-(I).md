@@ -51,6 +51,8 @@ El **tráfico multimedia** está pensado para enviarse por **redes multimedia**,
 
 Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura de internet (aunque gradualmente se está haciendo)
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-03.png)
+
 ### Tipos de aplicaciones multimedia
 
 Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
