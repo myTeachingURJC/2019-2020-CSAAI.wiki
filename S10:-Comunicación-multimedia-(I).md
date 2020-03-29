@@ -64,6 +64,8 @@ Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
 
 * **Streamig**: Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. Los requisitos no son tan estrictos.  **Requisito de diseño**: **1s < Retardo < 10s**. No puede haber interrupciones
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-05.png)
+
 |    | Aplicación Interactiva  |  Streaming |
 |----|-------------------------|------------|
 | **Requisito diseño**: | 150ms < Retardo < 450ms | 1s < Retardo < 10s |
