@@ -22,6 +22,7 @@
     * [Ejercicio 1](#ejercicio-1)  
     * [Ejemplo 2: Transmisión de dos paquetes](#ejemplo-2-transmisi%C3%B3n-de-dos-paquetes)  
     * [Ejemplo 3: Transmisión de 2 paquetes. Diferentes tiempos de encolamiento](#ejemplo-3-transmisi%C3%B3n-de-2-paquetes-diferentes-tiempos-de-encolamiento)  
+* [Tiempo de playout](#tiempo-de-playout)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
