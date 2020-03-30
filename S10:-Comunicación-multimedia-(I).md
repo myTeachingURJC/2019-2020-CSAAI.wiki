@@ -200,8 +200,6 @@ TODO
 
 # Creditos
 
-* Imagen de los colores primarios. De Quark67 - Trabajo propio, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=818982
-* Imagen del Prisma de Newton. De Suidroot - Trabajo propio, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=3728535
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 
 # Licencia
