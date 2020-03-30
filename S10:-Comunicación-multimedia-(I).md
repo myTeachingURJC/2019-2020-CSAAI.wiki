@@ -115,6 +115,12 @@ En esta figura vemos el estado de **4 nodos** intermedios en un momento determin
 
 El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. Este tiempo depende del estado de las colas. Los paquetes llegarán con retardos diferentes debido al tiempo de encolamiento, y también porque van por rutas diferentes
 
+### Jitter
+
+Vamos a estudiar este **modelo de colas** de internet, de una forma **intuitiva**. Supondremos que hay **dos nodos intermedios**, cada uno con su cola. Desde el **emisor** se envía el **paquete A**, ¿Cuanto tiempo tarda en llegar al receptor?
+
+(Dibujo)
+
 ## Analizando los problemas
 
 Haremos **ejemplos** para enteder bien la naturaleza de los problemas. Partimos de un escenario en el que hay un **emisor** y un **receptor** multimedia:
