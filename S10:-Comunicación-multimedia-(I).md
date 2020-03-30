@@ -121,13 +121,17 @@ Vamos a estudiar este **modelo de colas** de internet, de una forma **intuitiva*
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-09.png)
 
-La respuesta es: **DEPENDE**. No tendremos en cuenta el retardo de propagación ni el de transmisión. Vamos a pensarlo según el **tamaño de las colas**. Usaremos como unidad de tiempo relativa el número de paquetes que hay en la cola. Cada paquete introduce **una unidad de retardo**. Así, el retardo en la primer cola es de **3** (porque hay 3 paquetes esperando) y en la segunda de **1** (hay 1 paquete esperando). Por tanto, nuestro paquete tardaría 4 unidades. Tiene un retardo de 4 unidades, debido a los **tiempo de espera** en la cola
+La respuesta es: **DEPENDE**. No tendremos en cuenta el retardo de propagación ni el de transmisión. Vamos a pensarlo según el **tamaño de las colas**. Usaremos como unidad de tiempo relativa el número de paquetes que hay en la cola. Cada paquete introduce **una unidad de retardo**. Así, el retardo en la primer cola es de **3** (porque hay 3 paquetes esperando) y en la segunda de **1** (hay 1 paquete esperando). Por tanto, nuestro paquete tardaría **4 unidades**. Tiene un retardo de 4 unidades, debido a los **tiempo de espera** en la cola
 
 Ahora suponemos que se envía un **paquete exactamente igual**, del mismo tamaño, pero ahora las colas tiene otras logintudes
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-10.png)
 
+La cola del nodo 1 está vacía. Así el retardo de este paquete será de **1 unidad**. Por tanto, esta es la situación. El emisor ha enviado el mismo paquete al receptor, en la misma red. Pero una vez ha tardado 4 unidades y otra vez 1. ¡¡El retardo es variable!!
 
-(Dibujo)
+Esta **fluctuación** en el **retardo** de los paquetes se denomina **Jitter**. Y esta es la causa de los problemas de transmisión multimedia en Internet
+
+El modelo es similar al del **tráfico de coches** en una ciudad. Si vas de tu casa al trabajo en coche, todas las mañanas, y yendo siempre a la misma velocidad máxima, ¿tardarías todos los días exactamente lo mismo en ellegar?. No. Unas veces te tocará un semáforo en rojo, otras no. Algunas veces habrá más coches. En algunos cruces o rotandas a veces irás muy rápido pero otras tendrás muchos coches delante y tardarás en cruzarlas. ES **MUY VARIABLE**. Lo único que puedes garantizar es que más o menos, en condiciones normales, tardas aproximadamente 20 minutos. A veces tardas 5 minutos más, otras 5 minutos menos. Hay una orquilla en tu retardo
 
 ## Analizando los problemas
 
