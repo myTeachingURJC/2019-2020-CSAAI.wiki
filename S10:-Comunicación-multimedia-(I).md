@@ -19,6 +19,7 @@
   * [Modelo de colas](#modelo-de-colas)  
 * [Analizando los problemas](#analizando-los-problemas)  
   * [Ejemplo 1: Transmisión de un paquete](#ejemplo-1-transmisi%C3%B3n-de-un-paquete)  
+    * [Ejercicio 1](#ejercicio-1)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
