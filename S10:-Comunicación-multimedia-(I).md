@@ -17,6 +17,7 @@
 * [Internet](#internet)  
   * [Modelo best effort](#modelo-best-effort)  
   * [Modelo de colas](#modelo-de-colas)  
+  * [Jitter](#jitter)
 * [Analizando los problemas](#analizando-los-problemas)  
   * [Ejemplo 1: Transmisión de un paquete](#ejemplo-1-transmisi%C3%B3n-de-un-paquete)  
     * [Ejercicio 1](#ejercicio-1)  
