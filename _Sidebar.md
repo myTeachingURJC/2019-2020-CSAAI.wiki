@@ -14,7 +14,7 @@
 [S7: Protocolo HTTP](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S7:-Protocolo-HTTP)  
 [S8: Codif. Multimedia I](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S8:-Codificaci%C3%B3n-multimedia-(I))  
 [S9: Codif. Multimedia (II)](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S9:-Codificaci%C3%B3n-multimedia-(II))  
-[S10: Comunicac. Multi. I](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I))  
+[S10: Com. Multimedia I](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/S10:-Comunicaci%C3%B3n-multimedia-(I))  
 [S11: Comunicac. Multimedia (II)]  
 [S12: Arquitecturas de red para Multimedia]  
 [S13: Ejercicios]  
