@@ -18,6 +18,7 @@
   * [Modelo best effort](#modelo-best-effort)  
   * [Modelo de colas](#modelo-de-colas)  
 * [Analizando los problemas](#analizando-los-problemas)  
+  * [Ejemplo 1: Transmisión de un paquete](#ejemplo-1-transmisi%C3%B3n-de-un-paquete)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
