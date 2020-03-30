@@ -128,7 +128,7 @@ Ahora suponemos que se envía un **paquete exactamente igual**, del mismo tamañ
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-10.png)
 
-La cola del nodo 1 está vacía. Así el retardo de este paquete será de **1 unidad**. Por tanto, esta es la situación. El emisor ha enviado el mismo paquete al receptor, en la misma red. Pero una vez ha tardado 4 unidades y otra vez 1. ¡¡El retardo es variable!!
+La cola del nodo 1 está vacía. Así el retardo de este paquete será de **1 unidad**. Por tanto, esta es la situación. El emisor ha enviado el mismo paquete al receptor, en la misma red. Pero una vez ha tardado 4 unidades y otra vez 1. **¡¡El retardo es variable!!**
 
 Esta **fluctuación** en el **retardo** de los paquetes se denomina **Jitter**. Y esta es la causa de los problemas de transmisión multimedia en Internet
 
