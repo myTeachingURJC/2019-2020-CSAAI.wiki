@@ -119,6 +119,14 @@ El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo d
 
 Vamos a estudiar este **modelo de colas** de internet, de una forma **intuitiva**. Supondremos que hay **dos nodos intermedios**, cada uno con su cola. Desde el **emisor** se envía el **paquete A**, ¿Cuanto tiempo tarda en llegar al receptor?
 
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-09.png)
+
+La respuesta es: **DEPENDE**. No tendremos en cuenta el retardo de propagación ni el de transmisión. Vamos a pensarlo según el **tamaño de las colas**. Usaremos como unidad de tiempo relativa el número de paquetes que hay en la cola. Cada paquete introduce **una unidad de retardo**. Así, el retardo en la primer cola es de **3** (porque hay 3 paquetes esperando) y en la segunda de **1** (hay 1 paquete esperando). Por tanto, nuestro paquete tardaría 4 unidades. Tiene un retardo de 4 unidades, debido a los **tiempo de espera** en la cola
+
+Ahora suponemos que se envía un **paquete exactamente igual**, del mismo tamaño, pero ahora las colas tiene otras logintudes
+
+
+
 (Dibujo)
 
 ## Analizando los problemas
