@@ -189,12 +189,6 @@ Si nos fijamos en la línea de reproducción, **no hay saltos**. Hemos conseguid
 * [Introducción a los servicios multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/Tema-7-Introduccion-servicios-multimedia.pdf). Albert Branch. Universidad Carlos III de Madrid
 * [Aplicaciones multimedia en la red Internet](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/notas_clase_tema_3.pdf). Apuntes de clase. Albert Branch. Universidad Carlos III de Madrid
 
-
-## Descargas
-
-TODO
-
-
 # El rincón Friki
 
 TODO
