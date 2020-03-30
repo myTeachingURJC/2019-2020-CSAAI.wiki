@@ -20,6 +20,7 @@
 * [Analizando los problemas](#analizando-los-problemas)  
   * [Ejemplo 1: Transmisión de un paquete](#ejemplo-1-transmisi%C3%B3n-de-un-paquete)  
     * [Ejercicio 1](#ejercicio-1)  
+    * [Ejemplo 2: Transmisión de dos paquetes](#ejemplo-2-transmisi%C3%B3n-de-dos-paquetes)  
 * TODO
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
