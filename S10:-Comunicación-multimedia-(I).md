@@ -112,12 +112,12 @@ El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo d
 
 ## Analizando los problemas
 
-Haremos **ejemplos** para enteder bien la naturaleza de los problemas. Partimos de un escenario en el que hay un **emisor** y **receptores** multimedia:
+Haremos **ejemplos** para enteder bien la naturaleza de los problemas. Partimos de un escenario en el que hay un **emisor** y un **receptor** multimedia:
 
-* El emisor está constantemente enviando paquetes (tasa constante)
-* Todos los paquetes son iguales, de longitud fija (por ejemplo 20ms)
-* Queremos que la reproducción en destino sea continua (y no a saltos)
-* Supondremos que el retardo de propagación es 0 (los bytes llegan instantáneamente de un nodo a otro)
+* El **emisor** está constantemente enviando paquetes (tasa constante)
+* Todos los **paquetes** son **iguales**, de longitud fija (por ejemplo 20ms)
+* Queremos que la **reproducción** en destino sea **continua** (y no a saltos)
+* Supondremos que el **retardo de propagación** es 0 (los bytes llegan instantáneamente de un nodo a otro)
 
 ### Ejemplo 1: Transmisión de un paquete
 
