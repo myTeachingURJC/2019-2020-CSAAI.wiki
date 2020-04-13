@@ -5,7 +5,8 @@
 * **Tiempo**: 2h
 * **Fecha**: Martes, 14 de Abril de 2020
 * **Objetivos de la sesión**:
-  * 
+  * Presentar la práctica 4
+  * Experimentar con el vídeo remoto
   
 ## Contenido
 
