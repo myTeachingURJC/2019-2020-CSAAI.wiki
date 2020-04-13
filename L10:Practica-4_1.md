@@ -13,7 +13,6 @@
 * [Enunciado práctica 4](#enunciado-pr%C3%A1ctica-4) 
   * [Mejoras](#mejoras)  
 * [Especificando una fuente remota de vídeo](#especificando-una-fuente-remota-de-v%C3%ADdeo)  
-* TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
