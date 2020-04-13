@@ -1,12 +1,12 @@
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/Portada/Portada.png)
 
-# Sesión Laboratorio 10: Práctica 4-1
+# Sesiones de Laboratorio 10 y 11: Práctica 4-1, 4-2
 
 * **Tiempo**: 2h
-* **Fecha**: Martes, 14 de Abril de 2020
-* **Objetivos de la sesión**:
-  * Presentar la práctica 4
+* **Fecha**: Martes 14 y Jueves 16 de abril de 2020
+* **Objetivos de las sesiones**:
   * Experimentar con el vídeo remoto
+  * Hacer la prácica 4
   
 ## Contenido
 
