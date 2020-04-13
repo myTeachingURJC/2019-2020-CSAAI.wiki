@@ -36,17 +36,7 @@ Sólo se escuchará el audio de la fuente seleccionada
 
 * **Imagen estática**: Añadir un cuarto canal que permita mostrar una imagen estática, con un mensaje que ponga "Emisión en Pruebas". Este canal se podrá seleccionar en cualquier momento
 
-
-## Actividades guiadas
-
-### Preparar práctica 4
-
-* Créate en el github un repositorio con este nombre:  **2018-19-CSAAI-Video**
-* **¡Importante!**. Al crear el repo inicialízalo con un **README**
-* Cambia las **propiedades** del repo para que sea accesible como un **página web**
-
-
-### Reproducción de vídeo local
+## Reproducción de vídeo local
 
 Para hacer pruebas con vídeo es muy útil utilizar **ficheros .mp4** de vídeo almacenados localmente, ya que pueden tener un tamaño mayor. Para reproducirlo se usa la etiqueta **\<video\>** a la que se agregan **atributos**. Puedes encontrar la lista de todos los atributos en este enlace: [Atributos vídeo html5 (w3school)](https://www.w3schools.com/tags/tag_video.asp)
 
