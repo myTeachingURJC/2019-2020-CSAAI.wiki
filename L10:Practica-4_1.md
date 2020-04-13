@@ -10,6 +10,7 @@
 ## Contenido
 
 * [Enunciado práctica 4](#enunciado-pr%C3%A1ctica-4) 
+  * [Mejoras](#mejoras)  
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
