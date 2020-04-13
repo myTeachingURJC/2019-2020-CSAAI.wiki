@@ -32,6 +32,10 @@
 
 ## Introducción
 
+Seguimos con nuestro **escenario** de transmisión multimedia
+
+![](https://raw.githubusercontent.com/myTeachingURJC/2019-2020-CSAAI/master/S10/intro-01.png)
+
 Cuando usamos internet para transmitir **tráfico multimedia** tenemos varios problemas que hay que solucionar. Dos ellos son:
 * **Pérdida de paquetes**. ¿Cómo hacemos para recuperar los paquetes perdidos?
 * **Congestión**. Si la red se congestiona y los paquetes tardan cada vez más en llegar, ¿Qué podemos hacer? 
