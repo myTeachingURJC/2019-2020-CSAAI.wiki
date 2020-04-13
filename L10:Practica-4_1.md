@@ -18,9 +18,9 @@
 
 **Realizador de TV**. El objetivo de esta práctica es aprender a manejar **vídeo** y **audio** en los clientes javascript. Se propone realizar una aplicación web para un **realizador de televisión**, que tiene 3 **fuentes de vídeo** disponibles y debe **seleccionar** en cada momento qué mostrar en la señal de **vídeo final** que se está retransmitiendo
 
-(Dibujo)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/realizador-01.png)
 
-La aplicación deberá mostrar las **tres fuentes de vídeo**, sin audio. Mediante tres botones, se selecciona la fuente a mostrar. Deberá indicarse mediante un recuadro la fuente que se está visualizando actualmente
+La aplicación deberá mostrar las **tres fuentes de vídeo**, sin audio. Mediante tres botones, se **selecciona** la fuente a mostrar. Deberá indicarse mediante un recuadro la fuente que se está visualizando actualmente
 
 Sólo se escuchará el audio de la fuente seleccionada
 
