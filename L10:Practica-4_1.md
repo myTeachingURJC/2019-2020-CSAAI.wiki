@@ -112,20 +112,8 @@ Con el atributo poster se especifica la imagen a colocar en el visualizador del 
 En esta **animación** se muestra en funcionamiento. Al arrancar se visuliza la imagen del **poster**. Al apretar el botón de **ver**, empiza a visualizarse el vídeo. Si se vuelve a apretar otra vez en ver, el vídeo comienza desde el principio. Con el botón de parar el vídeo se detiene, y como se muestra la imagen fija del poster
 
 
-![]()
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/realizador-02.gif)
 
-
-## Actividades no guiadas
-
-* Empieza con la práctica 4
-* Para las fuentes de vídeo puedes usar las que quieras. Aquí hay tres fuentes que se grabaron con estudiantes del curso 2016-2017. Están alojadaas en los servidores de la escuela:
-  * [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4)
-  * [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4)
-  * [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4)  
-* Puedes encontrar más información sobre cómo usar el vídeo en javascript en estos enlaces:
-  * [CSAAI Teoría. Sesión 6: elementos de audio y vídeo](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/S6:-Elementos-de-audio-y-v%C3%ADdeo#elemento-v%C3%ADdeo)
-  * [Tutorial de vídeo en el W3School](https://www.w3schools.com/html/html5_video.asp)
-  * [Tutorial de Audio en el W3School](https://www.w3schools.com/html/html5_audio.asp)
 
 # Autor
 
