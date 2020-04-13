@@ -11,7 +11,7 @@
 
 * [Enunciado práctica 4](#enunciado-pr%C3%A1ctica-4) 
   * [Mejoras](#mejoras)  
-* [Reproducción de vídeo local](#reproducci%C3%B3n-de-v%C3%ADdeo-local)  
+* [Especificando una fuente remota de vídeo](#especificando-una-fuente-remota-de-v%C3%ADdeo)  
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
