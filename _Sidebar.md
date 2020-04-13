@@ -35,7 +35,7 @@
 
 ## Práctica 4: Vídeo
 
-[L10: Práctica 4-1]  
+[L10: Práctica 4-1](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L10:Practica-4_1)  
 [L11: Práctica 4-2]  
 
 ## Práctica 5: Procesado de imagen
