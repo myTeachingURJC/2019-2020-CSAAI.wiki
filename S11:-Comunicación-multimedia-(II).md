@@ -1,29 +1,28 @@
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S11/Portada/Portada.png)
 
 # Sesión 11: Comunicación Multimedia (II)
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 13-Abril-2020 
+* **Fecha**: Martes, 14-Abril-2020 
 * **Objetivos de la sesión**:
-  * 
+  * Mostrar las opciones que hay para solucionar los problemas de pérdidas de paquetes y congestión para el envío de contenido multimedia
 
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Aplicaciones multimedia](#aplicaciones-multimedia)  
-  * [Tráfico multimedia vs tráfico de datos](#tr%C3%A1fico-multimedia-vs-tr%C3%A1fico-de-datos)  
-  * [Tipos de aplicaciones multimedia](#tipos-de-aplicaciones-multimedia)  
-* [Internet](#internet)  
-  * [Modelo best effort](#modelo-best-effort)  
-  * [Modelo de colas](#modelo-de-colas)  
-  * [Jitter](#jitter)
-* [Analizando los problemas](#analizando-los-problemas)  
-  * [Ejemplo 1: Transmisión de un paquete](#ejemplo-1-transmisi%C3%B3n-de-un-paquete)  
-    * [Ejercicio 1](#ejercicio-1)  
-  * [Ejemplo 2: Transmisión de dos paquetes](#ejemplo-2-transmisi%C3%B3n-de-dos-paquetes)  
-  * [Ejemplo 3: Transmisión de 2 paquetes. Diferentes tiempos de encolamiento](#ejemplo-3-transmisi%C3%B3n-de-2-paquetes-diferentes-tiempos-de-encolamiento)  
-* [Tiempo de playout](#tiempo-de-playout)  
-  * [Ejercicios](#ejercicios)  
+* [Tecnicas de recuperación](#t%C3%A9cnicas-de-recuperaci%C3%B3n)
+  * [Técnicas de recuperación con retransmisión](#t%C3%A9cnicas-de-recuperaci%C3%B3n-con-retransmisi%C3%B3n)
+  * [Técnicas de recuperación sin retransmisión](#t%C3%A9cnicas-de-recuperaci%C3%B3n-sin-retransmisi%C3%B3n)
+    * [Corrección de errores (FEC)](#correcci%C3%B3n-de-errores-fec)
+      * [Intuición sobre la detección de errores](#intuici%C3%B3n-sobre-la-detecci%C3%B3n-de-errores)
+      * [Intuición sobre la corrección de errores](#intuici%C3%B3n-sobre-correcci%C3%B3n-de-errores)
+      * [FEC genérico](#fec-gen%C3%A9rico)
+        * [Ejercicio 1](#ejercicio-1)
+      * [FEC para audio](#fec-para-audio)
+      * [FEC para vídeo](#fec-para-v%C3%ADdeo)
+    * [Entrelazado](#entrelazado-audio)
+    * [Reconstrucción](#reconstrucci%C3%B3n-audio)
+* [Técnicas de adaptación de la tasa de envío](#t%C3%A9cnicas-de-adaptaci%C3%B3n-de-la-tasa-de-env%C3%ADo)
 * [Descargas](#descargas)
 * [El rincón friki](#el-rinc%C3%B3n-friki)
 * [Autor](#autor)
@@ -33,180 +32,133 @@
 
 ## Introducción
 
-En las próximas sesiones vamos a trabajar con este **escenario**: Un **emisor** emite **paquetes multimedia** a través de internet hacia un **receptor**. Los datos multimedia pueden ser cualquiera, aunque en los ejemplos utilizaremos normalmente audio
+Cuando usamos internet para transmitir **tráfico multimedia** tenemos varios problemas que hay que solucionar. Dos ellos son:
+* **Pérdida de paquetes**. ¿Cómo hacemos para recuperar los paquetes perdidos?
+* **Congestión**. Si la red se congestiona y los paquetes tardan cada vez más en llegar, ¿Qué podemos hacer? 
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-01.png)
+## Técnicas de recuperación
 
-Sin embargo, **internet** es una red especializada en el **tráfico de datos**. Entonces, el **problema a resolver** es el siguiente: ¿Cómo enviar **tráfico multimedia** en redes concebidas para datos? ¿Qué alternativas tenemos?
+Internet es una red que **pierde paquetes** con mucha facilidad, por tres **causas** fundamentalmente:
 
-## Aplicaciones multimedia
+* **Errores en los bits**. Se detecta mediante el CRC que la trama recibida tiene bits incorrectos. En ese caso se descartan. Es como si **NO** se hubiesen enviado
+* **Cola llena**. Llega un paquete a un servidor y su cola de retransmisión está **llena**. Se descarta el paquete
+* **TTL del paquete IP llega a 0**: El servidor descarta el paquete
+* **Tiempo mayor que el playout**: Si un paquete llega pasado el tiempo de playout, es muy tarde. Se descarta
 
-Las **aplicaciones multimedia** son **especiales**. Tienen unos requerimentos muy distintos al del **tráfico de datos**
+El resultado en todos los casos es que hay uno o varios paquetes que se **han perdido**. ¿Cómo podemos solucionar este problema?
 
-### Tráfico multimedia vs tráfico de datos
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-01.svg?sanitize=true)
 
-El **tráfico multimedia** está pensado para enviarse por **redes multimedia**, que tienen las siguientes características:
-* **No se pueden congestionar**. Típicamente realizan un **control de la admisión**. Si todos los recursos están ocupados NO permiten acceder a más usuarios.
-* **Garantizan la calidad**. Una vez que estás dentro, tienen garantizada una **calidad mínima**
+### Técnicas de recuperación con retransmisión
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-02.png)
+La **retransmisión** es el mecanismo usado por **TCP** y por todas las aplicaciones que estén sobre TCP. Al final garantiza que los paquetes llegarán ordenados y sin duplicados. Si no llegan tanto el emisor como el receptor reciben notificaciones
 
-**Internet** es una red especializada en el **tráfico de datos**, y como tal, **NO** tiene los mecanismos que requieren las **aplicaciones multimedia**. En internet ocurre que: 
+Esta técnica tiene el inconveniente de que **no garantiza el tiempo de llegada**: los paquetes pueden llegar pronto o tarde. No hay control sobre el tiempo. Su uso dependen de la aplicación:
+* **Aplicaciones de datos**: Es factible su uso (es para lo que se diseñó). Garantizar que los datos llegan, y que lo hacen de forma ordenada
+* **Aplicaciones de streaming**: Aunque es factible usar TCP, no es aconsejable
+* **Aplicaciones interactivas**: No es factible
 
-* **Se puede congestionar**. Implica que los datos llegarán, pero les llevará más tiempo
-* **No se garantiza la calidad**. El ancho de banda utilizable depende de cuánto tráfico haya. No está garantizado un mínimo de ancho de banda
-* **No tiene control de la admisión**. Cualquier aplicación puede enviar paquetes
+### Técnicas de recuperación sin retransmisión
 
-¿Cómo hacemos entonces para enviar **tráfico multimedia** por **Internet**? El **enfoque** que se sigue es trabajar a **nivel de aplicación**. Se **adaptan las aplicaciones** para incorporar los mecanismos posibles para minimizar el impacto de que internet sea una red de datos
+Se basan en dos principios: **redundancia** y **percepción subjetiva**
 
-Se trabaja a **nivel de aplicación** porque no podemos cambiar la arquitectura de internet (aunque gradualmente se está haciendo)
+#### Corrección de errores (FEC)
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-03.png)
+Estas técnicas se basan en introducir **redundancia** en la información enviada, y a partir de ella lograr **recuperar el paquete original** perdido
 
-### Tipos de aplicaciones multimedia
+##### Intuición sobre la detección de errores
 
-Las **aplicaciones multimedia** las dividimos en dos grandes grupos:
+Primero veremos de forma intuitiva cómo funciona la **detección de errores**. Tanto el emisor como el receptor deben **acordar** que en todos los mensajes que intercambian se cumple **una propiedad**. Por ejemplo, que todos los datos tengan un **número par de unos** (criterio de paridad par. El 0 es par)
 
-* **Aplicaciones interactivas**: (Video conferencias, voz sobre IP, etc...) Son bidireccionales. Los retardos tiene que ser muy pequeños. Son las más restricticas. **Requesito de diseño**: El **retardo** debe cumplir la siguiente condición: **150ms < Retardo < 450ms**. NO puede haber interrupciones
+* **Ejemplo**: Envío de datos de 8 bits, con paridad par.  Los datos son de 8 bits, a los que se añade un bit de **redundancia**: el **bit de paridad**. Este bit se añade para cumplir con el criterio de que el número de 1's sea siempre par
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-04.png)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-02.svg?sanitize=true)
 
-* **Streamig**: Reproducción en el receptor los contenidos multimedia emitidos desde el emisor. Los requisitos no son tan estrictos.  **Requisito de diseño**: **1s < Retardo < 10s**. No puede haber interrupciones
+Los paquetes que se transmiten en este ejemplo son de **9 bits** y tienen que cumplir siempre que el **número total** de bits sea **par**. Cuando llega un paquete en el receptor, se comprueba este criterio de paridad par. Si el dato tiene un número impar de bits, se tiene la certeza de que es **incorrecto**, y se descarta
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-05.png)
+##### Intuición sobre corrección de errores
 
-|    | Aplicación Interactiva  |  Streaming |
-|----|-------------------------|------------|
-| **Requisito diseño**: | 150ms < Retardo < 450ms | 1s < Retardo < 10s |
-| **Interrupciones**  |  NO  | NO |
+Hay un efecto conocido de los [rayos cósmicos](https://es.wikipedia.org/wiki/Radiaci%C3%B3n_c%C3%B3smica) sobre las memorias de silicio: [el cambio de un bit](https://en.wikipedia.org/wiki/Soft_error). Este efecto es muy poco probable en la tierra, pero es mucho mayor en el espacio: los bits de los equipos pueden cambiar de estado sin previo aviso
 
-**Retardo**: Tiempo desde que se emite hasta que se recibe. Está compuesto por el **retardo de propagación** (fijo) más el **retardo de encolamiento** (variable)
+Una manera de detectarlo y **corregirlo** es usando un sistema de **bits triplicados**: por cada bit se añaden dos más. La redundancia aquí es muy alta. De esta forma, hay unos circuitos que determinan cuál es el valor del bit correcto, comprobando el estado de la mayoría
 
-## Internet
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-03.svg?sanitize=true)
 
-**Internet** es una **red** diseñada para **datos**, que se modela como un **modelo de colas**
+Por ejemplo, si dos bits de la misma posición del registro están a 1 y un tercero a 0, se toma el valor de 1
 
-### Modelo Best Effort
+##### FEC genérico
 
-Internet es una red de datos, que sigue el model "Best effort". Esto significa que se hace **el mejor esfuerzo posible** para entregar los paquetes, pero **NO** se garantiza la **calidad del servicio**. Es decir, que el **ancho de banda varía**. Por ejemplo,  la velocidad de descarga de un fichero es relativa. A veces irá rápido, otras más lenta, aunque tengamos una conexión muy rápida con nuestro proveedor
+Una técnica de corrección de errores es la **FEC genérica**, que se basa en esta idea de añadir más redundancia para intentar **recuperar el paquete perdido**. Los paquetes a transmitir se colocan en **grupos de n paquetes**, donde n es un **parámetro**. A partir de estos n paquetes, se calcula un **paquete adicional de redundancia** y se envía en total **n+1 paquetes**: los n paquetes de datos más el paquete de redundancia. Se acuerda entre emisor y receptor una determinada propiedad que se debe cumplir siempre, y que se comprobará en el receptor para **recuperar el paquete perdido**
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-06.png)
+Veremos un **ejemplo**. Supongamos que los paquetes son de 3 bits (L = 3), Y los agrupamos de 4 en 4 (n = 4). El criterio que se establece es el de colocar todos paquetes en filas consecutivas, y comprobar que en todas las **columnas** hay un número **par de bits**. Con ello se crea un **nuevo paquete de redundancia**, de 3 bits, que se envía junto con el resto. En total **se envían 5 paquetes** al receptor
 
-Si hay **mucho tráfico**, hay **congestión** y la **calidad baja**. No hay mecanismos de limitación del número de usuarios
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-04.svg?sanitize=true)
 
-Internet se modela como una **red de colas**. Es importante entender esto para compronder la naturaleza del los problemas con el tráfico multimedia
+Supongamos que el **paquete 3** se ha **perdido** en el camino (ha sido descartado por la red) y sólo han llegado 4 paquetes. El receptor **rehace** los cálculos y aplicando el criterio establecido obtiene un **nuevo paquete**... ¡que mágicamente es el paquete perdido 3! A todos los efectos es como si **el paquete no se hubiera perdido**. A la aplicación le llegan exactamente los mismos paquetes que se habían enviado
 
-### Modelo de colas
+**¿Qué precio se paga por usar FEC?**
+* El caudal aumenta en 1/n
+* Sólo válido si se pierde 1 paquete de cada grupo. Por ello se usa con **valores pequeños de n**. En esos casos se recuperan casi todos los paquetes
 
-Internet se modela como una **red de colas**. Una cola es una **zona de almacenamiento temporal** donde se van **guardando** los **paquetes** que llegan, hasta que se puedan enviar al siguiente nodo. Cada nodo intermdio tiene una **cola** asociada a cada una de sus **interfaces de salida**. En un momento determinado, en un nodo intermdeio habrá **paquetes en espera** y **espacios libres** para recibir más paquetes
+###### Ejercicio 1
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-08.png)
+En el receptor se reciben un grupo de 6 paquetes de 5 bits, P1 = 00100, P2 = 11111, P4 = 10101, P5 = 00000, P6 = 01110, pero el paquete 3 NO llega. Si se está usando una técnicas FEC genérica, determinar cuál era el paquete 3
 
-Pero puede ocurrir que un nodo reciba muchos paquetes y su **cola se llene**. En ese caso **no hay espacio** para almacer más. Por tanto, los paquetes que lleguen **NO** se almacenarán y se **descartarán** (se perderán). Esta es una de las razones por las que internet "pierde paquetes"
+##### FEC para Audio
 
-Así, cada **nodo intermedio** funciona de la siguiente manera: 
-* Los **paquetes** que recibe los va metiendo en **la cola** de salida
-* Hay una **cola** por cada **interfaz** de salida
-* Si la cola está **llena**, los paquetes que llegan se **descartan** (y por tanto se pierden)
+Un caso particular de FEC, que funciona muy bien para audio (aunque NO para vídeo) consiste en usar como redundancia **un segundo flujo de peor calidad**. Así, se tiene un flujo **principal** de mejor calidad, y uno **secundario** de peor calidad
 
-En esta figura vemos el estado de **4 nodos** intermedios en un momento determinado. El **nodo 4** tiene su **cola llena**, por lo que **descartará** los paquetes que lleguen. El nodo 1 está conectado a dos nodos, por lo que tiene **dos colas de salid**a. Una de ellas está **vacía**, la otra tiene cuatro **paquetes esperando**
+Por ejemplo, se usa **PCM** a **64Kbps** para el flujo principal, y uno **GSM** a **13Kbps** como secuendario. Estos flujos se **combinan** en el envío de forma que el elemento **n** del flujo principal se combine con el **n-1** del flujo secuendario
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-07.png)
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-05.svg?sanitize=true)
 
-El **tiempo** desde que llega un paquete hasta que se envía se llama **tiempo de encolamiento**. Este tiempo depende del estado de las colas. Los paquetes llegarán con retardos diferentes debido al tiempo de encolamiento, y también porque van por rutas diferentes
+La combinación de **alta calidad** con secuencias esporádicas de **baja calidad** genera proporciona una calidad global buena (Siempre que no haya secuencias perdidas)
 
-### Jitter
+##### FEC para Vídeo
 
-Vamos a estudiar este **modelo de colas** de internet, de una forma **intuitiva**. Supondremos que hay **dos nodos intermedios**, cada uno con su cola. Desde el **emisor** se envía el **paquete A**, ¿Cuanto tiempo tarda en llegar al receptor?
+Esta técnica se denomina **PET** (Priority Encoding Transmission). La idea es que según la **importancia** de la trama de vídeo se añade más redundancia
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-09.png)
+En MPEG hay tres tipos de tramas: I, P y B. Las I son independientes y son las más importantes. Las P se crean a partir de las tramas I y de las P más cercanas y finalmete las B se interpolan a partir de dos tramas P e I más cercanas
 
-La respuesta es: **DEPENDE**. No tendremos en cuenta el retardo de propagación ni el de transmisión. Vamos a pensarlo según el **tamaño de las colas**. Usaremos como unidad de tiempo relativa el número de paquetes que hay en la cola. Cada paquete introduce **una unidad de retardo**. Así, el retardo en la primer cola es de **3** (porque hay 3 paquetes esperando) y en la segunda de **1** (hay 1 paquete esperando). Por tanto, nuestro paquete tardaría **4 unidades**. Tiene un retardo de 4 unidades, debido a los **tiempo de espera** en la cola
+Las tramas se dividen en bloques y se construyen paquetes usando una palabra de cada bloque y añadiendo redundancia. Para tramas I se dividen en bloques de menos palabras por lo que hay más redundancia y están más protegidas
 
-Ahora suponemos que se envía un **paquete exactamente igual**, del mismo tamaño, pero ahora las colas tiene otras logintudes
+El resultado es que si se reciben al menos el 60% de los paquetes enviados, podremos recuperar todas las tramass I. Con el 80% todas las P y con el 95% todas las B
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S10/intro-10.png)
+#### Entrelazado (Audio)
 
-La cola del nodo 1 está vacía. Así el retardo de este paquete será de **1 unidad**. Por tanto, esta es la situación. El emisor ha enviado el mismo paquete al receptor, en la misma red. Pero una vez ha tardado 4 unidades y otra vez 1. **¡¡El retardo es variable!!**
+Esta técnica es **complementaria al FEC**, y se utiliza para **audio**. Partimos de **paquetes de 20ms**. Los dividimos en **secuencias de 5ms**. En vez de enviar los paquetes tal cual, se **entrelazan**, creando **nuevos paquetes** tomando una de las secuencias de cada uno de los paquetes originales. De esta forma, si se pierde uno de estos paquetes, solo se pierden 5ms de cada uno de los 20ms originales. Aparecen "huecos" en el audio, pero al ser de poca duración **aumenta la calidad del audio percibido** con respecto a tener un hueco de 20ms
 
-Esta **fluctuación** en el **retardo** de los paquetes se denomina **Jitter**. Y esta es la causa de los problemas de transmisión multimedia en Internet
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-06.svg?sanitize=true)
 
-El modelo es similar al del **tráfico de coches** en una ciudad. Si vas de tu casa al trabajo en coche, todas las mañanas, y yendo siempre a la misma velocidad máxima, ¿tardarías todos los días exactamente lo mismo en ellegar?. No. Unas veces te tocará un semáforo en rojo, otras no. Algunas veces habrá más coches. En algunos cruces o rotandas a veces irás muy rápido pero otras tendrás muchos coches delante y tardarás en cruzarlas. ES **MUY VARIABLE**. Lo único que puedes garantizar es que más o menos, en condiciones normales, tardas aproximadamente 20 minutos. A veces tardas 5 minutos más, otras 5 minutos menos. Hay una orquilla en tu retardo
+* **Ventajas** del entrelazado: No aumenta el caudal utilizado
+* **Inconvenientes**: Retardo adicional. No válido para aplicaciones interactivas. Sí para streaming
 
-## Analizando los problemas
+#### Reconstrucción (Audio)
 
-Haremos **ejemplos** para enteder bien la naturaleza de los problemas. Partimos de un escenario en el que hay un **emisor** y un **receptor** multimedia:
+El paquete perdido se **reconstruye**. Existen **dos modalidades**:
 
-* El **emisor** está constantemente enviando paquetes (tasa constante)
-* Todos los **paquetes** son **iguales**, de longitud fija (por ejemplo 20ms)
-* Queremos que la **reproducción** en destino sea **continua** (y no a saltos)
-* Supondremos que el **retardo de propagación** es 0 (los bytes llegan instantáneamente de un nodo a otro)
+* **Reconstrucción por repetición**. Simplemente se repite el paquete inmediatamente a continuación del perdido
+* **Reconstrucción por interpolación**: Se interpola la información del paquete anterior y posterior al peridod
 
-### Ejemplo 1: Transmisión de un paquete
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S11-comunicacion-mult-II/src/perdidas-07.svg)
 
-Tenemos la siguiente red:
+* Sólo es válido para paquetes de corta duración, entre 5 y 40ms
+* Técnica buena cuando las pérdidas de paquetes están por debajo del 15%
+* Técnica muy buena cuando se combina con el entrelazado
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-01.svg?sanitize=true)
+## Técnicas de adaptación de la tasa de envío
 
-El **emisor** envía **un paquete** al receptor, siguiendo la **ruta** que pasa por los **nodos 1** y **3**. Los tiempo de **encolamiento** en 1 y 3 son de **5ms** (el mismo en ambos). Hacer el **diagrama de tiempos** de la comunicación y calcular el **retardo**
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-02.svg)
-
-### Ejercicio 1
-
-Suponer que el paquete ahora va por la ruta 1 -> 2 -> 3, que los tiempos de encolamiento en 1 y 3 son iguales que en el ejemplo y el **tiempo de encolamiento** en 2 es de **1 ms**. Hacer el **diagrama de tiempos** y calcular el nuevo **retardo**
-
-### Ejemplo 2: Transmisión de dos paquetes
-
-La red que tenemos ahora es esta. Sólo hay un nodo intermedio entre el emisor y el receptor
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-04.svg?sanitize=true)
-
-El emisor envía **dos paquetes** seguidos y el **tiempo de encolamiento** en el nodo intermedio es de **2ms** para ambos. Hacer el **diagrama de tiempos** y calcular el **retardo**
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-03.svg?sanitize=true)
-
-Los dos paquetes se reciben uno detras de otro (tasa constante). Esto es lo que ocurriría en una **red determinista**, en el que la ruta de los paquetes es conocida y los recursos se asignan en el inicio. La calidad queda garantizada
-
-Sin embargo, NO es el caso de Internet, donde los tiempos de encolamiento son variables y no deterministas
-
-### Ejemplo 3: Transmisión de 2 paquetes. Diferentes tiempos de encolamiento
-
-Veremos lo que sucede si ahora los tiempos de encolamiento en el nodo intermedio son diferentes. Supongamos que es de **1ms** para el paquete 1 y de **2ms** para el 2 (Antes de llegar el 2 al nodo, hay un pico de tráfico en ese nodo, y la cola ha aumentado)
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/cola-05.svg?sanitize=true)
-
-Los dos paquetes salen uno detrás del otro en el receptor, pero debido a los tiempos de encolamiento variables NO llegan seguidos, sino que hay una interrupción entre medias. La reproducción en destino no puede ser continua. **¿Qué podemos hacer?**
-
-## Tiempo de Playout
-
-Se define el **tiempo de playout** (Playout time) como el que transcurre desde que se **envía el primer paquete multimedia** hasta que empieza su **reproducción en el destino**. El contenido multimedia tiene la característica de que una vez que se comienza su reproducción, hay que evitar los parones: todo debe fluir. Por ello hay que calcular adecuadamente este tiempo de playout para **garantizar** la máxima calidad
-
-En el caso del **ejemplo 2**, el tiempo mínimo de **playout** es el mostrado en la siguiente figura:
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/playout-01.svg?sanitize=true)
-
-Nada más recibir el **paquete 1** se puede empezar a **reproducir**, dado que el segundo se está recibiendo de forma continua: no hay saltos. Este es el ejemplo de una **red determinista**, donde la calidad se puede garantizar
-
-En una red como internet, los tiempos de encolamiento difieren, como en el ejemplo 3. En esos casos los paquetes no llegan de forma continua al receptor, por lo que la reproducción NO puede empezar en cuanto se reciba el paquete 1, sino que hay que almacenarno en un buffer hasta que se puede garantizar una reproducción continua. En este ejemplo se empieza a reproducir al comienzo de la recepción del paquete 2 (sería el tiempo de playout mínimo)
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/src/playout-02.svg?sanitize=true)
-
-Si nos fijamos en la línea de reproducción, **no hay saltos**. Hemos conseguido solucionar el problema, introduciendo un buffer para retrasar la reproducción
-
-### Ejercicios
-
-* **Ejercicio 2**: Se tiene una red en la que entre el emisor y el receptor sólo hay un nodo. Se envían dos paquetes. Los paquetes son de 20ms. El tiempo de encolamiento del paquete 1 es de 2ms. El del paquete 2 de 30ms. ¿Cual es el tiempo de playout mínimo?
-
-* **Ejercicio 3**: Mismo escenario anterior. Los paquetes son de 10ms. El tiempo de encolamiento del paquete 1 es de 5ms y el del segundo de 20ms. ¿Cuál es el playout mínimo? Si tienes que programar la aplicación que se encargue de la reproducción, ¿Qué tiempo real de playout usarías?
-
+* Las técnicas de corrección de los errores sólo valen para pérdidas puntuales de paquetes
+* Si las pérdidas son persistentes, por ejemplo por congestión, hay que recurrir a técnicas de reducción de la tasa de envío (pérdida de calidad)
+  * **Codificadores adaptativos**. Coeficientes de Fourier
+  * **Algoritmos de adaptación** de tasa de envío: midel RTT y la probabilida de pérdida y ajustan el caudal
 
 ## Descargas
 
 * [Introducción a los servicios multimedia](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/Tema-7-Introduccion-servicios-multimedia.pdf). Albert Branch. Universidad Carlos III de Madrid
 * [Aplicaciones multimedia en la red Internet](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/S10-comunicacion-multimedia/download/notas_clase_tema_3.pdf). Apuntes de clase. Albert Branch. Universidad Carlos III de Madrid
 
-# El rincón Friki
+# El rincón friki
 
 TODO
 
