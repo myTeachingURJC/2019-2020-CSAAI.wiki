@@ -70,37 +70,49 @@ Este es un **ejemplo** de reproducción de un vídeo. En el **HTML** se define e
 </html>
 ```
 
+Este es el **programa javascript**
 
-Este es el **programa javascript**:
+* Fichero: **video-01.js**
 
-```javascript
-function main()
-{
-  console.log("Video 02...")
+```js
+console.log("Ejecutando JS...");
 
-  //-- Obtener el elemento de video
-  video1 = document.getElementById("video1")
+//----- Obtener elemento de video y configurarlo
+const video1 = document.getElementById("video1")
+video1.width=200;  //-- Tamaño de la pantalla de video
+video1.height=100;
 
-  //-- Establecer el tamaño del vídeo
-  video1.width = 200;
-  video1.height= 100;
+//-- Imagen estática a mostrar cuando el video no
+//-- ha arrancado
+video1.poster="https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/test.png";
 
-  //-- Boton de Play
-  ver = document.getElementById('play')
+//-- Obtener los botones
+const play = document.getElementById("play")
+const stop = document.getElementById("stop")
 
-  //-- Al apretar el boton de ver video
-  ver.onclick = () => {
-    console.log("Ver!")
+//-- Función de retrollamada del botón de ver
+play.onclick = () => {
+  console.log("Click!");
+  video1.src="https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4"
+  video1.play();
+};
 
-    //-- Indicar la fuente del vídeo
-    video1.src ="https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4"
-  }
+//-- Funcion de retrollamada del boton de parar
+stop.onclick = () => {
+  video1.pause();
+
+  //-- Quitar la fuente de video, para que se muestre la
+  //-- imagen definida en el atributo poster
+  video1.src=null;
 }
 ```
 
-Cuando se carga la página no aparece nada, porque no hay ningún vídeo seleccionado. Al **apretar el botón** se añade la fuente en el **atributo src** del elemento video1 y el vídeo aparece y se empieza a **reproducir**
+Con el atributo poster se especifica la imagen a colocar en el visualizador del vídeo cuando no se está reproduciendo
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L09-practica-4-1/video-02.gif)
+En esta **animación** se muestra en funcionamiento. Al arrancar se visuliza la imagen del **poster**. Al apretar el botón de **ver**, empiza a visualizarse el vídeo. Si se vuelve a apretar otra vez en ver, el vídeo comienza desde el principio. Con el botón de parar el vídeo se detiene, y como se muestra la imagen fija del poster
+
+
+![]()
 
 
 ## Actividades no guiadas
