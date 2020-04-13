@@ -43,6 +43,4 @@
 [L12: Práctica 5-1]  
 [L13: Práctica 5-2]  
 
-## Examenes
-* **Ordinario**: 18-Mayo-2019. Hora: 9h-13h
 
