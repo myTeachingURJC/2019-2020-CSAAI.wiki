@@ -39,26 +39,36 @@ Sólo se escuchará el audio de la fuente seleccionada
 
 ## Especificando una fuente remota de vídeo
 
-Para la **reproducción del vídeo** se puede indicar cualquier **fuente remota**, situada en algún servidor de internet. Simplemente hay que por la **URL** en el **atributo src** de la etiqueta **\<source\>** dentro del elemento vídeo
+Para la práctica utilizaremos **vídeos** situados en cualquier servidor de internet. **No** uses ficheros de video almacenados en el repositorio de la propia práctica. Si bien para las pruebas puedes tener ficheros locales, para la práctica final sustitúyelos por **URLs de vídeos remotos**. Esto es para que el repositorio ocupe menos espacio y **facilitar la corrección** de la práctica
 
-En este ejemplo no se especifica ninguna fuente en el fichero HTML. Se ha colocado un **botón** para visualizar el vídeo. Cuando se aprieta se selecciona una **fuente de vídeo remota**
+Aquí tienes **3 fuentes de vídeo** grabadas en la Escuela, con estudiantes del curso 2016-2017, para que puedas hacer **pruebas** (en la práctica que entregues puedes usar los vídeos que quieras, siempre que sean remotos)
+
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4)
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4)
+* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4)  
+
+Este es un **ejemplo** de reproducción de un vídeo. En el **HTML** se define el **elemento vídeo** junto a dos botones, uno para **comenzar** la reproducción y otro para **pararla**
+
+* Fichero: video-01.html
 
 ```html
 <!DOCTYPE html>
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Video 02</title>
-    <script src="video-02.js"></script>
+    <title>VIDEO 01</title>
+    <script src="video-01.js" defer></script>
   </head>
-  <body onload="main();">
-    <p>Prueba de video</p>
-    <video id="video1" autoplay loop muted></video>
+  <body>
+    <p>Prueba de vídeo</p>
+    <video loop id="video1"></video>
     <br>
-    <button type="button" id="play">VER VIDEO</button>
+    <button id="play">Ver!</button>
+    <button id="stop">Parar</button>
   </body>
 </html>
 ```
+
 
 Este es el **programa javascript**:
 
