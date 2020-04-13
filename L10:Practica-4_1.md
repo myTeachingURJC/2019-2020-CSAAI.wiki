@@ -49,7 +49,7 @@ Aquí tienes **3 fuentes de vídeo** grabadas en la Escuela, con estudiantes del
 
 Este es un **ejemplo** de reproducción de un vídeo. En el **HTML** se define el **elemento vídeo** junto a dos botones, uno para **comenzar** la reproducción y otro para **pararla**
 
-* Fichero: video-01.html
+* Fichero: **video-01.html**
 
 ```html
 <!DOCTYPE html>
