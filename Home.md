@@ -68,7 +68,7 @@
 * [Victor Correa Ruiz](https://github.com/Victor4correa) ([CV](https://victor4correa.github.io/2019-2020-CSAAI-Practicas/P1/CV.html))
 * [Andrés Matesanz De La Calle](https://github.com/andresmdlc) ([CV](https://andresmdlc.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Sandra Bleda Fernández](https://github.com/sbleda) ([CV](https://sbleda.github.io/2019-2020-CSAAI-Practicas/P1))
-* [Alfonso Mejuto Gracia](https://github.com/Fonchi98) ([CV](https://Fonchi98.github.io/2019-2020-CSAAI-Practicas/P1))
+* [Alfonso Mejuto Gracia](https://github.com/Fonchi98) ([CV](https://fonchi98.github.io/2019-2020-CSAAI-Practicas/P1/CV.html))
 * [Enrique Estebaranz Redondo](https://github.com/EnriqueEstebaranz) ([CV](https://EnriqueEstebaranz.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Raúl Mesonero Fernandez](https://github.com/RaulMesoneroFernandezz) ([CV](https://raulmesonerofernandezz.github.io/2019-2020-CSAAI-Practicas/P1/)) 
 * [Alejandro Relaño López](https://github.com/arelanno) (Repo no configurado como página web)
