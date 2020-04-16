@@ -74,6 +74,7 @@
 * [Alejandro Relaño López](https://github.com/arelanno) (Repo no configurado como página web)
 * [Luis Sánchez de Antonio](https://github.com/lsanchez95) (Repo no configurado como página web) 
 * [Alvaro Delgado Monteagudo](https://github.com/TheChupacabras) (Repo no configurado como página web) 
+* [Guillermo Lain Herranz](https://github.com/glainherranz)
 * [](https://github.com/)
 
 # Cursos anteriores
