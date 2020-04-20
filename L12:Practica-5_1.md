@@ -38,23 +38,11 @@ Estas son **algunas propuestas**:
 * Filtro adicional: **Imagen boca abajo**
 * Filtro adicional: Añadir **ruido**. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores
 
-## Actividades guiadas
+## Copiando una imagen al canvas
 
-### Preparar práctica 5
+Comenzaremos con un **ejemplo** muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos a los **pixeles** de la imagen para realizar las manipulaciones
 
-* Créate en el github un repositorio con este nombre:  **2018-19-CSAAI-Filtros**
-* **¡Importante!**. Al crear el repo inicialízalo con un **README**
-* Cambia las **propiedades** del repo para que sea accesible como un **página web**
-
-### Copiando una imagen al canvas
-
-Comenzaremos con un ejemplo muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos en los siguientes ejemplos a los **pixeles** de la imagen para realizar las manipulaciones
-
-La imagen utilizada está disponible aquí: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
-
-* **NOTA DE ÚLTIMA HORA**: Dado que ayer fue un día **muy épico** en el que se presentó la primera imagen real de un **agujero negro**, vamos a improvisar los ejemplos y usaremos esta nueva image: [black-hole.jpg](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg) (Aunque en esta documentación siga apareciendo la imagen anterior)
-
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg)
+En los ejemplos utilizaremos esta imagen, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
 
 El **código** html es este:
 
