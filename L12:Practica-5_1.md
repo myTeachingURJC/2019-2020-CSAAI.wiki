@@ -9,112 +9,498 @@
   * Aprender a acceder a los píxeles de las imágenes
   * Hacer nuestro primer filtro
   * Aprender a usar los deslizadores para introducir umbrales
-
   
 ## Contenido
 
-* [Enunciado práctica 4](#enunciado-pr%C3%A1ctica-4) 
-  * [Mejoras](#mejoras)  
-* [Especificando una fuente remota de vídeo](#especificando-una-fuente-remota-de-v%C3%ADdeo)  
+* [Enunciado práctica 5](#enunciado-pr%C3%A1ctica-5)
+* [Actividades guiadas](#actividades-guiadas)
+  * [Preparar práctica 5](#preparar-pr%C3%A1ctica-5)
+  * [Copiando una imagen al canvas](#copiando-una-imagen-al-canvas)
+  * [Accediendo a los píxeles de la image](#accediendo-a-los-p%C3%ADxeles-de-la-imagen)
+  * [Pintando un pixel rojo](#pintando-un-pixel-rojo)
+  * [Eliminar el canal rojo de toda la imagen](#eliminar-el-canal-rojo-de-toda-la-imagen)
+  * [Manejando un deslizador](#manejando-un-deslizador)
+  * [Umbral de color rojo](#umbral-de-color-rojo)
+  * [Filtro de grises](#filtro-de-grises)
+* [Actividades NO guiadas](#actividades-no-guiadas)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
 
 ## Enunciado Práctica 4
 
-**Realizador de TV**. El objetivo de esta práctica es aprender a manejar **vídeo** y **audio** en los clientes javascript. Se propone realizar una aplicación web para un **realizador de televisión**, que tiene 3 **fuentes de vídeo** disponibles y debe **seleccionar** en cada momento qué mostrar en la señal de **vídeo final** que se está retransmitiendo
+## Enunciado Práctica 5
 
-En este **esquema** se muestra la idea. El cuadro superior representa el **vídeo seleccionado**, que es el que se está **emitiendo en directo**. Los recuadros inferiores contienen las **tres fuentes de vídeo**, que se están reproduciendo (sin audio)
+El objetivo será practicar con la **manipulación de imágenes** en el **canvas**. Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicarán **dos filtros** y se generará una **segunda imagen** con el resultado.  Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca 
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/realizador-01.png)
+**¿Se te ocurren mejoras?** ¡Adelante! ¡Impleméntalas! Da rienda suelta a tu creatividad
 
-Mediante tres botones, se **selecciona** la fuente a mostrar. Deberá indicarse mediante un recuadro la fuente que se está visualizando actualmente
+## Actividades guiadas
 
-Sólo se escuchará el audio de la fuente seleccionada
+### Preparar práctica 5
 
-### Mejoras
+* Créate en el github un repositorio con este nombre:  **2018-19-CSAAI-Filtros**
+* **¡Importante!**. Al crear el repo inicialízalo con un **README**
+* Cambia las **propiedades** del repo para que sea accesible como un **página web**
 
-* **Modo automático**: Mediante un botón se activará el modo automático. Si se está en este modo, se retransmiten 3 segundos de cada fuente y se pasa a la siguiente. Los pulsadores de selección no deberán funcionar en este modo. Al apretar el pulsador de modo manual, se vuelve al modo normal
+### Copiando una imagen al canvas
 
-* **Reproducción en bucle**: Si se activa este modo, cada vez que se selecciona una fuente, se reproduce sólo durante 2 segundos y se vuelve atrás (2 segundos), repitiéndose ese trozo de dos segundos en bucle, constantemente. Mientras está activo ese modo se debe poder cambiar la fuente de vídeo (y el bucle se hará con la nueva fuente)
+Comenzaremos con un ejemplo muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos en los siguientes ejemplos a los **pixeles** de la imagen para realizar las manipulaciones
 
-* **Imagen estática**: Añadir un cuarto canal que permita mostrar una imagen estática, con un mensaje que ponga "Emisión en Pruebas". Este canal se podrá seleccionar en cualquier momento
+La imagen utilizada está disponible aquí: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
 
-## Especificando una fuente remota de vídeo
+* **NOTA DE ÚLTIMA HORA**: Dado que ayer fue un día **muy épico** en el que se presentó la primera imagen real de un **agujero negro**, vamos a improvisar los ejemplos y usaremos esta nueva image: [black-hole.jpg](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg) (Aunque en esta documentación siga apareciendo la imagen anterior)
 
-Para la práctica utilizaremos **vídeos** situados en cualquier servidor de internet. **No** uses ficheros de video almacenados en el repositorio de la propia práctica. Si bien para las pruebas puedes tener ficheros locales, para la práctica final sustitúyelos por **URLs de vídeos remotos**. Esto es para que el repositorio ocupe menos espacio y **facilitar la corrección** de la práctica
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/blob/master/wiki/L011-Practica-5-1/examples/black-hole.jpg)
 
-Aquí tienes **3 fuentes de vídeo** grabadas en la Escuela, con estudiantes del curso 2016-2017, para que puedas hacer **pruebas** (en la práctica que entregues puedes usar los vídeos que quieras, siempre que sean remotos)
-
-* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4)
-* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente2.mp4)
-* [https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4](https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente3.mp4)  
-
-Este es un **ejemplo** de reproducción de un vídeo. En el **HTML** se define el **elemento vídeo** junto a dos botones, uno para **comenzar** la reproducción y otro para **pararla**
-
-* Fichero: **video-01.html**
+El **código** html es este:
 
 ```html
 <!DOCTYPE html>
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>VIDEO 01</title>
-    <script src="video-01.js" defer></script>
+    <title>Filtro 1</title>
+    <link rel="stylesheet" href="filtro1.css">
+    <script src="filtro1.js"></script>
   </head>
-  <body>
-    <p>Prueba de vídeo</p>
-    <video loop id="video1"></video>
-    <br>
-    <button id="play">Ver!</button>
-    <button id="stop">Parar</button>
+  <body onload="main();">
+    <p>Imagen original</p>
+    <img src="logoURJC.png" id="imagesrc">
+    <p>Imagen manipulada</p>
+    <canvas id="display"></canvas>
   </body>
 </html>
 ```
 
-Este es el **programa javascript**
+En la **hoja de estilo** simplemente se cambia el **fondo a gris** para que las imágenes, que tienen fondo blanco, resalten más
 
-* Fichero: **video-01.js**
-
-```js
-console.log("Ejecutando JS...");
-
-//----- Obtener elemento de video y configurarlo
-const video1 = document.getElementById("video1")
-video1.width=200;  //-- Tamaño de la pantalla de video
-video1.height=100;
-
-//-- Imagen estática a mostrar cuando el video no
-//-- ha arrancado
-video1.poster="https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/test.png";
-
-//-- Obtener los botones
-const play = document.getElementById("play")
-const stop = document.getElementById("stop")
-
-//-- Función de retrollamada del botón de ver
-play.onclick = () => {
-  console.log("Click!");
-  video1.src="https://gsyc.urjc.es/jmplaza/csaai/realizador-fuente1.mp4"
-  video1.play();
-};
-
-//-- Funcion de retrollamada del boton de parar
-stop.onclick = () => {
-  video1.pause();
-
-  //-- Quitar la fuente de video, para que se muestre la
-  //-- imagen definida en el atributo poster
-  video1.src=null;
+```css
+body {
+  background-color: grey;
 }
 ```
 
-Con el atributo poster se especifica la imagen a colocar en el visualizador del vídeo cuando no se está reproduciendo
+El código **javascript** establece el **tamaño** del canvas para que sea igual al de la imagen original e inserta la imagen en él
 
-En esta **animación** se muestra en funcionamiento. Al arrancar se visuliza la imagen del **poster**. Al apretar el botón de **ver**, empiza a visualizarse el vídeo. Si se vuelve a apretar otra vez en ver, el vídeo comienza desde el principio. Con el **botón de parar** el vídeo se detiene, y se muestra la imagen fija del poster
+```js
+function main() {
+  console.log("En main()....")
+
+  //-- Acceso al objeto con la imagen
+  var img = document.getElementById('imagesrc')
+
+  //-- Acceso al objeto con el canvas
+  var canvas = document.getElementById('display');
+
+  //-- Se establece como tamaño del canvas el mismo
+  //-- que el de la imagen original
+  canvas.width = img.width;
+  canvas.height = img.height;
+
+  //-- Obtener el contexto del canvas para
+  //-- trabajar con el
+  var ctx = canvas.getContext("2d");
+
+  //-- Situar la imagen original en el canvas
+  //-- No se han hecho manipulaciones todavia
+  ctx.drawImage(img, 0,0);
+}
+```
+
+Esto es lo que obtenemos en el **navegador**:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-01.png)
+
+### Accediendo a los píxeles de la imagen
+
+Las **imágenes** está formadas por unos puntitos muy pequeños, llamados [píxeles](https://es.wikipedia.org/wiki/P%C3%ADxel). Cada píxel está formado a su vez por tres **componentes**, una roja, una azul y una verde. La mezcla de esos colores primarios genera el resto de colores
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-02.png)
+
+Cada componente se indica mediante un **byte**, por lo que tiene valores entre **0 y 255**. Además se añade una cuarta componente, el **grado de transparencia**, también de un byte. Por ello, cada **píxel** de la imagen se representa **4 bytes**: 3 para las componentes roja, verde y azul y uno adicional para el grado de transparencia
+
+Para acceder a la información de los **píxeles** usamos el método **getImageData()** del contexto del **canvas**. Se le pasan como parámetros la esquina superior izquierda y la inferior derecha de la región que queremos **leer**. Para leer la **imagen completa** del canvas usaremos esta instrucción
+
+```js
+var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+```
+
+El objeto creado, **imgData**, es el que contiene el array **data** con la información de todos los píxeles. Para acceder más fácilmente lo situamos en una variable nueva, que llamaremos también **data**:
+
+```js
+var data = imgData.data
+```
+Las primeras cuatro posiciones del array (0,1,2 y 3) se corresponden con el **pixel (0,0)**, situado en la esquina superior izquierda, las siguientes cuatro con el situado a su derecha, en (1,0) y así sucesivamente hasta llegar al último elemento, que es el pixel de la esquina inferior derecha
+
+En esta figura se muestran las **posiciones del array** correspondientes a la **imagen de prueba**, que tiene 400x179 píxeles
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-03.png)
+
+Puesto que cada pixel tiene **4 bytes**, en las posiciones ***múltiplo de 4** se encuentran los canales rojos (data[i*4)), en las siguientes (data[i*4 + 1]) los verdes, luego los azules (data[i*4 + 2) y finalmete la transparencia (data[i*4 +3)
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/src/filtros-03.svg)
+
+En este **código de ejemplo** se accede al **array data** de la imagen y se muestran en la consola su **tamaño**. Además, se muestran la **altura** y la **anchura** de la imagen, el **total de píxeles** y se calcula el tamaño que debería tener data para comprobar, que es correcto. Así, el **número total de píxeles** se obtiene multiplicando la altura por la anchura. Como cada pixel ocupa 4 bytes, en total el **tamaño del array de datos** debería ser de 4 por el número total de píxeles
+
+```js
+function main() {
+  console.log("En main()....")
+
+  //-- Acceso al objeto con la imagen
+  var img = document.getElementById('imagesrc')
+
+  //-- Acceso al objeto con el canvas
+  var canvas = document.getElementById('display');
+
+  //-- Se establece como tamaño del canvas el mismo
+  //-- que el de la imagen original
+  canvas.width = img.width;
+  canvas.height = img.height;
+
+  //-- Obtener el contexto del canvas para
+  //-- trabajar con el
+  var ctx = canvas.getContext("2d");
+
+  //-- Situar la imagen original en el canvas
+  //-- No se han hecho manipulaciones todavia
+  ctx.drawImage(img, 0,0);
+
+  //-- Obtener la imagen del canvas en pixeles
+  var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+
+  //-- Obtener el array con todos los píxeles
+  var data = imgData.data
+
+  //-- Obtener el numero total de elementos en el array
+  console.log("Tamaño de data: " + data.length)
+
+  //-- El número total de pixeles es la altura por la anchura
+  npixels = canvas.width * canvas.height
+  console.log("Anchura (en pixeles): " + canvas.width)
+  console.log("Altura (en pixeles): " + canvas.height)
+  console.log("Pixeles totales: " + npixels)
+
+  //-- Puesto que cada pixel ocupa 4 bytes, el array de píxeles
+  //-- tiene un tamaño de 4 * numero de pixeles
+  console.log("Total de datos de la imagen: " + npixels * 4)
+}
+```
+
+Al **ejecutarlo** en el navegador obtenemos esta **información** en la consola:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-04.png)
+
+Efectivamente, el tamaño del array data **coincide** con los cálculos hechos: **286400 posiciones**
+
+### Pintando un pixel rojo
+
+Llega el momento de manipular la imagen: cambiaremos un **pixel al color rojo**. Para ello tenemos que elegir un pixel de una posición, por ejemplo el **(200, 50)** y cambiar sus canales. Pondremos el **canal rojo a tope** (255) y los **canales verde** y **azul** a **0**. El de la transparencia lo dejaremos como esté
+
+Primero calculamos la posición del pixel en el array. Es el pixel de la posición (200, 50): Hay 50 líneas de una anchura igual a canvas.width. En total 50*canvas.width píxeles. A esto le sumamos los 200 pixeles de la posición horizontal:
+
+```js
+var i = 200 + 50*canvas.width;
+```
+
+Y ahora **cambiamos los valores** del pixel que está a partir de la **posición i** del array:
+
+```js
+data[i*4] = 255;   //-- Canal rojo
+data[i*4 + 1] = 0; //-- Canal verde
+data[i*4 + 2] = 0; //-- Canal azul
+```
+
+Por último **actualizamos la imagen del canvas** con los nuevos datos. Esto lo hacemos ejecutando el método **putImageData()**
+
+```js
+ctx.putImageData(imgData, 0, 0);
+```
+
+El **código** completo es el siguiente:
+
+```js
+function main() {
+  console.log("En main()....")
+
+  //-- Acceso al objeto con la imagen
+  var img = document.getElementById('imagesrc')
+
+  //-- Acceso al objeto con el canvas
+  var canvas = document.getElementById('display');
+
+  //-- Se establece como tamaño del canvas el mismo
+  //-- que el de la imagen original
+  canvas.width = img.width;
+  canvas.height = img.height;
+
+  //-- Obtener el contexto del canvas para
+  //-- trabajar con el
+  var ctx = canvas.getContext("2d");
+
+  //-- Situar la imagen original en el canvas
+  //-- No se han hecho manipulaciones todavia
+  ctx.drawImage(img, 0,0);
+
+  //-- Obtener la imagen del canvas en pixeles
+  var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+
+  //-- Obtener el array con todos los píxeles
+  var data = imgData.data
+  //-- data[0] es el canal rojo del pixel de la posición 0,0
+  //-- data[1] es el canal verde del pixel 0,0
+  //-- data[2] es el canal azul del pixel 0,0
+  //-- data[3] es el canal de transparencia del pixel 0,0
+  //-- data[4] es el canal ROJO del pixel 1,0
+  //-- ....
+  //-- En general, para el pixel i
+  //-- data[4*i] es el canal rojo
+  //-- data[4*i + 1]: Canal verde
+  //-- data[4*i + 2]: Canal azul
+  //-- data[4*i + 3]: Canal de transparencia
+
+  //-- Colocar un pixel rojo en (200,50)
+
+  //-- Obtener el numero de pixel a partir de su posicion
+  var i = 200 + 50*canvas.width;
+
+  //-- Pixel rojo: canal rojo a tope. Resto de colores a 0
+  //-- La transparencia no se modifica
+  data[i*4] = 255;    //-- Canal Rojo
+  data[i*4 + 1] = 0;  //-- Canal Verde
+  data[i*4 + 2] = 0;  //-- Canal azul
+
+  //-- Poner la imagen modificada en el canvas
+  ctx.putImageData(imgData, 0, 0);
+}
+```
+Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es un pixel muy pequeño, hay que fijarse bien para verlo:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-05.png)
+
+**¡Nuestra primera manipulación de imagen!**
+
+### Eliminar el canal rojo de toda la imagen
+
+Haremos nuestro **primer filtro**. Uno que **elimine toda la componente roja** de la imagen original. Para ello sólo hay que **recorrer** todos los píxeles del array poniendo a cero el rojo y dejando el resto igual. Sabemos que esta componente está en las posiciones 0, 4, 8... i * 4  así que sólo hay que usar un **bucle for** que recorra estos valores y lo tendremos listo
+
+```js
+for (var i = 0; i < data.length; i+=4) {
+    data[i] = 0; //-- Canal rojo a 0
+  }
+```
+ 
+El **código** completo es este:
+
+```js
+function main() {
+  console.log("En main()....")
+
+  //-- Acceso al objeto con la imagen
+  var img = document.getElementById('imagesrc')
+
+  //-- Acceso al objeto con el canvas
+  var canvas = document.getElementById('display');
+
+  //-- Se establece como tamaño del canvas el mismo
+  //-- que el de la imagen original
+  canvas.width = img.width;
+  canvas.height = img.height;
+
+  //-- Obtener el contexto del canvas para
+  //-- trabajar con el
+  var ctx = canvas.getContext("2d");
+
+  //-- Situar la imagen original en el canvas
+  //-- No se han hecho manipulaciones todavia
+  ctx.drawImage(img, 0,0);
+
+  //-- Obtener la imagen del canvas en pixeles
+  var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+
+  //-- Obtener el array con todos los píxeles
+  var data = imgData.data
+
+  //-- Eliminar el canal Rojo:recorrer el array de datos
+  //-- eliminado el canal rojo y dejando el resto igual que
+  //-- estaba
+  for (var i = 0; i < data.length; i+=4) {
+    data[i] = 0; //-- Canal rojo a 0
+  }
+
+  //-- Poner la imagen modificada en el canvas
+  ctx.putImageData(imgData, 0, 0);
+}
+```
+Al ejecutarlo en el **navegador** obtenemos esto:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-06.png)
+
+Observamos que la **corona** encima de la U se ha transformado en **negro**. El **fondo**, que era blanco, ahora es **azul claro**: sólo tiene componentes verde y azul. Lo que era negro lo sigue siendo (el negro no tiene componente roja)
+
+### Manejando un deslizador
+
+Los deslizadores son elementos de entrada que nos permiten introducir muy rápidamente un número dentro de un rango determinado. Nosotros los usaremos para establecer los umbrales de color entre 0 y 255
+
+Los **deslizadores** se crean con la **etiqueta \<input\>** indicando el valor "range" en el atributo **type**:
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>DESLIZADOR 1</title>
+    <script src="deslizador-01.js"></script>
+  </head>
+  <body onload="main();">
+    <input type="range" id="deslizador" min="0" max="255" value="0"/>
+    <p id="display">00</p>
+  </body>
+</html>
+```
+
+En este ejemplo colocamos un **deslizador**, y debajo pondremos su **valor**. Cada vez que se mueve con el ratón, se activará el **evento input**, que podemos capturar desde nuestros programas javascript:
+
+```js
+function main() {
+  console.log("Deslizador... main")
+
+  deslizador = document.getElementById('deslizador')
+  display = document.getElementById('display')
+
+  deslizador.oninput = () => {
+    display.innerHTML = deslizador.value
+  }
+}
+```
+
+El **valor del deslizador** se encuentra en el atributo **value**. Cada vez que lo movemos, situamos su valor en el párrafo **display** para visualizarlo:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-07.gif)
+
+### Umbral de color rojo
+
+Haremos un **filtro** usando el **deslizador** para variar el **umbral de color rojo**. Todos aquellos píxeles cuyo nivel de rojo esté por **encima del umbral**, se limitarán al valor de este umbral. O dicho de otra manera, el umbral determina el **nivel máximo de rojo** permitido 
+
+Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/FPGA.jpg) y debajo de ella se sitúa el deslizador. La **imagen original** está **oculta**. Sólo se muestra la final
+
+```html
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Filtro 5</title>
+    <link rel="stylesheet" href="filtro5.css">
+    <script src="filtro5.js"></script>
+  </head>
+  <body onload="main();">
+    <canvas id="display"></canvas>
+    <img src="FPGA.jpg" id="imagesrc">
+    <p>Establece el umbral de rojo:</p>
+    <input type="range" id="deslizador" min="0" max="255" value="255"/>
+    <p id="range_value">00</p>
+  </body>
+</html>
+```
+
+En el **fichero de estilo** indicamos que la imagen identificada como **imagesrc** no esté visible:
+
+```css
+#imagesrc {
+  display:none;
+}
+```
+
+El **filtrado** se realiza con este **bucle**:
+
+```js
+  //-- Filtrar la imagen según el nuevo umbral
+    for (var i = 0; i < data.length; i+=4) {
+      if (data[i] > umbral)
+        data[i] = umbral;
+    }
+```
+
+El **código completo** en javascript es el siguiente:
+
+```js
+function main() {
+  console.log("En main()....")
+
+  //-- Acceso al objeto con la imagen
+  var img = document.getElementById('imagesrc')
+
+  //-- Acceso al objeto con el canvas
+  var canvas = document.getElementById('display');
+
+  //-- Acceso al deslizador
+  deslizador = document.getElementById('deslizador')
+
+  //-- Valor del deslizador
+  range_value = document.getElementById('range_value')
+
+  //-- Se establece como tamaño del canvas el mismo
+  //-- que el de la imagen original
+  canvas.width = img.width;
+  canvas.height = img.height;
+
+  //-- Obtener el contexto del canvas para
+  //-- trabajar con el
+  var ctx = canvas.getContext("2d");
+
+  //-- Situar la imagen original en el canvas
+  //-- No se han hecho manipulaciones todavia
+  ctx.drawImage(img, 0,0);
+
+  //-- Funcion de retrollamada del deslizador
+  deslizador.oninput = () => {
+    //-- Mostrar el nuevo valor del deslizador
+    range_value.innerHTML = deslizador.value
+
+    //-- Situar la imagen original en el canvas
+    //-- No se han hecho manipulaciones todavia
+    ctx.drawImage(img, 0,0);
+
+    //-- Obtener la imagen del canvas en pixeles
+    var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+
+    //-- Obtener el array con todos los píxeles
+    var data = imgData.data
+
+    //-- Obtener el umbral de rojo del desliador
+    umbral = deslizador.value
+
+    //-- Filtrar la imagen según el nuevo umbral
+    for (var i = 0; i < data.length; i+=4) {
+      if (data[i] > umbral)
+        data[i] = umbral;
+    }
+
+    //-- Poner la imagen modificada en el canvas
+    ctx.putImageData(imgData, 0, 0);
+  }
+
+}
+```
+
+En esta **animación** lo vemos en acción:
+
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-08.gif)
 
 
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/realizador-02.gif)
+### Filtro de grises
+
+Un filtro para eliminar los colores y quedarse sólo con el **nivel de grises** se hace de una forma parecida. Hay que obtener los **niveles de color** y calcular el **brillo** usando esta **ecuación**:
+
+```
+brillo = (3 * r + 4 * g + b)/8
+```
+Luego hay que asignar este valor a los tres canales (para que todos tengan el mismo)
+
+## Actividades no guiadas
+
+* Empieza con la práctica 5
+* Esta práctica es muy sencilla. La puedes acabar hoy mismo y así ¡disfrutar de la semana santa! :-)
 
 
 # Autor
