@@ -89,6 +89,8 @@ En los ejemplos utilizaremos el **logo de la URJC**, pero puedes usar la que tú
 
 En la **hoja de estilo** simplemente se cambia el **fondo a gris** para que las imágenes, que tienen fondo blanco, resalten más
 
+* **Fichero CSS**: filtro.css
+
 ```css
 body {
   background-color: grey;
@@ -97,34 +99,50 @@ body {
 
 El código **javascript** establece el **tamaño** del canvas para que sea igual al de la imagen original e inserta la imagen en él
 
+* **Fichero**: filtro-1.js
+
 ```js
-function main() {
-  console.log("En main()....")
+console.log("Ejecutando JS....")
 
-  //-- Acceso al objeto con la imagen
-  var img = document.getElementById('imagesrc')
+//-- Obtener elementos del DOM
+const canvas = document.getElementById('canvas');
+const img = document.getElementById('imagesrc')
+const ctx = canvas.getContext('2d');
 
-  //-- Acceso al objeto con el canvas
-  var canvas = document.getElementById('display');
+//-- Función de retrollamada de imagen cargada
+//-- La imagen no se carga instantaneamente, sino que
+//-- lleva un tiempo. Sólo podemos acceder a ella una vez
+//-- que esté totalmente cargada
+img.onload = function () {
+
+  console.log("Imagen cargada");
 
   //-- Se establece como tamaño del canvas el mismo
   //-- que el de la imagen original
   canvas.width = img.width;
   canvas.height = img.height;
 
-  //-- Obtener el contexto del canvas para
-  //-- trabajar con el
-  var ctx = canvas.getContext("2d");
-
   //-- Situar la imagen original en el canvas
   //-- No se han hecho manipulaciones todavia
   ctx.drawImage(img, 0,0);
-}
+};
+
+console.log("Fin...");
 ```
 
-Esto es lo que obtenemos en el **navegador**:
+Ahora, para probarlo, **lanzamos primero el servidor server** para evitar los problemas de seguridad (No hace falta lanzarlo cada vez, se ejecuta una vez y permanecerá ahí hasta que salgamos pulsando **Ctrl-C**)
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-01.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-01.png)
+
+Desde el **navegador** nos conectamos esta URL: [http://0.0.0.0:8000/filtro.html](http://0.0.0.0:8000/filtro.html). Abrimos **la consola del desarrollador** para ver lo que está ocurriendo
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-02.png)
+
+En la parte superiore está la **imagen original**. Y en la parte inferior está la **imagen copiada** en el **canvas**. Esta será la que manipularemos
+
+También nos fijaremos en el **orden** en el que aparecen las **trazas** en la **consola**. Vemos que el mensaje "Fin" que se ha situado en el código en la parte final, **NO** es lo último que aparece. Lo último es el mensaje que hemos situado en la **función de retrollamada** de la **carga de la imagen**. Esto es debido a que la imagen tarda un tiempo en cargarse. Sólo cuando se ha **terminado de cargar**, se ejecuta su función de retrollamada (callback), que es justo  lo que queríamos
+
+¡Ya lo tenemos todo listo para empezar a manipularla! 
 
 ### Accediendo a los píxeles de la imagen
 
