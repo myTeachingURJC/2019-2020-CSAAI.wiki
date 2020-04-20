@@ -14,7 +14,7 @@
 
 * [Enunciado práctica 5](#enunciado-pr%C3%A1ctica-5)
   * [Mejoras](#mejoras)
-* TODO
+* [Copiando una imagen al canvas](#copiando-una-imagen-al-canvas)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
