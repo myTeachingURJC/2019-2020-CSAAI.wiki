@@ -41,7 +41,9 @@ Estas son **algunas propuestas**:
 
 ## Manipulación de imágenes y seguridad
 
-Para **manipular imágenes** desde nuestros programas javascript utilizaremos el **Canvas**. Mediante la función **getImageData()** obtendremos los datos en crudo de la imagen y podremos leerla y modificarla. Este método, sin embargo, puede ser usado para provocar ataques [XSS](https://es.wikipedia.org/wiki/Cross-site_scripting). Por ello, este método está **protegido** y genera **excepciones de seguridad** cuando se usa con imágenes no autorizadas
+Para **manipular imágenes** desde nuestros programas javascript utilizaremos el **Canvas**. Mediante la función **getImageData()** obtendremos los datos en crudo de la imagen y podremos leerla y modificarla. Este método, sin embargo, puede ser usado para provocar ataques [XSS](https://es.wikipedia.org/wiki/Cross-site_scripting). Por ello, este método está **protegido** y genera **excepciones de seguridad** cuando se usa con imágenes no autorizadas. Este es el típico **mensaje de ERROR** que se obtieneen la **consola del navegador**:
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/intro-02.png)
 
 A efectos prácticas, esto significa que **No podemos** ejecutar el **código javascritpt** que use **getImageData()** directametne desde el navegador (bien directametne desde el Atom, con el previsualizador, o abriendo directamente el html con el protocolo file://), como hemos hecho hasta ahora, sino que las imágenes a usar **sólo pueden estar en el mismo servidor** en el que se encuentra la web
 
@@ -57,9 +59,15 @@ Esto es válido para **cualquier sistema operativo** (Linux, Max, Windows), pero
 
 Comenzaremos con un **ejemplo** muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos a los **pixeles** de la imagen para realizar las manipulaciones
 
-En los ejemplos utilizaremos esta imagen, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
+En los ejemplos utilizaremos el **logo de la URJC**, pero puedes usar la que tú quieras: [logoURJC.png](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
 
-El **código** html es este:
+![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/logoURJC.png)
+
+ Es importante que te la **descargues** y la coloques en el **mismo directorio** que los ficheros html, css y js de tu práctica
+
+ Este es el código **HTML** usado en este ejemplo
+
+* **Fichero HTML**: filtro.html
 
 ```html
 <!DOCTYPE html>
