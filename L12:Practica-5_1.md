@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L10/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/Portada/Portada.png)
 
 # Sesiones de Laboratorio 12 y 13: Práctica 5-1, 5-2
 
