@@ -53,12 +53,6 @@ python -m http.server
 
 Esto es válido para **cualquier sistema operativo** (Linux, Max, Windows), pero es necesario tener **python instalado**. Al ejecutar este comando se lanza el servidor. Para ver en el navegador nuestra práctica hay que acceder a esta URL: [http://0.0.0.0:8000/](http://0.0.0.0:8000/)
 
-### hhhh
-
-
-
-TODO
-
 ## Copiando una imagen al canvas
 
 Comenzaremos con un **ejemplo** muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos a los **pixeles** de la imagen para realizar las manipulaciones
