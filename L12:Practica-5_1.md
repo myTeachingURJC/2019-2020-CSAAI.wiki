@@ -13,16 +13,8 @@
 ## Contenido
 
 * [Enunciado práctica 5](#enunciado-pr%C3%A1ctica-5)
-* [Actividades guiadas](#actividades-guiadas)
-  * [Preparar práctica 5](#preparar-pr%C3%A1ctica-5)
-  * [Copiando una imagen al canvas](#copiando-una-imagen-al-canvas)
-  * [Accediendo a los píxeles de la image](#accediendo-a-los-p%C3%ADxeles-de-la-imagen)
-  * [Pintando un pixel rojo](#pintando-un-pixel-rojo)
-  * [Eliminar el canal rojo de toda la imagen](#eliminar-el-canal-rojo-de-toda-la-imagen)
-  * [Manejando un deslizador](#manejando-un-deslizador)
-  * [Umbral de color rojo](#umbral-de-color-rojo)
-  * [Filtro de grises](#filtro-de-grises)
-* [Actividades NO guiadas](#actividades-no-guiadas)
+  * [Mejoras](#mejoras)
+* TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -41,10 +33,10 @@ Se deja a tu **creatividad** la inclusión de mejoras en la práctica. Da **rien
 
 Estas son **algunas propuestas**:
 
-* Aplicación de los filtros a diferentes imágenes. Tener en una parte dos o más imágenes iniciales. El filtro se aplicará a la imagen que esté seleccionada (y sólo a ella)
-* Filtro adicional: Imagen especular. Dar la vuelta a la imagen, horizontalmente
-* Filtro adicional: Imagen boca abajo
-* Filtro adicional: Añadir ruido. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores
+* Aplicación de los filtros a **diferentes imágenes**. Tener en una parte dos o más imágenes iniciales. El filtro se aplicará a la imagen que esté seleccionada (y sólo a ella)
+* Filtro adicional: **Imagen especular**. Dar la vuelta a la imagen, horizontalmente
+* Filtro adicional: **Imagen boca abajo**
+* Filtro adicional: Añadir **ruido**. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores
 
 ## Actividades guiadas
 
