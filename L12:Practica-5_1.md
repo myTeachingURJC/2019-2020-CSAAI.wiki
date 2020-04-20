@@ -5,7 +5,11 @@
 * **Tiempo**: 2h
 * **Fecha**: Martes 21 y Jueves 23 de abril de 2020
 * **Objetivos de las sesiones**:
-  * TODO
+  * Presentar la práctica 5
+  * Aprender a acceder a los píxeles de las imágenes
+  * Hacer nuestro primer filtro
+  * Aprender a usar los deslizadores para introducir umbrales
+
   
 ## Contenido
 
