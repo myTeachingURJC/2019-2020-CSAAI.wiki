@@ -38,6 +38,10 @@ Estas son **algunas propuestas**:
 * Filtro adicional: **Imagen boca abajo**
 * Filtro adicional: Añadir **ruido**. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores
 
+## Manipulación de imágenes y seguridad
+
+TODO
+
 ## Copiando una imagen al canvas
 
 Comenzaremos con un **ejemplo** muy sencillo en el que se muestra la **imagen original** y se **copia** en un **canvas**. Es en el canvas donde accederemos a los **pixeles** de la imagen para realizar las manipulaciones
