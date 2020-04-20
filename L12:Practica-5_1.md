@@ -15,8 +15,9 @@
 * [Enunciado práctica 5](#enunciado-pr%C3%A1ctica-5)
   * [Mejoras](#mejoras)
 * [Manipulación de imágenes y seguridad](#manipulaci%C3%B3n-de-im%C3%A1genes-y-seguridad)  
-* [Accediendo a los píxeles de la imagen](#accediendo-a-los-p%C3%ADxeles-de-la-imagen)  
 * [Copiando una imagen al canvas](#copiando-una-imagen-al-canvas)  
+* [Accediendo a los píxeles de la imagen](#accediendo-a-los-p%C3%ADxeles-de-la-imagen)  
+* TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
