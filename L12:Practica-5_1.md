@@ -29,7 +29,7 @@ Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen 
 
 ### Mejoras
 
-Se deja a tu **creatividad** la inclusión de mejoras en la práctica. Da **rienda suelta a tu imaginación** e implementa las que quieras. No olvides explicar en el **README* las mejoras que hayas añadido
+Se deja a tu **creatividad** la inclusión de mejoras en la práctica. Da **rienda suelta a tu imaginación** e implementa las que quieras. No olvides explicar en el **README** las mejoras que hayas añadido
 
 Estas son **algunas propuestas**:
 
@@ -39,6 +39,22 @@ Estas son **algunas propuestas**:
 * Filtro adicional: Añadir **ruido**. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores
 
 ## Manipulación de imágenes y seguridad
+
+Para **manipular imágenes** desde nuestros programas javascript utilizaremos el **Canvas**. Mediante la función **getImageData()** obtendremos los datos en crudo de la imagen y podremos leerla y modificarla. Este método, sin embargo, puede ser usado para provocar ataques [XSS](https://es.wikipedia.org/wiki/Cross-site_scripting). Por ello, este método está **protegido** y genera **excepciones de seguridad** cuando se usa con imágenes no autorizadas
+
+A efectos prácticas, esto significa que **No podemos** ejecutar el **código javascritpt** que use **getImageData()** directametne desde el navegador (bien directametne desde el Atom, con el previsualizador, o abriendo directamente el html con el protocolo file://), como hemos hecho hasta ahora, sino que las imágenes a usar **sólo pueden estar en el mismo servidor** en el que se encuentra la web
+
+La solución para **trabajar en local** es **lanzar nuestro propio servidor web** desde la carpeta donde tenemos nuestros **ficheros html**  y **js** de nuestra práctica. Esto lo podemos hacer fácilmente usando el **servidor** que viene integrado con en uno de los **módulos de python**. Así, hay que abrir un **terminal** y ejecutar:
+
+```
+python -m http.server
+```
+
+Esto es válido para **cualquier sistema operativo** (Linux, Max, Windows), pero es necesario tener **python instalado**. Al ejecutar este comando se lanza el servidor. Para ver en el navegador nuestra práctica hay que acceder a esta URL: [http://0.0.0.0:8000/](http://0.0.0.0:8000/)
+
+### hhhh
+
+
 
 TODO
 
