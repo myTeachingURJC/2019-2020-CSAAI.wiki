@@ -35,17 +35,16 @@ El objetivo será practicar con la **manipulación de imágenes** en el **canvas
 
 Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca 
 
-**¿Se te ocurren mejoras?** ¡Adelante! ¡Impleméntalas! Da rienda suelta a tu creatividad
-
 ### Mejoras
 
 Se deja a tu **creatividad** la inclusión de mejoras en la práctica. Da **rienda suelta a tu imaginación** e implementa las que quieras. No olvides explicar en el **README* las mejoras que hayas añadido
 
-Estas son algunas propuestas:
+Estas son **algunas propuestas**:
 
 * Aplicación de los filtros a diferentes imágenes. Tener en una parte dos o más imágenes iniciales. El filtro se aplicará a la imagen que esté seleccionada (y sólo a ella)
-
-* 
+* Filtro adicional: Imagen especular. Dar la vuelta a la imagen, horizontalmente
+* Filtro adicional: Imagen boca abajo
+* Filtro adicional: Añadir ruido. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores
 
 ## Actividades guiadas
 
