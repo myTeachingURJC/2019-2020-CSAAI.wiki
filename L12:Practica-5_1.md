@@ -29,7 +29,11 @@
 
 ## Enunciado Práctica 5
 
-El objetivo será practicar con la **manipulación de imágenes** en el **canvas**. Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicarán **dos filtros** y se generará una **segunda imagen** con el resultado.  Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca 
+El objetivo será practicar con la **manipulación de imágenes** en el **canvas**. Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicarán **dos filtros** y se generará una **segunda imagen** con el resultado.  
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/intro-01.png)
+
+Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen a escala de grises. El otro es un **filtro de color**, por umbrales. Dispondrá de **3 barras deslizantes** para seleccionar los umbrales de cada color: rojo, verde, azul. Un umbral de 0 hace que ese color en concreto desaparezca 
 
 **¿Se te ocurren mejoras?** ¡Adelante! ¡Impleméntalas! Da rienda suelta a tu creatividad
 
