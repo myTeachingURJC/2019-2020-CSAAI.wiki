@@ -156,13 +156,13 @@ Cada componente se indica mediante un **byte**, por lo que tiene valores entre *
 Para acceder a la información de los **píxeles** usamos el método **getImageData()** del contexto del **canvas**. Se le pasan como parámetros la esquina superior izquierda y la inferior derecha de la región que queremos **leer**. Para leer la **imagen completa** del canvas usaremos esta instrucción
 
 ```js
-var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+let imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
 ```
 
 El objeto creado, **imgData**, es el que contiene el array **data** con la información de todos los píxeles. Para acceder más fácilmente lo situamos en una variable nueva, que llamaremos también **data**:
 
 ```js
-var data = imgData.data
+let data = imgData.data
 ```
 Las primeras cuatro posiciones del array (0,1,2 y 3) se corresponden con el **pixel (0,0)**, situado en la esquina superior izquierda, las siguientes cuatro con el situado a su derecha, en (1,0) y así sucesivamente hasta llegar al último elemento, que es el pixel de la esquina inferior derecha
 
