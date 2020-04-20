@@ -37,6 +37,16 @@ Los filtros se seleccionarán mediante dos botones. Uno transformará la imagen 
 
 **¿Se te ocurren mejoras?** ¡Adelante! ¡Impleméntalas! Da rienda suelta a tu creatividad
 
+### Mejoras
+
+Se deja a tu **creatividad** la inclusión de mejoras en la práctica. Da **rienda suelta a tu imaginación** e implementa las que quieras. No olvides explicar en el **README* las mejoras que hayas añadido
+
+Estas son algunas propuestas:
+
+* Aplicación de los filtros a diferentes imágenes. Tener en una parte dos o más imágenes iniciales. El filtro se aplicará a la imagen que esté seleccionada (y sólo a ella)
+
+* 
+
 ## Actividades guiadas
 
 ### Preparar práctica 5
