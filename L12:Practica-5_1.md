@@ -74,15 +74,15 @@ En los ejemplos utilizaremos el **logo de la URJC**, pero puedes usar la que tú
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
-    <title>Filtro 1</title>
-    <link rel="stylesheet" href="filtro1.css">
-    <script src="filtro1.js"></script>
+    <title>Filtro</title>
+    <link rel="stylesheet" href="filtro.css">
+    <script src="filtro-1.js" defer></script>
   </head>
-  <body onload="main();">
+  <body>
     <p>Imagen original</p>
     <img src="logoURJC.png" id="imagesrc">
     <p>Imagen manipulada</p>
-    <canvas id="display"></canvas>
+    <canvas id="canvas"></canvas>
   </body>
 </html>
 ```
