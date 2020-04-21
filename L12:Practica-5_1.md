@@ -17,6 +17,7 @@
 * [Manipulación de imágenes y seguridad](#manipulaci%C3%B3n-de-im%C3%A1genes-y-seguridad)  
 * [Copiando una imagen al canvas](#copiando-una-imagen-al-canvas)  
 * [Accediendo a los píxeles de la imagen](#accediendo-a-los-p%C3%ADxeles-de-la-imagen)  
+* [Pintando un pixel rojo](#pintando-un-pixel-rojo)  
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
