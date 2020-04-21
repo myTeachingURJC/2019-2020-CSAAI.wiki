@@ -228,7 +228,7 @@ console.log("Fin...");
 
 Al **ejecutarlo** en el navegador obtenemos esta **información** en la consola:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-04.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-04.png)
 
 Efectivamente, el tamaño del array data **coincide** con los cálculos hechos: **286400 posiciones**
 
