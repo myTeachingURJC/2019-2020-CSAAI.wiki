@@ -419,8 +419,8 @@ En este ejemplo colocamos un **deslizador**, y debajo pondremos su **valor**. Ca
 ```js
 console.log("Deslizador... main")
 
-deslizador = document.getElementById('deslizador')
-display = document.getElementById('display')
+const deslizador = document.getElementById('deslizador')
+const display = document.getElementById('display')
 
 deslizador.oninput = () => {
     display.innerHTML = deslizador.value
