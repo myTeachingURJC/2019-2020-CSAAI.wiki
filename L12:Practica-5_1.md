@@ -437,17 +437,19 @@ Haremos un **filtro** usando el **deslizador** para variar el **umbral de color 
 
 Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/examples/FPGA.jpg) y debajo de ella se sitúa el deslizador. La **imagen original** está **oculta**. Sólo se muestra la final
 
+* **Fichero**: filtro-5.html
+
 ```html
 <!DOCTYPE html>
 <html lang="es" dir="ltr">
   <head>
     <meta charset="utf-8">
     <title>Filtro 5</title>
-    <link rel="stylesheet" href="filtro5.css">
-    <script src="filtro5.js"></script>
+    <link rel="stylesheet" href="filtro-5.css">
+    <script src="filtro-5.js" defer></script>
   </head>
-  <body onload="main();">
-    <canvas id="display"></canvas>
+  <body>
+    <canvas id="canvas"></canvas>
     <img src="FPGA.jpg" id="imagesrc">
     <p>Establece el umbral de rojo:</p>
     <input type="range" id="deslizador" min="0" max="255" value="255"/>
@@ -457,6 +459,8 @@ Este es el nuevo **fichero HTML**. Estamos utilizando [esta imagen](https://gith
 ```
 
 En el **fichero de estilo** indicamos que la imagen identificada como **imagesrc** no esté visible:
+
+* **Fichero**: filtro-5.css
 
 ```css
 #imagesrc {
@@ -468,7 +472,7 @@ El **filtrado** se realiza con este **bucle**:
 
 ```js
   //-- Filtrar la imagen según el nuevo umbral
-    for (var i = 0; i < data.length; i+=4) {
+    for (let i = 0; i < data.length; i+=4) {
       if (data[i] > umbral)
         data[i] = umbral;
     }
@@ -476,64 +480,70 @@ El **filtrado** se realiza con este **bucle**:
 
 El **código completo** en javascript es el siguiente:
 
+* Fichero: filtro-5.js
+
 ```js
-function main() {
-  console.log("En main()....")
+console.log("Ejecutando JS....")
 
-  //-- Acceso al objeto con la imagen
-  var img = document.getElementById('imagesrc')
+//-- Obtener elementos del DOM
+const canvas = document.getElementById('canvas');
+const img = document.getElementById('imagesrc');
+const ctx = canvas.getContext('2d');
 
-  //-- Acceso al objeto con el canvas
-  var canvas = document.getElementById('display');
+//-- Acceso al deslizador
+const deslizador = document.getElementById('deslizador');
 
-  //-- Acceso al deslizador
-  deslizador = document.getElementById('deslizador')
+//-- Valor del deslizador
+const range_value = document.getElementById('range_value');
 
-  //-- Valor del deslizador
-  range_value = document.getElementById('range_value')
+//-- Función de retrollamada de imagen cargada
+//-- La imagen no se carga instantaneamente, sino que
+//-- lleva un tiempo. Sólo podemos acceder a ella una vez
+//-- que esté totalmente cargada
+img.onload = function () {
 
   //-- Se establece como tamaño del canvas el mismo
   //-- que el de la imagen original
   canvas.width = img.width;
   canvas.height = img.height;
 
-  //-- Obtener el contexto del canvas para
-  //-- trabajar con el
-  var ctx = canvas.getContext("2d");
+  //-- Situar la imagen original en el canvas
+  //-- No se han hecho manipulaciones todavia
+  ctx.drawImage(img, 0,0);
+
+  console.log("Imagen lista...");
+};
+
+
+//-- Funcion de retrollamada del deslizador
+deslizador.oninput = () => {
+  //-- Mostrar el nuevo valor del deslizador
+  range_value.innerHTML = deslizador.value;
 
   //-- Situar la imagen original en el canvas
   //-- No se han hecho manipulaciones todavia
   ctx.drawImage(img, 0,0);
 
-  //-- Funcion de retrollamada del deslizador
-  deslizador.oninput = () => {
-    //-- Mostrar el nuevo valor del deslizador
-    range_value.innerHTML = deslizador.value
+  //-- Obtener la imagen del canvas en pixeles
+  let imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
 
-    //-- Situar la imagen original en el canvas
-    //-- No se han hecho manipulaciones todavia
-    ctx.drawImage(img, 0,0);
+  //-- Obtener el array con todos los píxeles
+  let data = imgData.data
 
-    //-- Obtener la imagen del canvas en pixeles
-    var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  //-- Obtener el umbral de rojo del desliador
+  umbral = deslizador.value
 
-    //-- Obtener el array con todos los píxeles
-    var data = imgData.data
-
-    //-- Obtener el umbral de rojo del desliador
-    umbral = deslizador.value
-
-    //-- Filtrar la imagen según el nuevo umbral
-    for (var i = 0; i < data.length; i+=4) {
-      if (data[i] > umbral)
-        data[i] = umbral;
-    }
-
-    //-- Poner la imagen modificada en el canvas
-    ctx.putImageData(imgData, 0, 0);
+  //-- Filtrar la imagen según el nuevo umbral
+  for (let i = 0; i < data.length; i+=4) {
+    if (data[i] > umbral)
+      data[i] = umbral;
   }
 
+  //-- Poner la imagen modificada en el canvas
+  ctx.putImageData(imgData, 0, 0);
 }
+
+console.log("Fin...");
 ```
 
 En esta **animación** lo vemos en acción:
