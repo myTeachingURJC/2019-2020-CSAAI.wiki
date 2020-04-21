@@ -306,7 +306,7 @@ img.onload = function () {
   //-- Colocar un pixel rojo en (200,50)
 
   //-- Obtener el numero de pixel a partir de su posicion
-  var i = 200 + 50*canvas.width;
+  let i = 200 + 50*canvas.width;
 
   //-- Pixel rojo: canal rojo a tope. Resto de colores a 0
   //-- La transparencia no se modifica
@@ -373,7 +373,7 @@ img.onload = function () {
   //-- Eliminar el canal Rojo:recorrer el array de datos
   //-- eliminado el canal rojo y dejando el resto igual que
   //-- estaba
-  for (var i = 0; i < data.length; i+=4) {
+  for (let i = 0; i < data.length; i+=4) {
     data[i] = 0; //-- Canal rojo a 0
   }
 
