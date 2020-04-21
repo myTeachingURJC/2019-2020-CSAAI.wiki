@@ -40,7 +40,7 @@
 
 ## Práctica 5: Procesado de imagen
 
-[L12: Práctica 5-1]  
-[L13: Práctica 5-2]  
+[L12: Práctica 5-1](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L12:Practica-5_1)  
+[L13: Práctica 5-2](https://github.com/myTeachingURJC/2019-2020-CSAAI/wiki/L12:Practica-5_1)  
 
 
