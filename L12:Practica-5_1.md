@@ -561,11 +561,11 @@ brillo = (3 * r + 4 * g + b)/8
 ```
 Luego hay que asignar este valor a los tres canales (para que todos tengan el mismo)
 
-## Actividades no guiadas
+## Prácticas terminadas
 
-* Empieza con la práctica 5
-* Esta práctica es muy sencilla. La puedes acabar hoy mismo y así ¡disfrutar de la semana santa! :-)
-
+En cuanto termines la práctica 5, ya habrás **completado el laboratorio**, y ¡tendrás la asignatura dominada!  
+Espero que te haya resultado interesante, y que te sirva de utilidad para tu vida profesional
+¡Que las aplicaciones web te acompañen!
 
 # Autor
 
