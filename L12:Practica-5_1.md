@@ -240,7 +240,7 @@ Llega el momento de manipular la imagen: cambiaremos un **pixel al color rojo**.
 Primero calculamos la posición del pixel en el array. Es el pixel de la posición (200, 50): Hay 50 líneas de una anchura igual a canvas.width. En total 50*canvas.width píxeles. A esto le sumamos los 200 pixeles de la posición horizontal:
 
 ```js
-var i = 200 + 50*canvas.width;
+let i = 200 + 50*canvas.width;
 ```
 
 Y ahora **cambiamos los valores** del pixel que está a partir de la **posición i** del array:
