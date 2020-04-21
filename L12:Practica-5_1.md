@@ -232,7 +232,7 @@ Al **ejecutarlo** en el navegador obtenemos esta **información** en la consola:
 
 Efectivamente, el tamaño del array data **coincide** con los cálculos hechos: **286400 posiciones**
 
-### Pintando un pixel rojo
+## Pintando un pixel rojo
 
 Llega el momento de manipular la imagen: cambiaremos un **pixel al color rojo**. Para ello tenemos que elegir un pixel de una posición, por ejemplo el **(200, 50)** y cambiar sus canales. Pondremos el **canal rojo a tope** (255) y los **canales verde** y **azul** a **0**. El de la transparencia lo dejaremos como esté
 
