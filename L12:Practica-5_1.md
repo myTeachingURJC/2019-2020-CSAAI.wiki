@@ -326,7 +326,7 @@ Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es *
 Haremos nuestro **primer filtro**. Uno que **elimine toda la componente roja** de la imagen original. Para ello sólo hay que **recorrer** todos los píxeles del array poniendo a cero el rojo y dejando el resto igual. Sabemos que esta componente está en las posiciones 0, 4, 8... i * 4  así que sólo hay que usar un **bucle for** que recorra estos valores y lo tendremos listo
 
 ```js
-for (var i = 0; i < data.length; i+=4) {
+for (let i = 0; i < data.length; i+=4) {
     data[i] = 0; //-- Canal rojo a 0
   }
 ```
