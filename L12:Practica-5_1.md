@@ -316,7 +316,7 @@ function main() {
 ```
 Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es **un pixel muy pequeño**, hay que fijarse bien para verlo:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-05.png)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-05.png)
 
 **¡Nuestra primera manipulación de imagen!**
 
