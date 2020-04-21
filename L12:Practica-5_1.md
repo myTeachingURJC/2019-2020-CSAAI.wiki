@@ -404,9 +404,9 @@ Los **deslizadores** se crean con la **etiqueta \<input\>** indicando el valor "
   <head>
     <meta charset="utf-8">
     <title>DESLIZADOR 1</title>
-    <script src="deslizador-01.js"></script>
+    <script src="deslizador.js" defer></script>
   </head>
-  <body onload="main();">
+  <body>
     <input type="range" id="deslizador" min="0" max="255" value="0"/>
     <p id="display">00</p>
   </body>
@@ -416,15 +416,13 @@ Los **deslizadores** se crean con la **etiqueta \<input\>** indicando el valor "
 En este ejemplo colocamos un **deslizador**, y debajo pondremos su **valor**. Cada vez que se mueve con el ratón, se activará el **evento input**, que podemos capturar desde nuestros programas javascript:
 
 ```js
-function main() {
-  console.log("Deslizador... main")
+console.log("Deslizador... main")
 
-  deslizador = document.getElementById('deslizador')
-  display = document.getElementById('display')
+deslizador = document.getElementById('deslizador')
+display = document.getElementById('display')
 
-  deslizador.oninput = () => {
+deslizador.oninput = () => {
     display.innerHTML = deslizador.value
-  }
 }
 ```
 
