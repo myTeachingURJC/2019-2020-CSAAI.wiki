@@ -19,6 +19,7 @@
 * [Accediendo a los píxeles de la imagen](#accediendo-a-los-p%C3%ADxeles-de-la-imagen)  
 * [Pintando un pixel rojo](#pintando-un-pixel-rojo)  
 * [Eliminar el canal rojo de toda la imagen](#eliminar-el-canal-rojo-de-toda-la-imagen)
+* [Manejando un deslizador](#manejando-un-deslizador)
 * TODO
 * [Autores](#autores)
 * [Licencia](#licencia)
