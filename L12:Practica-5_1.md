@@ -132,7 +132,7 @@ img.onload = function () {
 console.log("Fin...");
 ```
 
-Ahora, para probarlo, **lanzamos primero el servidor server** para evitar los problemas de seguridad (No hace falta lanzarlo cada vez, se ejecuta una vez y permanecerá ahí hasta que salgamos pulsando **Ctrl-C**)
+Ahora, para probarlo, **lanzamos primero el servidor** para evitar los problemas de seguridad (No hace falta lanzarlo cada vez, se ejecuta una vez y permanecerá ahí hasta que salgamos pulsando **Ctrl-C**)
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-01.png)
 
