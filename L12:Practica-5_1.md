@@ -314,7 +314,7 @@ function main() {
   ctx.putImageData(imgData, 0, 0);
 }
 ```
-Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es un pixel muy pequeño, hay que fijarse bien para verlo:
+Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es **un pixel muy pequeño**, hay que fijarse bien para verlo:
 
 ![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-05.png)
 
