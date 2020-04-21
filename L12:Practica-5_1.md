@@ -394,7 +394,7 @@ Observamos que la **corona** encima de la U se ha transformado en **negro**. El 
 
 ### Manejando un deslizador
 
-Los deslizadores son elementos de entrada que nos permiten introducir muy rápidamente un número dentro de un rango determinado. Nosotros los usaremos para establecer los umbrales de color entre 0 y 255
+Los **deslizadores** son **elementos de entrada** que nos permiten introducir muy rápidamente un **número** dentro de un rango determinado. Nosotros los usaremos para establecer los umbrales de color entre 0 y 255
 
 Los **deslizadores** se crean con la **etiqueta \<input\>** indicando el valor "range" en el atributo **type**:
 
