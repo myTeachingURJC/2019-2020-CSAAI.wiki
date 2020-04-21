@@ -22,7 +22,7 @@
 * [Manejando un deslizador](#manejando-un-deslizador)
 * [Umbral de color](#umbral-de-color-rojo)  
 * [Filtro de grises](#filtro-de-grises)  
-* TODO
+* [Prácticas terminadas](#pr%C3%A1cticas-terminadas)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -564,7 +564,8 @@ Luego hay que asignar este valor a los tres canales (para que todos tengan el mi
 ## Prácticas terminadas
 
 En cuanto termines la práctica 5, ya habrás **completado el laboratorio**, y ¡tendrás la asignatura dominada!  
-Espero que te haya resultado interesante, y que te sirva de utilidad para tu vida profesional
+
+Espero que te haya resultado interesante, y que te sirva de utilidad para tu vida profesional  
 ¡Que las aplicaciones web te acompañen!
 
 # Autor
