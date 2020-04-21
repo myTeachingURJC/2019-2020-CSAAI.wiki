@@ -29,7 +29,7 @@
 
 ## Enunciado Práctica 5
 
-El objetivo será practicar con la **manipulación de imágenes** en el **canvas**. Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicarán **dos filtros** y se generará una **segunda imagen** con el resultado.  
+El objetivo será practicar con la **manipulación de imágenes** en el **canvas**. Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. A esta imagen se le aplicará un filtro, que se seleccionará entre **dos filtros** disponibles y se generará una **segunda imagen** con el resultado.  
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/intro-01.png)
 
