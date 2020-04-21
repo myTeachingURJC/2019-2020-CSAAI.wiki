@@ -260,34 +260,37 @@ ctx.putImageData(imgData, 0, 0);
 
 El **código** completo es el siguiente:
 
+* **Fichero**: filtro-3.js
+
 ```js
-function main() {
-  console.log("En main()....")
+console.log("Ejecutando JS....")
 
-  //-- Acceso al objeto con la imagen
-  var img = document.getElementById('imagesrc')
+//-- Obtener elementos del DOM
+const canvas = document.getElementById('canvas');
+const img = document.getElementById('imagesrc')
+const ctx = canvas.getContext('2d');
 
-  //-- Acceso al objeto con el canvas
-  var canvas = document.getElementById('display');
+//-- Función de retrollamada de imagen cargada
+//-- La imagen no se carga instantaneamente, sino que
+//-- lleva un tiempo. Sólo podemos acceder a ella una vez
+//-- que esté totalmente cargada
+img.onload = function () {
 
   //-- Se establece como tamaño del canvas el mismo
   //-- que el de la imagen original
   canvas.width = img.width;
   canvas.height = img.height;
 
-  //-- Obtener el contexto del canvas para
-  //-- trabajar con el
-  var ctx = canvas.getContext("2d");
-
   //-- Situar la imagen original en el canvas
   //-- No se han hecho manipulaciones todavia
   ctx.drawImage(img, 0,0);
 
   //-- Obtener la imagen del canvas en pixeles
-  var imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  let imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
 
   //-- Obtener el array con todos los píxeles
-  var data = imgData.data
+  let data = imgData.data
+
   //-- data[0] es el canal rojo del pixel de la posición 0,0
   //-- data[1] es el canal verde del pixel 0,0
   //-- data[2] es el canal azul del pixel 0,0
@@ -313,7 +316,10 @@ function main() {
 
   //-- Poner la imagen modificada en el canvas
   ctx.putImageData(imgData, 0, 0);
-}
+};
+
+console.log("Fin...");
+
 ```
 Al ejecutarlo en el navegador veremos un **pixel rojo** en la zona  blanca. Es **un pixel muy pequeño**, hay que fijarse bien para verlo:
 
