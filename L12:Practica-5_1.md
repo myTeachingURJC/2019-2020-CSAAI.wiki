@@ -548,10 +548,10 @@ console.log("Fin...");
 
 En esta **animación** lo vemos en acción:
 
-![](https://github.com/myTeachingURJC/2018-19-CSAAI/raw/master/wiki/L011-Practica-5-1/filtro-08.gif)
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/L12/filtro-07.gif)
 
 
-### Filtro de grises
+## Filtro de grises
 
 Un filtro para eliminar los colores y quedarse sólo con el **nivel de grises** se hace de una forma parecida. Hay que obtener los **niveles de color** y calcular el **brillo** usando esta **ecuación**:
 
