@@ -55,7 +55,8 @@
 * [Rebeca García Mencía](https://github.com/rgarciam6) ([CV](https://rgarciam6.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://rgarciam6.github.io/2019-2020-CSAAI-Practicas/P2/))
 * [Carmen González](https://github.com/carmengl98) ([CV](https://carmengl98.github.io/2019-2020-CSAAI-Practicas/P1))([Calc](https://carmengl98.github.io/2019-2020-CSAAI-Practicas/P2/calculadora.html))
 * [Alicia Gordo Azabal](https://github.com/aliciagaz) ([CV](https://aliciagaz.github.io/2019-2020-CSAAI-Practicas/P1/CV.html))([Calc](https://aliciagaz.github.io/2019-2020-CSAAI-Practicas/P2/calculadora.html))
-
+* [Jorge Luis Grande González](https://github.com/jorgegragon) ([CV](https://jorgegragon.github.io/2019-2020-CSAAI-Practicas/P1/))
+* [Ignacio Ibáñez Ávilas](https://github.com/NachIbanez) ([CV](https://NachIbanez.github.io/2019-2020-CSAAI-Practicas/P1/CV.html))([Calc](https://NachIbanez.github.io/2019-2020-CSAAI-Practicas/P2/LAB5/Calculadora.html))
 
 ## Pending...
 
@@ -69,7 +70,7 @@
 
 
 * [Manuel Salcedo Alonso](https://github.com/SalcedoManuel)([CV](https://SalcedoManuel.github.io/2019-2020-CSAAI-Practicas/P1/)✅✅)([Calc](https://salcedomanuel.github.io/2019-2020-CSAAI-Practicas/P2/)) 
-* [Ignacio Ibáñez Ávilas](https://github.com/NachIbanez) ([CV](https://NachIbanez.github.io/2019-2020-CSAAI-Practicas/P1/CV.html)✅✅)([Calc](https://NachIbanez.github.io/2019-2020-CSAAI-Practicas/P2/LAB5/Calculadora.html))
+
 
 
 * [Juan Jose Sanchez Maroto](https://github.com/jjmaroto) ([CV](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P1/)✅✅)([Calc](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P2/))
@@ -78,7 +79,7 @@
 * [Alfonso Mejuto Gracia](https://github.com/Fonchi98) ([CV](https://fonchi98.github.io/2019-2020-CSAAI-Practicas/P1/CV.html)✅✅)
 * [Raúl Mesonero Fernandez](https://github.com/RaulMesoneroFernandezz) ([CV](https://raulmesonerofernandezz.github.io/2019-2020-CSAAI-Practicas/P1/CV.html)✅✅) 
 * [Lucía Leo García](https://github.com/lleo-32) ([CV](https://lleo-32.github.io/2019-2020-CSAAI-Practicas/P1/)✅)([Calc](https://lleo-32.github.io/2019-2020-CSAAI-Practicas/P2/))
-* [Jorge Luis Grande González](https://github.com/jorgegragon) ([CV](https://jorgegragon.github.io/2019-2020-CSAAI-Practicas/P1/)✅)
+
 * [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1)✅)
 * [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/cv.html)✅)
 * [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)([CV](https://jrodmo.github.io/2019-2020-CSAAI-Practicas/P1/cv.html)✅)
