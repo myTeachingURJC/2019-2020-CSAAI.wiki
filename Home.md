@@ -75,40 +75,7 @@
 * [Luis Sánchez de Antonio](https://github.com/lsanchez95) ([CV]())
 * [Cristina Taboada Mayo](https://github.com/TinaTabo) ([CV](https://tinatabo.github.io/2019-2020-CSAAI-Practicas/P1/cv.html))([Calc](https://tinatabo.github.io/-2019-2020-CSAAI-Practicas/P2/calculadora.html))
 * [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/cv.html))
-
-## Pending...
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-* [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1)✅)
-
-
-
-
-
-
-
-
-
-
-* [](https://github.com/)
+* [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1))
 
 # Cursos anteriores
 
