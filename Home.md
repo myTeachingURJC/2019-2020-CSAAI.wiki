@@ -74,8 +74,8 @@
 * [Juan Jose Sanchez Maroto](https://github.com/jjmaroto) ([CV](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P2/))
 * [Luis Sánchez de Antonio](https://github.com/lsanchez95) (Repo no configurado como página web)
 * [Cristina Taboada Mayo](https://github.com/TinaTabo) ([CV](https://tinatabo.github.io/2019-2020-CSAAI-Practicas/P1/cv.html))([Calc](https://tinatabo.github.io/-2019-2020-CSAAI-Practicas/P2/calculadora.html))
-* [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/cv.html))
-* [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1))
+* [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/cv.html)) ([Calc](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P2/))
+* [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1)) ([Calc](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P2/calc.html))
 
 # Cursos anteriores
 
