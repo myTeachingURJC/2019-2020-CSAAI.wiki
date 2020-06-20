@@ -49,7 +49,7 @@
 * [Eduardo Diez Blanco](https://github.com/ediezbl) ([CV](https://ediezbl.github.io/2019-2020-CSAAI-Practicas/P1)) ([Calc](https://ediezbl.github.io/2019-2020-CSAAI-Practicas/P2/))([Pong](https://ediezbl.github.io/2019-2020-CSAAI-Practicas/P3/Pong%20definitivo/))
 * [Alejandro Esteban Lopez](https://github.com/AlejandroEsLo) ([CV](https://AlejandroEsLo.github.io/2019-2020-CSAAI-Practicas/P1/)) ([Calc](https://alejandroeslo.github.io/2019-2020-CSAAI-Practicas/P2/)) ([Pong](https://alejandroeslo.github.io/2019-2020-CSAAI-Practicas/P3/pong.html))
 * [Pablo Esteban Martín](https://github.com/lanzarrocas) **(Repo no configurado como página web)**
-* [Enrique Estebaranz Redondo](https://github.com/EnriqueEstebaranz) ([CV](https://enriqueestebaranz.github.io/2019-2020-CSAAI-Practicas/P1/)) ([Calc](https://enriqueestebaranz.github.io/2019-2020-CSAAI-Practicas/P2/calculadora.html))
+* [Enrique Estebaranz Redondo](https://github.com/EnriqueEstebaranz) ([CV](https://enriqueestebaranz.github.io/2019-2020-CSAAI-Practicas/P1/)) ([Calc](https://enriqueestebaranz.github.io/2019-2020-CSAAI-Practicas/P2/calculadora.html)) (Pong no entregado)
 * [Rosalía Figueroa Fernández](https://github.com/liafig) ([CV](https://liafig.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://liafig.github.io/2019-2020-CSAAI-Practicas/P2/))
 * [Ana Poveda García Herrero](https://github.com/anapgh) ([CV](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P2/Calculadora.html))
 * [Rebeca García Mencía](https://github.com/rgarciam6) ([CV](https://rgarciam6.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://rgarciam6.github.io/2019-2020-CSAAI-Practicas/P2/))
