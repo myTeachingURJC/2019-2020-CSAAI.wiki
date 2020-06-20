@@ -38,7 +38,7 @@
 # Estudiantes
 
 * [Karol Joseth Bayas Pancho](https://github.com/kjbayas) ([CV](https://kjbayas.github.io/2019-2020-CSAAI-Practicas/P1/CV.html))([Calc](https://kjbayas.github.io/2019-2020-CSAAI-Practicas/P2)) ([Pong](https://kjbayas.github.io/2019-2020-CSAAI-Practicas/P3/practica/pong.html))
-* [Sandra Bleda Fernández](https://github.com/sbleda) ([CV](https://sbleda.github.io/2019-2020-CSAAI-Practicas/P1)) ([Calc](https://sbleda.github.io/2019-2020-CSAAI-Practicas/P2/))
+* [Sandra Bleda Fernández](https://github.com/sbleda) ([CV](https://sbleda.github.io/2019-2020-CSAAI-Practicas/P1)) ([Calc](https://sbleda.github.io/2019-2020-CSAAI-Practicas/P2/)) ([Pong](https://sbleda.github.io/2019-2020-CSAAI-Practicas/P3/))
 * [Victor Correa Ruiz](https://github.com/Victor4correa) ([CV](https://victor4correa.github.io/2019-2020-CSAAI-Practicas/P1/CV.html)) ([Calc](https://victor4correa.github.io/2019-2020-CSAAI-Practicas/P2/Calculadora.html))
 * [Ignacio Cruz de la Haza](https://github.com/nachocru) ([CV](https://nachocru.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://nachocru.github.io/2019-2020-CSAAI-Practicas/P2/))
 * [Andres Cuichan Flores](https://github.com/AndresCuichanFlores) ([CV](https://andrescuichanflores.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://andrescuichanflores.github.io/2019-2020-CSAAI-Practicas/P2/practica2.html))
