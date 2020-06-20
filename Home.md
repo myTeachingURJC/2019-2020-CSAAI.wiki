@@ -64,7 +64,7 @@
 * [Andrea López Recio](https://github.com/andrealpezr) ([CV](https://andrealpezr.github.io/2019-2020-CSAAI-Practicas/P1)) ([Calc](https://andrealpezr.github.io/2019-2020-CSAAI-Practicas/P2/))
 * [Andrés Matesanz De La Calle](https://github.com/andresmdlc) ([CV](https://andresmdlc.github.io/2019-2020-CSAAI-Practicas/P1/P1.html)) ([Calc](https://andresmdlc.github.io/2019-2020-CSAAI-Practicas/P2/P2.html))
 * [Alfonso Mejuto Gracia](https://github.com/Fonchi98) ([CV](https://fonchi98.github.io/2019-2020-CSAAI-Practicas/P1/CV.html)) ([Calc](https://fonchi98.github.io/2019-2020-CSAAI-Practicas/P2/))
-* [Raúl Mesonero Fernandez](https://github.com/RaulMesoneroFernandezz)([CV](https://raulmesonerofernandezz.github.io/2019-2020-CSAAI-Practicas/P1/CV.html)) 
+* [Raúl Mesonero Fernandez](https://github.com/RaulMesoneroFernandezz)([CV](https://raulmesonerofernandezz.github.io/2019-2020-CSAAI-Practicas/P1/CV.html)) ([Calc](https://raulmesonerofernandezz.github.io/2019-2020-CSAAI-Practicas/P2/calculadora.html))
 * [Willians Paul Pico Quiroz](https://github.com/paulpq15) ([CV](https://paulpq15.github.io/2019-2020-CSAAI-Practicas/P1))([Calc](https://paulpq15.github.io/2019-2020-CSAAI-Practicas/P2))
 * [Jorge Prado Fernández](https://github.com/jprado1999) ([CV](https://jprado1999.github.io/2019-2020-CSAAI-Practicas/P1/MyCV.html))([Calc](https://jprado1999.github.io/2019-2020-CSAAI-Practicas/P2))
 * [Alejandro Relaño López](https://github.com/arelanno) ([CV](https://arelanno.github.io/2019-2020-CSAAI-Practicas/P1/plantilla.html))
