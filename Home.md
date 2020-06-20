@@ -71,7 +71,7 @@
 * [Jorge Javier Rodríguez Monereo](https://github.com/jrodmo)([CV](https://jrodmo.github.io/2019-2020-CSAAI-Practicas/P1/cv.html)) ([Calc](https://jrodmo.github.io/2019-2020-CSAAI-Practicas/P2/)) ([Pong](https://jrodmo.github.io/2019-2020-CSAAI-Practicas/P3/))
 * [Miguel Rojas Barbero](https://github.com/mrojbar) ([CV](https://mrojbar.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://mrojbar.github.io/2019-2020-CSAAI-Practicas/P2/))([Pong](https://mrojbar.github.io/2019-2020-CSAAI-Practicas/P3/))
 * [Manuel Salcedo Alonso](https://github.com/SalcedoManuel)([CV](https://SalcedoManuel.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://salcedomanuel.github.io/2019-2020-CSAAI-Practicas/P2/)) ([Pong](https://salcedomanuel.github.io/2019-2020-CSAAI-Practicas/P3/))
-* [Juan Jose Sanchez Maroto](https://github.com/jjmaroto) ([CV](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P2/))
+* [Juan Jose Sanchez Maroto](https://github.com/jjmaroto) ([CV](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P2/)) ([Pong](https://jjmaroto.github.io/2019-2020-CSAAI-Practicas/P3/))
 * [Luis Sánchez de Antonio](https://github.com/lsanchez95) (**Repo no configurado como página web**)
 * [Cristina Taboada Mayo](https://github.com/TinaTabo) ([CV](https://tinatabo.github.io/2019-2020-CSAAI-Practicas/P1/cv.html))([Calc](https://tinatabo.github.io/-2019-2020-CSAAI-Practicas/P2/calculadora.html))
 * [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/cv.html)) ([Calc](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P2/))
