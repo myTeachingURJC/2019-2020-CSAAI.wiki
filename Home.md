@@ -75,7 +75,7 @@
 * [Luis Sánchez de Antonio](https://github.com/lsanchez95) (**Repo no configurado como página web**)
 * [Cristina Taboada Mayo](https://github.com/TinaTabo) ([CV](https://tinatabo.github.io/2019-2020-CSAAI-Practicas/P1/cv.html))([Calc](https://tinatabo.github.io/-2019-2020-CSAAI-Practicas/P2/calculadora.html)) ([Pong](https://tinatabo.github.io/2019-2020-CSAAI-Practicas/P3/Pong/pong-final.html))
 * [Carmen Villar Romero](https://github.com/cvillarr) ([CV](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P1/cv.html)) ([Calc](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P2/))([Pong](https://cvillarr.github.io/2019-2020-CSAAI-Practicas/P3/pong.html))
-* [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1)) ([Calc](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P2/calc.html))
+* [Eduardo Zeballos Cabala](https://github.com/eduzc) ([CV](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P1)) ([Calc](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P2/calc.html)) ([Pong](https://eduzc.github.io/2019-2020-CSAAI-Practicas/P3/iedex.html))
 
 # Cursos anteriores
 
