@@ -45,7 +45,7 @@
 * [María de la Osa Martínez](https://github.com/mdelaosa) ([CV](https://mdelaosa.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://mdelaosa.github.io/2019-2020-CSAAI-Practicas/P2/))
 * [Elena Mª del Río Galera](https://github.com/Elenadr) ([CV](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P1/))([Calc](https://elenadr.github.io/2019-2020-CSAAI-Practicas/P2/calc.html))
 * [Alvaro Delgado Monteagudo](https://github.com/TheChupacabras) ([CV](https://thechupacabras.github.io/2019-2020-CSAAI-Practicas/P1/practica1.html)) ([Calc](https://thechupacabras.github.io/2019-2020-CSAAI-Practicas/P2/calculadora.html))
-* [Jorge Delgado Valencia](https://github.com/Less101) ([CV](https://less101.github.io/2019-2020-CSAAI-Practicas/P1/curr%C3%ADculum-vitae.html))
+* [Jorge Delgado Valencia](https://github.com/Less101) ([CV](https://less101.github.io/2019-2020-CSAAI-Practicas/P1/curr%C3%ADculum-vitae.html)) ([Calc](https://less101.github.io/2019-2020-CSAAI-Practicas/P2/Sesion%204/pocket_calculator.html))
 * [Eduardo Diez Blanco](https://github.com/ediezbl) ([CV](https://ediezbl.github.io/2019-2020-CSAAI-Practicas/P1))
 * [Alejandro Esteban Lopez](https://github.com/AlejandroEsLo) ([CV](https://AlejandroEsLo.github.io/2019-2020-CSAAI-Practicas/P1/))
 * [Pablo Esteban Martín](https://github.com/lanzarrocas)([CV]())
